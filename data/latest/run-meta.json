@@ -1,8 +1,8 @@
 {
- "stamp": "2026-11-18-0725",
+ "stamp": "2026-11-22-0924",
  "kind": "scheduled",
  "morning": true,
- "published_at": "2026-11-18T07:27:09+11:00",
+ "published_at": "2026-11-22T09:25:24+11:00",
  "files": [
   "daily-summary.json",
   "daily-summary.md",

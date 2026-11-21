@@ -1,27 +1,18 @@
-# ACI drift report: 2026-11-18
+# ACI drift report: 2026-11-22
 
-## DRIFT DETECTED - tests 42/129 passed, 87 failed; 147 added, 82 removed
+## DRIFT DETECTED - tests 56/129 passed, 73 failed; 84 added, 73 removed
 
 - APIC: https://sandboxapicdc.cisco.com
-- Generated: 2026-11-18 07:26:01 AEDT (Australia/Melbourne)
+- Generated: 2026-11-22 09:25:06 AEDT (Australia/Melbourne)
 - Baseline: `baseline/data/` (frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`)
 - Status: `drift`
 
 ## nac-test
 
-- Tests: **129** total, **42** passed, **87** failed, 0 skipped (nac-test exit code 87)
+- Tests: **129** total, **56** passed, **73** failed, 0 skipped (nac-test exit code 73)
 
 | Suite | Test | Kind | Reason |
 |---|---|---|---|
-| Heroes | Verify Tenant Heroes | missing | Object uni/tn-Heroes not found on APIC |
-| Heroes | Verify VRF Heroes/Heroes_Only | missing | Object uni/tn-Heroes/ctx-Heroes_Only not found on APIC |
-| Heroes | Verify BD Heroes/Hero_Land | missing | Object uni/tn-Heroes/BD-Hero_Land not found on APIC |
-| Heroes | Verify Subnet Heroes/Hero_Land/10.1.120.1/22 | missing | Object uni/tn-Heroes/BD-Hero_Land/subnet-[10.1.120.1/22] not found on APIC |
-| Heroes | Verify Subnet Heroes/Hero_Land/192.168.120.1/22 | missing | Object uni/tn-Heroes/BD-Hero_Land/subnet-[192.168.120.1/22] not found on APIC |
-| Heroes | Verify AP Heroes/Save_The_Planet | missing | Object uni/tn-Heroes/ap-Save_The_Planet not found on APIC |
-| Heroes | Verify EPG Heroes/Save_The_Planet/web | missing | Object uni/tn-Heroes/ap-Save_The_Planet/epg-web not found on APIC |
-| Heroes | Verify EPG Heroes/Save_The_Planet/app | missing | Object uni/tn-Heroes/ap-Save_The_Planet/epg-app not found on APIC |
-| Heroes | Verify EPG Heroes/Save_The_Planet/db | missing | Object uni/tn-Heroes/ap-Save_The_Planet/epg-db not found on APIC |
 | MUHC | Verify Tenant MUHC | missing | Object uni/tn-MUHC not found on APIC |
 | MUHC | Verify BD MUHC/VLAN_2780_BD | missing | Object uni/tn-MUHC/BD-VLAN_2780_BD not found on APIC |
 | MUHC | Verify BD MUHC/VLAN_2701_BD | missing | Object uni/tn-MUHC/BD-VLAN_2701_BD not found on APIC |
@@ -29,10 +20,6 @@
 | MUHC | Verify AP MUHC/LEGACY_APR | missing | Object uni/tn-MUHC/ap-LEGACY_APR not found on APIC |
 | MUHC | Verify EPG MUHC/LEGACY_APR/VLAN_2780_EPG | missing | Object uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2780_EPG not found on APIC |
 | MUHC | Verify EPG MUHC/LEGACY_APR/VLAN_2701_EPG | missing | Object uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2701_EPG not found on APIC |
-| Mgmt | Verify Tenant mgmt | changed | Parent suite setup failed: Url: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 503 != 200 |
-| Mgmt | Verify VRF mgmt/inb | changed | Parent suite setup failed: Url: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 503 != 200 |
-| Mgmt | Verify VRF mgmt/oob | changed | Parent suite setup failed: Url: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 503 != 200 |
-| Mgmt | Verify BD mgmt/inb | changed | Parent suite setup failed: Url: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 503 != 200 |
 | OS1 | Verify Tenant OS1 | missing | Object uni/tn-OS1 not found on APIC |
 | OS1 | Verify VRF OS1/OS1 | missing | Object uni/tn-OS1/ctx-OS1 not found on APIC |
 | OS1 | Verify BD OS1/VLAN1 | missing | Object uni/tn-OS1/BD-VLAN1 not found on APIC |
@@ -40,7 +27,6 @@
 | OS1 | Verify Subnet OS1/vlan/10.10.10.1/24 | missing | Object uni/tn-OS1/BD-vlan/subnet-[10.10.10.1/24] not found on APIC |
 | OS1 | Verify AP OS1/APP-Prod | missing | Object uni/tn-OS1/ap-APP-Prod not found on APIC |
 | OS1 | Verify EPG OS1/APP-Prod/APP-WEB | missing | Object uni/tn-OS1/ap-APP-Prod/epg-APP-WEB not found on APIC |
-| Oneaciapp | Verify Tenant oneaciapp | changed | Parent suite setup failed: Url: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 503 != 200 |
 | Prod | Verify Tenant prod | missing | Object uni/tn-prod not found on APIC |
 | Prod | Verify VRF prod/prod.prod-vrf | missing | Object uni/tn-prod/ctx-prod.prod-vrf not found on APIC |
 | Prod | Verify BD prod/10.1.103.0_24 | missing | Object uni/tn-prod/BD-10.1.103.0_24 not found on APIC |
@@ -105,172 +91,108 @@
 
 | Type | Baseline | Current (APIC, all tenants) | Added | Removed |
 |---|---:|---:|---:|---:|
-| Tenant | 16 | 35 | 29 | 10 |
-| VRF | 18 | 30 | 22 | 10 |
-| BD | 23 | 35 | 28 | 16 |
-| Subnet (BD) | 23 | 30 | 24 | 17 |
-| AP | 16 | 23 | 15 | 8 |
-| EPG | 33 | 41 | 29 | 21 |
+| Tenant | 16 | 21 | 14 | 9 |
+| VRF | 18 | 21 | 12 | 9 |
+| BD | 23 | 19 | 11 | 15 |
+| Subnet (BD) | 23 | 19 | 11 | 15 |
+| AP | 16 | 23 | 14 | 7 |
+| EPG | 33 | 37 | 22 | 18 |
 
 Subnets are bridge-domain subnets only (EPG-level subnets are not in the baseline model).
 
-## Added since baseline (147)
+## Added since baseline (84)
 
 | Type | Tenant | DN |
 |---|---|---|
-| Tenant | Charlie_Test_Dev | `uni/tn-Charlie_Test_Dev` |
+| Tenant | CCC-IT | `uni/tn-CCC-IT` |
+| Tenant | CORDELLISSIMO_NETLAB_Tenant | `uni/tn-CORDELLISSIMO_NETLAB_Tenant` |
+| Tenant | Common | `uni/tn-Common` |
 | Tenant | DEV | `uni/tn-DEV` |
-| Tenant | DevNetAcademy | `uni/tn-DevNetAcademy` |
-| Tenant | Jacob | `uni/tn-Jacob` |
-| Tenant | Koushik | `uni/tn-Koushik` |
-| Tenant | KoushikM | `uni/tn-KoushikM` |
-| Tenant | LAB_KK | `uni/tn-LAB_KK` |
-| Tenant | Lab1-TN | `uni/tn-Lab1-TN` |
-| Tenant | Lab_Tenant_SAMBI_MTL | `uni/tn-Lab_Tenant_SAMBI_MTL` |
-| Tenant | PRD | `uni/tn-PRD` |
+| Tenant | Demo1 | `uni/tn-Demo1` |
+| Tenant | JaimeTenant | `uni/tn-JaimeTenant` |
+| Tenant | LAB-ACI | `uni/tn-LAB-ACI` |
+| Tenant | My-Lab-1 | `uni/tn-My-Lab-1` |
+| Tenant | NKN-IT | `uni/tn-NKN-IT` |
 | Tenant | PROD | `uni/tn-PROD` |
-| Tenant | Pruebas | `uni/tn-Pruebas` |
-| Tenant | Pune-Tenants | `uni/tn-Pune-Tenants` |
-| Tenant | RB-Tenant | `uni/tn-RB-Tenant` |
-| Tenant | SCADA | `uni/tn-SCADA` |
-| Tenant | Sistemas | `uni/tn-Sistemas` |
-| Tenant | Suresh_Tenant | `uni/tn-Suresh_Tenant` |
-| Tenant | TENANT_PROD | `uni/tn-TENANT_PROD` |
-| Tenant | TenantPython | `uni/tn-TenantPython` |
-| Tenant | TenantPython2 | `uni/tn-TenantPython2` |
-| Tenant | Tenant_DEVOPS | `uni/tn-Tenant_DEVOPS` |
-| Tenant | User-Applications | `uni/tn-User-Applications` |
-| Tenant | XYZ | `uni/tn-XYZ` |
-| Tenant | aci_p03_tenant | `uni/tn-aci_p03_tenant` |
-| Tenant | aci_p03_vrf | `uni/tn-aci_p03_vrf` |
-| Tenant | charlie_terraform | `uni/tn-charlie_terraform` |
-| Tenant | l3out-bfd | `uni/tn-l3out-bfd` |
-| Tenant | test | `uni/tn-test` |
-| Tenant | test-tenant | `uni/tn-test-tenant` |
-| VRF | DEV | `uni/tn-DEV/ctx-DEV-VRF` |
-| VRF | DevNetAcademy | `uni/tn-DevNetAcademy/ctx-PRIVATE` |
-| VRF | DevNetAcademy | `uni/tn-DevNetAcademy/ctx-PUBLIC` |
-| VRF | LAB_KK | `uni/tn-LAB_KK/ctx-LAB_VRF` |
-| VRF | Lab1-TN | `uni/tn-Lab1-TN/ctx-Lab1-VRF` |
-| VRF | PRD | `uni/tn-PRD/ctx-PRD-VRF` |
-| VRF | PRD | `uni/tn-PRD/ctx-PRD2-VRF` |
-| VRF | PROD | `uni/tn-PROD/ctx-PROD_VRF` |
-| VRF | Pune-Tenants | `uni/tn-Pune-Tenants/ctx-PUNE-VRF` |
-| VRF | RB-Tenant | `uni/tn-RB-Tenant/ctx-RB-VRF` |
-| VRF | SCADA | `uni/tn-SCADA/ctx-SCADA_APP_VRF` |
-| VRF | SCADA | `uni/tn-SCADA/ctx-SCADA_DB_VRF` |
-| VRF | SCADA | `uni/tn-SCADA/ctx-SCADA_WEB_VRF` |
-| VRF | Suresh_Tenant | `uni/tn-Suresh_Tenant/ctx-Suresh_VRF` |
-| VRF | Suresh_Tenant | `uni/tn-Suresh_Tenant/ctx-vrf_1` |
-| VRF | TENANT_PROD | `uni/tn-TENANT_PROD/ctx-VRF_PROD` |
-| VRF | User-Applications | `uni/tn-User-Applications/ctx-PROD` |
-| VRF | XYZ | `uni/tn-XYZ/ctx-DEV` |
-| VRF | aci_p03_vrf | `uni/tn-aci_p03_vrf/ctx-aci_p03_tennt` |
-| VRF | l3out-bfd | `uni/tn-l3out-bfd/ctx-vrf-test` |
-| VRF | test-tenant | `uni/tn-test-tenant/ctx-vrf1` |
-| VRF | test | `uni/tn-test/ctx-test` |
-| BD | DEV | `uni/tn-DEV/BD-10.1.200.0_24` |
-| BD | DEV | `uni/tn-DEV/BD-10.1.201.0_24` |
-| BD | DEV | `uni/tn-DEV/BD-10.1.255.0_24` |
-| BD | DevNetAcademy | `uni/tn-DevNetAcademy/BD-NET-10.20.30.0` |
-| BD | DevNetAcademy | `uni/tn-DevNetAcademy/BD-NET-113.211.23.0` |
-| BD | DevNetAcademy | `uni/tn-DevNetAcademy/BD-NET-93.0.12.0` |
-| BD | LAB_KK | `uni/tn-LAB_KK/BD-LAB_BD` |
-| BD | Lab1-TN | `uni/tn-Lab1-TN/BD-Lab1-App-BD` |
-| BD | Lab1-TN | `uni/tn-Lab1-TN/BD-Lab1-Web-BD` |
-| BD | PRD | `uni/tn-PRD/BD-10.2.200.0_24` |
-| BD | PRD | `uni/tn-PRD/BD-10.2.201.0_24` |
+| Tenant | TN_TESTE | `uni/tn-TN_TESTE` |
+| Tenant | ULISE | `uni/tn-ULISE` |
+| Tenant | hocine_VRF | `uni/tn-hocine_VRF` |
+| Tenant | python3--303 | `uni/tn-python3--303` |
+| VRF | CCC-IT | `uni/tn-CCC-IT/ctx-VRF-BMS` |
+| VRF | Common | `uni/tn-Common/ctx-Default-1` |
+| VRF | DEV | `uni/tn-DEV/ctx-Dev` |
+| VRF | JaimeTenant | `uni/tn-JaimeTenant/ctx-Task_122_VRF` |
+| VRF | LAB-ACI | `uni/tn-LAB-ACI/ctx-LAB-ACI-vrf2` |
+| VRF | LAB-ACI | `uni/tn-LAB-ACI/ctx-LAB-vrf1` |
+| VRF | My-Lab-1 | `uni/tn-My-Lab-1/ctx-VRF-1` |
+| VRF | NKN-IT | `uni/tn-NKN-IT/ctx-VRF-IT` |
+| VRF | PROD | `uni/tn-PROD/ctx-PROD-VRF` |
+| VRF | ROR | `uni/tn-ROR/ctx-VRF_OUT` |
+| VRF | ULISE | `uni/tn-ULISE/ctx-vrf1` |
+| VRF | python3--303 | `uni/tn-python3--303/ctx-python3--303` |
+| BD | CCC-IT | `uni/tn-CCC-IT/BD-BD_BMS` |
+| BD | JaimeTenant | `uni/tn-JaimeTenant/BD-Task_122_BD` |
+| BD | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD1` |
+| BD | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD2` |
+| BD | LAB-ACI | `uni/tn-LAB-ACI/BD-Lab-Web-BD` |
+| BD | My-Lab-1 | `uni/tn-My-Lab-1/BD-VRF-1` |
+| BD | NKN-IT | `uni/tn-NKN-IT/BD-BD_IT` |
 | BD | PROD | `uni/tn-PROD/BD-BD-DB` |
 | BD | PROD | `uni/tn-PROD/BD-BD-WEB` |
-| BD | PROD | `uni/tn-PROD/BD-TEST-BD` |
-| BD | Pune-Tenants | `uni/tn-Pune-Tenants/BD-PUNE-BD` |
-| BD | RB-Tenant | `uni/tn-RB-Tenant/BD-BD-PRod` |
-| BD | SCADA | `uni/tn-SCADA/BD-SCADA_APP_BD` |
-| BD | SCADA | `uni/tn-SCADA/BD-SCADA_DB_BD` |
-| BD | SCADA | `uni/tn-SCADA/BD-SCADA_WEB_BD` |
-| BD | Suresh_Tenant | `uni/tn-Suresh_Tenant/BD-BD_1` |
-| BD | Suresh_Tenant | `uni/tn-Suresh_Tenant/BD-Bridgedomain_Suresh` |
-| BD | TENANT_PROD | `uni/tn-TENANT_PROD/BD-BD-DMZ` |
-| BD | TENANT_PROD | `uni/tn-TENANT_PROD/BD-BD_CLIENTS` |
-| BD | TENANT_PROD | `uni/tn-TENANT_PROD/BD-BD_SERVERS` |
-| BD | User-Applications | `uni/tn-User-Applications/BD-Jumpbox` |
-| BD | User-Applications | `uni/tn-User-Applications/BD-Wordpress` |
-| BD | XYZ | `uni/tn-XYZ/BD-DEV` |
-| BD | test-tenant | `uni/tn-test-tenant/BD-bd1` |
-| Subnet (BD) | DEV | `uni/tn-DEV/BD-10.1.201.0_24/subnet-[10.1.201.1/24]` |
-| Subnet (BD) | DEV | `uni/tn-DEV/BD-10.1.255.0_24/subnet-[10.1.255.1/24]` |
-| Subnet (BD) | DevNetAcademy | `uni/tn-DevNetAcademy/BD-NET-10.20.30.0/subnet-[10.20.30.1/29]` |
-| Subnet (BD) | DevNetAcademy | `uni/tn-DevNetAcademy/BD-NET-93.0.12.0/subnet-[93.0.12.1/29]` |
-| Subnet (BD) | DevNetAcademy | `uni/tn-DevNetAcademy/BD-NET-93.0.12.0/subnet-[93.0.12.9/29]` |
-| Subnet (BD) | Lab1-TN | `uni/tn-Lab1-TN/BD-Lab1-App-BD/subnet-[10.50.20.1/24]` |
-| Subnet (BD) | Lab1-TN | `uni/tn-Lab1-TN/BD-Lab1-Web-BD/subnet-[10.50.10.1/24]` |
-| Subnet (BD) | PRD | `uni/tn-PRD/BD-10.2.200.0_24/subnet-[10.2.200.1/24]` |
-| Subnet (BD) | PRD | `uni/tn-PRD/BD-10.2.201.0_24/subnet-[10.2.201.1/24]` |
-| Subnet (BD) | PROD | `uni/tn-PROD/BD-BD-DB/subnet-[30.30.30.1/24]` |
-| Subnet (BD) | PROD | `uni/tn-PROD/BD-BD-WEB/subnet-[20.20.20.1/24]` |
-| Subnet (BD) | PROD | `uni/tn-PROD/BD-TEST-BD/subnet-[192.168.255.1/24]` |
-| Subnet (BD) | Pune-Tenants | `uni/tn-Pune-Tenants/BD-PUNE-BD/subnet-[10.10.21.1/24]` |
-| Subnet (BD) | SCADA | `uni/tn-SCADA/BD-SCADA_APP_BD/subnet-[20.0.0.1/24]` |
-| Subnet (BD) | SCADA | `uni/tn-SCADA/BD-SCADA_DB_BD/subnet-[10.0.0.1/24]` |
-| Subnet (BD) | SCADA | `uni/tn-SCADA/BD-SCADA_WEB_BD/subnet-[30.0.0.1/24]` |
-| Subnet (BD) | Suresh_Tenant | `uni/tn-Suresh_Tenant/BD-Bridgedomain_Suresh/subnet-[10.1.1.1/24]` |
-| Subnet (BD) | Suresh_Tenant | `uni/tn-Suresh_Tenant/BD-Bridgedomain_Suresh/subnet-[10.1.2.1/24]` |
-| Subnet (BD) | Suresh_Tenant | `uni/tn-Suresh_Tenant/BD-Bridgedomain_Suresh/subnet-[10.1.3.1/24]` |
-| Subnet (BD) | TENANT_PROD | `uni/tn-TENANT_PROD/BD-BD-DMZ/subnet-[10.10.30.1/24]` |
-| Subnet (BD) | TENANT_PROD | `uni/tn-TENANT_PROD/BD-BD_CLIENTS/subnet-[10.10.20.1/24]` |
-| Subnet (BD) | TENANT_PROD | `uni/tn-TENANT_PROD/BD-BD_SERVERS/subnet-[10.10.10.1/24]` |
-| Subnet (BD) | User-Applications | `uni/tn-User-Applications/BD-Jumpbox/subnet-[10.100.211.1/24]` |
-| Subnet (BD) | User-Applications | `uni/tn-User-Applications/BD-Wordpress/subnet-[10.100.210.1/24]` |
-| AP | DEV | `uni/tn-DEV/ap-VLANS` |
-| AP | DevNetAcademy | `uni/tn-DevNetAcademy/ap-DATACENTER` |
-| AP | DevNetAcademy | `uni/tn-DevNetAcademy/ap-OFFICE` |
-| AP | LAB_KK | `uni/tn-LAB_KK/ap-LAB_AP` |
-| AP | PRD | `uni/tn-PRD/ap-VLANS` |
+| BD | ROR | `uni/tn-ROR/BD-BG_OUT` |
+| BD | common | `uni/tn-common/BD-BD_TESTE` |
+| Subnet (BD) | CCC-IT | `uni/tn-CCC-IT/BD-BD_BMS/subnet-[10.10.9.1/24]` |
+| Subnet (BD) | JaimeTenant | `uni/tn-JaimeTenant/BD-Task_122_BD/subnet-[10.12.3.1/24]` |
+| Subnet (BD) | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD1/subnet-[10.23.11.1/24]` |
+| Subnet (BD) | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD1/subnet-[10.27.11.1/24]` |
+| Subnet (BD) | LAB-ACI | `uni/tn-LAB-ACI/BD-Lab-Web-BD/subnet-[192.168.233.1/24]` |
+| Subnet (BD) | My-Lab-1 | `uni/tn-My-Lab-1/BD-VRF-1/subnet-[192.168.10.1/24]` |
+| Subnet (BD) | NKN-IT | `uni/tn-NKN-IT/BD-BD_IT/subnet-[10.10.10.1/24]` |
+| Subnet (BD) | PROD | `uni/tn-PROD/BD-BD-DB/subnet-[10.20.20.1/24]` |
+| Subnet (BD) | PROD | `uni/tn-PROD/BD-BD-WEB/subnet-[10.10.10.1/24]` |
+| Subnet (BD) | ROR | `uni/tn-ROR/BD-BG_OUT/subnet-[10.10.212.100/24]` |
+| Subnet (BD) | common | `uni/tn-common/BD-BD_TESTE/subnet-[10.0.1.1/24]` |
+| AP | CCC-IT | `uni/tn-CCC-IT/ap-AP_BMS` |
+| AP | DEV | `uni/tn-DEV/ap-Dev-AP` |
+| AP | Demo1 | `uni/tn-Demo1/ap-app-demo1` |
+| AP | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE` |
+| AP | JaimeTenant | `uni/tn-JaimeTenant/ap-TELEMETRY` |
+| AP | JaimeTenant | `uni/tn-JaimeTenant/ap-WEBSITE` |
+| AP | LAB-ACI | `uni/tn-LAB-ACI/ap-ACI-BD1` |
+| AP | LAB-ACI | `uni/tn-LAB-ACI/ap-LAB-AP02` |
+| AP | My-Lab-1 | `uni/tn-My-Lab-1/ap-App` |
+| AP | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT` |
 | AP | PROD | `uni/tn-PROD/ap-APP-PROFILE` |
-| AP | Pune-Tenants | `uni/tn-Pune-Tenants/ap-PUNE-AP` |
-| AP | SCADA | `uni/tn-SCADA/ap-SCADA_AP` |
-| AP | TENANT_PROD | `uni/tn-TENANT_PROD/ap-APP_PROD` |
-| AP | User-Applications | `uni/tn-User-Applications/ap-Jumpbox` |
-| AP | User-Applications | `uni/tn-User-Applications/ap-Wordpress-Instace1` |
-| AP | XYZ | `uni/tn-XYZ/ap-LEGACY-XYZ-APP` |
-| AP | aci_p03_tenant | `uni/tn-aci_p03_tenant/ap-aci_p03` |
-| AP | test-tenant | `uni/tn-test-tenant/ap-ap1` |
-| AP | test | `uni/tn-test/ap-test_test_AP` |
-| EPG | DEV | `uni/tn-DEV/ap-VLANS/epg-VLAN1200` |
-| EPG | DEV | `uni/tn-DEV/ap-VLANS/epg-VLAN1201` |
-| EPG | DevNetAcademy | `uni/tn-DevNetAcademy/ap-DATACENTER/epg-CLIENTS` |
-| EPG | DevNetAcademy | `uni/tn-DevNetAcademy/ap-DATACENTER/epg-FINANCE` |
-| EPG | DevNetAcademy | `uni/tn-DevNetAcademy/ap-OFFICE/epg-CLIENTS` |
-| EPG | DevNetAcademy | `uni/tn-DevNetAcademy/ap-OFFICE/epg-GUESTS` |
-| EPG | LAB_KK | `uni/tn-LAB_KK/ap-LAB_AP/epg-LAB_EPG` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2200-SRV` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2200-SRV-APP` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2200-SRV-DB` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2200-SRV-WEB` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2201` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2201-APP` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2201-DB` |
-| EPG | PRD | `uni/tn-PRD/ap-VLANS/epg-VLAN2201-WEB` |
+| AP | TN_TESTE | `uni/tn-TN_TESTE/ap-APP_TESTE` |
+| AP | common | `uni/tn-common/ap-kyletesting` |
+| AP | common | `uni/tn-common/ap-testingnew` |
+| EPG | CCC-IT | `uni/tn-CCC-IT/ap-AP_BMS/epg-EPG_APP_BMS` |
+| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Associate` |
+| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Expert` |
+| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Professional` |
+| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Specialist` |
+| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-USER_epg` |
+| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-app_epg` |
+| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-web_epg` |
+| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-ACI-BD1/epg-ACI-EPG1` |
+| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-ACI-BD1/epg-LAB-EPG2` |
+| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-LAB-AP02/epg-LAB-EPG3` |
+| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-LAB-AP02/epg-LAB-EPG4` |
+| EPG | My-Lab-1 | `uni/tn-My-Lab-1/ap-App/epg-DB-EPG` |
+| EPG | My-Lab-1 | `uni/tn-My-Lab-1/ap-App/epg-Web-EPG` |
+| EPG | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT/epg-EPG_APP` |
+| EPG | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT/epg-EPG_DB` |
+| EPG | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT/epg-EPG_WEB` |
 | EPG | PROD | `uni/tn-PROD/ap-APP-PROFILE/epg-DB-EPG` |
-| EPG | PROD | `uni/tn-PROD/ap-APP-PROFILE/epg-TEST-EPG` |
 | EPG | PROD | `uni/tn-PROD/ap-APP-PROFILE/epg-WEB-EPG` |
-| EPG | Pune-Tenants | `uni/tn-Pune-Tenants/ap-PUNE-AP/epg-PUNE-EPG` |
-| EPG | SCADA | `uni/tn-SCADA/ap-SCADA_AP/epg-SCADA_APP_EPG` |
-| EPG | SCADA | `uni/tn-SCADA/ap-SCADA_AP/epg-SCADA_DB_EPG` |
-| EPG | SCADA | `uni/tn-SCADA/ap-SCADA_AP/epg-SCADA_WEB_EPG` |
-| EPG | TENANT_PROD | `uni/tn-TENANT_PROD/ap-APP_PROD/epg-EPG_CLOIENTS` |
-| EPG | TENANT_PROD | `uni/tn-TENANT_PROD/ap-APP_PROD/epg-EPG_DMZ` |
-| EPG | TENANT_PROD | `uni/tn-TENANT_PROD/ap-APP_PROD/epg-EPG_SERVERS` |
-| EPG | User-Applications | `uni/tn-User-Applications/ap-Jumpbox/epg-Jumpbox` |
-| EPG | User-Applications | `uni/tn-User-Applications/ap-Wordpress-Instace1/epg-Web-Tier` |
-| EPG | XYZ | `uni/tn-XYZ/ap-LEGACY-XYZ-APP/epg-LEGACY-XYZ` |
-| EPG | test-tenant | `uni/tn-test-tenant/ap-ap1/epg-epg1` |
+| EPG | ROR | `uni/tn-ROR/ap-ROR_WEB_AP/epg-VLAN_10` |
+| EPG | TN_TESTE | `uni/tn-TN_TESTE/ap-APP_TESTE/epg-EPG_TESTE` |
+| EPG | infra | `uni/tn-infra/ap-access/epg-VLAN605_EPG` |
 
-## Removed since baseline (82)
+## Removed since baseline (73)
 
 | Type | Tenant | DN |
 |---|---|---|
-| Tenant | Heroes | `uni/tn-Heroes` |
 | Tenant | MUHC | `uni/tn-MUHC` |
 | Tenant | OS1 | `uni/tn-OS1` |
 | Tenant | TEST | `uni/tn-TEST` |
@@ -280,7 +202,6 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | Tenant | UT | `uni/tn-UT` |
 | Tenant | prod | `uni/tn-prod` |
 | Tenant | tn-MGK | `uni/tn-tn-MGK` |
-| VRF | Heroes | `uni/tn-Heroes/ctx-Heroes_Only` |
 | VRF | OS1 | `uni/tn-OS1/ctx-OS1` |
 | VRF | TEST-ABC1 | `uni/tn-TEST-ABC1/ctx-VRF-INT-TESTABC1` |
 | VRF | TEST | `uni/tn-TEST/ctx-TEST` |
@@ -290,7 +211,6 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | VRF | UT | `uni/tn-UT/ctx-UVRF` |
 | VRF | prod | `uni/tn-prod/ctx-prod.prod-vrf` |
 | VRF | tn-MGK | `uni/tn-tn-MGK/ctx-ctx-MGK` |
-| BD | Heroes | `uni/tn-Heroes/BD-Hero_Land` |
 | BD | MUHC | `uni/tn-MUHC/BD-VLAN_2701_BD` |
 | BD | MUHC | `uni/tn-MUHC/BD-VLAN_2780_BD` |
 | BD | OS1 | `uni/tn-OS1/BD-VLAN1` |
@@ -306,8 +226,6 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | BD | prod | `uni/tn-prod/BD-10.1.101.0_24` |
 | BD | prod | `uni/tn-prod/BD-10.1.102.0_24` |
 | BD | prod | `uni/tn-prod/BD-10.1.103.0_24` |
-| Subnet (BD) | Heroes | `uni/tn-Heroes/BD-Hero_Land/subnet-[10.1.120.1/22]` |
-| Subnet (BD) | Heroes | `uni/tn-Heroes/BD-Hero_Land/subnet-[192.168.120.1/22]` |
 | Subnet (BD) | MUHC | `uni/tn-MUHC/BD-VLAN_2701_BD/subnet-[172.26.200.1/24]` |
 | Subnet (BD) | OS1 | `uni/tn-OS1/BD-vlan/subnet-[10.10.10.1/24]` |
 | Subnet (BD) | TEST-ABC1 | `uni/tn-TEST-ABC1/BD-BD-INT-TESTABC1/subnet-[10.10.10.1/24]` |
@@ -323,7 +241,6 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | Subnet (BD) | prod | `uni/tn-prod/BD-10.1.101.0_24/subnet-[10.1.101.1/24]` |
 | Subnet (BD) | prod | `uni/tn-prod/BD-10.1.102.0_24/subnet-[10.1.102.1/24]` |
 | Subnet (BD) | prod | `uni/tn-prod/BD-10.1.103.0_24/subnet-[10.1.103.1/24]` |
-| AP | Heroes | `uni/tn-Heroes/ap-Save_The_Planet` |
 | AP | MUHC | `uni/tn-MUHC/ap-LEGACY_APR` |
 | AP | OS1 | `uni/tn-OS1/ap-APP-Prod` |
 | AP | TEST | `uni/tn-TEST/ap-TEST_AAEP` |
@@ -331,9 +248,6 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | AP | Test-Tenant | `uni/tn-Test-Tenant/ap-Test-APP-Profile-01` |
 | AP | UT | `uni/tn-UT/ap-UAP` |
 | AP | prod | `uni/tn-prod/ap-vlans` |
-| EPG | Heroes | `uni/tn-Heroes/ap-Save_The_Planet/epg-app` |
-| EPG | Heroes | `uni/tn-Heroes/ap-Save_The_Planet/epg-db` |
-| EPG | Heroes | `uni/tn-Heroes/ap-Save_The_Planet/epg-web` |
 | EPG | MUHC | `uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2701_EPG` |
 | EPG | MUHC | `uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2780_EPG` |
 | EPG | OS1 | `uni/tn-OS1/ap-APP-Prod/epg-APP-WEB` |
@@ -357,7 +271,7 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 
 | critical | major | minor | warning | info | cleared | total |
 |---:|---:|---:|---:|---:|---:|---:|
-| 49 | 10 | 20 | 626 | 0 | 3 | 708 |
+| 59 | 3 | 15 | 590 | 0 | 24 | 691 |
 
 ## Artifacts
 

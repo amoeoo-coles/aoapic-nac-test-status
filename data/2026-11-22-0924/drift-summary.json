@@ -1,0 +1,1469 @@
+{
+  "schema": 1,
+  "date": "2026-11-22",
+  "status": "drift",
+  "drift": true,
+  "headline": "DRIFT DETECTED - tests 56/129 passed, 73 failed; 84 added, 73 removed",
+  "generated_at": "2026-11-22T09:25:06+11:00",
+  "generated_at_local": "2026-11-22 09:25:06 AEDT",
+  "apic_url": "https://sandboxapicdc.cisco.com",
+  "nac_test_rc": 73,
+  "baseline": {
+    "path": "baseline/data",
+    "info": "frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`"
+  },
+  "tests": {
+    "available": true,
+    "total": 129,
+    "passed": 56,
+    "failed": 73,
+    "skipped": 0,
+    "failures": [
+      {
+        "suite": "MUHC",
+        "test": "Verify Tenant MUHC",
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC not found on APIC"
+      },
+      {
+        "suite": "MUHC",
+        "test": "Verify BD MUHC/VLAN_2780_BD",
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC/BD-VLAN_2780_BD not found on APIC"
+      },
+      {
+        "suite": "MUHC",
+        "test": "Verify BD MUHC/VLAN_2701_BD",
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC/BD-VLAN_2701_BD not found on APIC"
+      },
+      {
+        "suite": "MUHC",
+        "test": "Verify Subnet MUHC/VLAN_2701_BD/172.26.200.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC/BD-VLAN_2701_BD/subnet-[172.26.200.1/24] not found on APIC"
+      },
+      {
+        "suite": "MUHC",
+        "test": "Verify AP MUHC/LEGACY_APR",
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC/ap-LEGACY_APR not found on APIC"
+      },
+      {
+        "suite": "MUHC",
+        "test": "Verify EPG MUHC/LEGACY_APR/VLAN_2780_EPG",
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2780_EPG not found on APIC"
+      },
+      {
+        "suite": "MUHC",
+        "test": "Verify EPG MUHC/LEGACY_APR/VLAN_2701_EPG",
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2701_EPG not found on APIC"
+      },
+      {
+        "suite": "OS1",
+        "test": "Verify Tenant OS1",
+        "kind": "missing",
+        "reason": "Object uni/tn-OS1 not found on APIC"
+      },
+      {
+        "suite": "OS1",
+        "test": "Verify VRF OS1/OS1",
+        "kind": "missing",
+        "reason": "Object uni/tn-OS1/ctx-OS1 not found on APIC"
+      },
+      {
+        "suite": "OS1",
+        "test": "Verify BD OS1/VLAN1",
+        "kind": "missing",
+        "reason": "Object uni/tn-OS1/BD-VLAN1 not found on APIC"
+      },
+      {
+        "suite": "OS1",
+        "test": "Verify BD OS1/vlan",
+        "kind": "missing",
+        "reason": "Object uni/tn-OS1/BD-vlan not found on APIC"
+      },
+      {
+        "suite": "OS1",
+        "test": "Verify Subnet OS1/vlan/10.10.10.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-OS1/BD-vlan/subnet-[10.10.10.1/24] not found on APIC"
+      },
+      {
+        "suite": "OS1",
+        "test": "Verify AP OS1/APP-Prod",
+        "kind": "missing",
+        "reason": "Object uni/tn-OS1/ap-APP-Prod not found on APIC"
+      },
+      {
+        "suite": "OS1",
+        "test": "Verify EPG OS1/APP-Prod/APP-WEB",
+        "kind": "missing",
+        "reason": "Object uni/tn-OS1/ap-APP-Prod/epg-APP-WEB not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify Tenant prod",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify VRF prod/prod.prod-vrf",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/ctx-prod.prod-vrf not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify BD prod/10.1.103.0_24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.103.0_24 not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify Subnet prod/10.1.103.0_24/10.1.103.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.103.0_24/subnet-[10.1.103.1/24] not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify BD prod/10.1.102.0_24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.102.0_24 not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify Subnet prod/10.1.102.0_24/10.1.102.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.102.0_24/subnet-[10.1.102.1/24] not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify BD prod/10.1.101.0_24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.101.0_24 not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify Subnet prod/10.1.101.0_24/10.1.101.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.101.0_24/subnet-[10.1.101.1/24] not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify BD prod/10.1.100.0_24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.100.0_24 not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify Subnet prod/10.1.100.0_24/10.1.100.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.100.0_24/subnet-[10.1.100.1/24] not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify AP prod/vlans",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/ap-vlans not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify EPG prod/vlans/vlan102",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/ap-vlans/epg-vlan102 not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify EPG prod/vlans/vlan100",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/ap-vlans/epg-vlan100 not found on APIC"
+      },
+      {
+        "suite": "Prod",
+        "test": "Verify EPG prod/vlans/vlan101",
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/ap-vlans/epg-vlan101 not found on APIC"
+      },
+      {
+        "suite": "TEST",
+        "test": "Verify Tenant TEST",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST not found on APIC"
+      },
+      {
+        "suite": "TEST",
+        "test": "Verify VRF TEST/TEST",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST/ctx-TEST not found on APIC"
+      },
+      {
+        "suite": "TEST",
+        "test": "Verify BD TEST/TESTBD",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST/BD-TESTBD not found on APIC"
+      },
+      {
+        "suite": "TEST",
+        "test": "Verify Subnet TEST/TESTBD/1.1.1.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST/BD-TESTBD/subnet-[1.1.1.1/24] not found on APIC"
+      },
+      {
+        "suite": "TEST",
+        "test": "Verify AP TEST/TEST_AAEP",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST/ap-TEST_AAEP not found on APIC"
+      },
+      {
+        "suite": "TEST",
+        "test": "Verify EPG TEST/TEST_AAEP/TESTEPG",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST/ap-TEST_AAEP/epg-TESTEPG not found on APIC"
+      },
+      {
+        "suite": "TEST-ABC1",
+        "test": "Verify Tenant TEST-ABC1",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST-ABC1 not found on APIC"
+      },
+      {
+        "suite": "TEST-ABC1",
+        "test": "Verify VRF TEST-ABC1/VRF-INT-TESTABC1",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST-ABC1/ctx-VRF-INT-TESTABC1 not found on APIC"
+      },
+      {
+        "suite": "TEST-ABC1",
+        "test": "Verify BD TEST-ABC1/BD-INT-TESTABC1",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST-ABC1/BD-BD-INT-TESTABC1 not found on APIC"
+      },
+      {
+        "suite": "TEST-ABC1",
+        "test": "Verify Subnet TEST-ABC1/BD-INT-TESTABC1/10.10.10.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST-ABC1/BD-BD-INT-TESTABC1/subnet-[10.10.10.1/24] not found on APIC"
+      },
+      {
+        "suite": "TEST-ABC1",
+        "test": "Verify Subnet TEST-ABC1/BD-INT-TESTABC1/10.10.20.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST-ABC1/BD-BD-INT-TESTABC1/subnet-[10.10.20.1/24] not found on APIC"
+      },
+      {
+        "suite": "TEST-ABC1",
+        "test": "Verify BD TEST-ABC1/BD-L2-TESTABC1",
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST-ABC1/BD-BD-L2-TESTABC1 not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify Tenant TN-DEDUP-LAB",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify VRF TN-DEDUP-LAB/VRF-LAB",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ctx-VRF-LAB not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify BD TN-DEDUP-LAB/BD-LAB",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/BD-BD-LAB not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify Subnet TN-DEDUP-LAB/BD-LAB/10.99.1.1/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/BD-BD-LAB/subnet-[10.99.1.1/24] not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify AP TN-DEDUP-LAB/AP-LAB",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-Mon",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Mon not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-Infra",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Infra not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-Mail",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Mail not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-Dir",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Dir not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-Web",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Web not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-App",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-App not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-DB",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-DB not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-Mgmt",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Mgmt not found on APIC"
+      },
+      {
+        "suite": "TN-DEDUP-LAB",
+        "test": "Verify EPG TN-DEDUP-LAB/AP-LAB/EPG-Backup",
+        "kind": "missing",
+        "reason": "Object uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Backup not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify Tenant Test-Tenant",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify VRF Test-Tenant/Test-VRF",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/ctx-Test-VRF not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify BD Test-Tenant/test-BD-01",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/BD-test-BD-01 not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify Subnet Test-Tenant/test-BD-01/10.10.14.254/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.14.254/24] not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify Subnet Test-Tenant/test-BD-01/10.10.11.254/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.11.254/24] not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify Subnet Test-Tenant/test-BD-01/10.10.10.254/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.10.254/24] not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify Subnet Test-Tenant/test-BD-01/10.10.12.254/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.12.254/24] not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify AP Test-Tenant/Test-APP-Profile-01",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/ap-Test-APP-Profile-01 not found on APIC"
+      },
+      {
+        "suite": "Test-Tenant",
+        "test": "Verify EPG Test-Tenant/Test-APP-Profile-01/test-epg-01",
+        "kind": "missing",
+        "reason": "Object uni/tn-Test-Tenant/ap-Test-APP-Profile-01/epg-test-epg-01 not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify Tenant UT",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify VRF UT/UVRF",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT/ctx-UVRF not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify VRF UT/FWVRF",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT/ctx-FWVRF not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify BD UT/UBD",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT/BD-UBD not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify Subnet UT/UBD/192.168.10.254/24",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT/BD-UBD/subnet-[192.168.10.254/24] not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify BD UT/FBD",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT/BD-FBD not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify AP UT/UAP",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT/ap-UAP not found on APIC"
+      },
+      {
+        "suite": "UT",
+        "test": "Verify EPG UT/UAP/USER_EPG",
+        "kind": "missing",
+        "reason": "Object uni/tn-UT/ap-UAP/epg-USER_EPG not found on APIC"
+      },
+      {
+        "suite": "tn-MGK",
+        "test": "Verify Tenant tn-MGK",
+        "kind": "missing",
+        "reason": "Object uni/tn-tn-MGK not found on APIC"
+      },
+      {
+        "suite": "tn-MGK",
+        "test": "Verify VRF tn-MGK/ctx-MGK",
+        "kind": "missing",
+        "reason": "Object uni/tn-tn-MGK/ctx-ctx-MGK not found on APIC"
+      }
+    ]
+  },
+  "counts": [
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "baseline": 16,
+      "current": 21,
+      "added": 14,
+      "removed": 9
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "baseline": 18,
+      "current": 21,
+      "added": 12,
+      "removed": 9
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "baseline": 23,
+      "current": 19,
+      "added": 11,
+      "removed": 15
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "baseline": 23,
+      "current": 19,
+      "added": 11,
+      "removed": 15
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "baseline": 16,
+      "current": 23,
+      "added": 14,
+      "removed": 7
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "baseline": 33,
+      "current": 37,
+      "added": 22,
+      "removed": 18
+    }
+  ],
+  "added": [
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "CCC-IT",
+      "dn": "uni/tn-CCC-IT"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "CORDELLISSIMO_NETLAB_Tenant",
+      "dn": "uni/tn-CORDELLISSIMO_NETLAB_Tenant"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "Common",
+      "dn": "uni/tn-Common"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "DEV",
+      "dn": "uni/tn-DEV"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "Demo1",
+      "dn": "uni/tn-Demo1"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "My-Lab-1",
+      "dn": "uni/tn-My-Lab-1"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "TN_TESTE",
+      "dn": "uni/tn-TN_TESTE"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "hocine_VRF",
+      "dn": "uni/tn-hocine_VRF"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "python3--303",
+      "dn": "uni/tn-python3--303"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "CCC-IT",
+      "dn": "uni/tn-CCC-IT/ctx-VRF-BMS"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "Common",
+      "dn": "uni/tn-Common/ctx-Default-1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "DEV",
+      "dn": "uni/tn-DEV/ctx-Dev"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ctx-Task_122_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ctx-LAB-ACI-vrf2"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ctx-LAB-vrf1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "My-Lab-1",
+      "dn": "uni/tn-My-Lab-1/ctx-VRF-1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT/ctx-VRF-IT"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/ctx-PROD-VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "ROR",
+      "dn": "uni/tn-ROR/ctx-VRF_OUT"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ctx-vrf1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "python3--303",
+      "dn": "uni/tn-python3--303/ctx-python3--303"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "CCC-IT",
+      "dn": "uni/tn-CCC-IT/BD-BD_BMS"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/BD-Task_122_BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/BD-LAB-BD1"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/BD-LAB-BD2"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/BD-Lab-Web-BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "My-Lab-1",
+      "dn": "uni/tn-My-Lab-1/BD-VRF-1"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT/BD-BD_IT"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/BD-BD-DB"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/BD-BD-WEB"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ROR",
+      "dn": "uni/tn-ROR/BD-BG_OUT"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "common",
+      "dn": "uni/tn-common/BD-BD_TESTE"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "CCC-IT",
+      "dn": "uni/tn-CCC-IT/BD-BD_BMS/subnet-[10.10.9.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/BD-Task_122_BD/subnet-[10.12.3.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/BD-LAB-BD1/subnet-[10.23.11.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/BD-LAB-BD1/subnet-[10.27.11.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/BD-Lab-Web-BD/subnet-[192.168.233.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "My-Lab-1",
+      "dn": "uni/tn-My-Lab-1/BD-VRF-1/subnet-[192.168.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT/BD-BD_IT/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/BD-BD-DB/subnet-[10.20.20.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/BD-BD-WEB/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "ROR",
+      "dn": "uni/tn-ROR/BD-BG_OUT/subnet-[10.10.212.100/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "common",
+      "dn": "uni/tn-common/BD-BD_TESTE/subnet-[10.0.1.1/24]"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "CCC-IT",
+      "dn": "uni/tn-CCC-IT/ap-AP_BMS"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "DEV",
+      "dn": "uni/tn-DEV/ap-Dev-AP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "Demo1",
+      "dn": "uni/tn-Demo1/ap-app-demo1"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-TELEMETRY"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-WEBSITE"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ap-ACI-BD1"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ap-LAB-AP02"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "My-Lab-1",
+      "dn": "uni/tn-My-Lab-1/ap-App"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT/ap-AP_IT"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/ap-APP-PROFILE"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "TN_TESTE",
+      "dn": "uni/tn-TN_TESTE/ap-APP_TESTE"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "common",
+      "dn": "uni/tn-common/ap-kyletesting"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "common",
+      "dn": "uni/tn-common/ap-testingnew"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "CCC-IT",
+      "dn": "uni/tn-CCC-IT/ap-AP_BMS/epg-EPG_APP_BMS"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Associate"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Expert"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Professional"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Specialist"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-USER_epg"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-app_epg"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "JaimeTenant",
+      "dn": "uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-web_epg"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ap-ACI-BD1/epg-ACI-EPG1"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ap-ACI-BD1/epg-LAB-EPG2"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ap-LAB-AP02/epg-LAB-EPG3"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-ACI",
+      "dn": "uni/tn-LAB-ACI/ap-LAB-AP02/epg-LAB-EPG4"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "My-Lab-1",
+      "dn": "uni/tn-My-Lab-1/ap-App/epg-DB-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "My-Lab-1",
+      "dn": "uni/tn-My-Lab-1/ap-App/epg-Web-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT/ap-AP_IT/epg-EPG_APP"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT/ap-AP_IT/epg-EPG_DB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "NKN-IT",
+      "dn": "uni/tn-NKN-IT/ap-AP_IT/epg-EPG_WEB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/ap-APP-PROFILE/epg-DB-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "PROD",
+      "dn": "uni/tn-PROD/ap-APP-PROFILE/epg-WEB-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ROR",
+      "dn": "uni/tn-ROR/ap-ROR_WEB_AP/epg-VLAN_10"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN_TESTE",
+      "dn": "uni/tn-TN_TESTE/ap-APP_TESTE/epg-EPG_TESTE"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "infra",
+      "dn": "uni/tn-infra/ap-access/epg-VLAN605_EPG"
+    }
+  ],
+  "removed": [
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "MUHC",
+      "dn": "uni/tn-MUHC"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "OS1",
+      "dn": "uni/tn-OS1"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "TEST",
+      "dn": "uni/tn-TEST"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "TEST-ABC1",
+      "dn": "uni/tn-TEST-ABC1"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "UT",
+      "dn": "uni/tn-UT"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "prod",
+      "dn": "uni/tn-prod"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "tn-MGK",
+      "dn": "uni/tn-tn-MGK"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "OS1",
+      "dn": "uni/tn-OS1/ctx-OS1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "TEST-ABC1",
+      "dn": "uni/tn-TEST-ABC1/ctx-VRF-INT-TESTABC1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "TEST",
+      "dn": "uni/tn-TEST/ctx-TEST"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ctx-VRF-LAB"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/ctx-Test-VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "UT",
+      "dn": "uni/tn-UT/ctx-FWVRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "UT",
+      "dn": "uni/tn-UT/ctx-UVRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/ctx-prod.prod-vrf"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "tn-MGK",
+      "dn": "uni/tn-tn-MGK/ctx-ctx-MGK"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "MUHC",
+      "dn": "uni/tn-MUHC/BD-VLAN_2701_BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "MUHC",
+      "dn": "uni/tn-MUHC/BD-VLAN_2780_BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "OS1",
+      "dn": "uni/tn-OS1/BD-VLAN1"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "OS1",
+      "dn": "uni/tn-OS1/BD-vlan"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "TEST-ABC1",
+      "dn": "uni/tn-TEST-ABC1/BD-BD-INT-TESTABC1"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "TEST-ABC1",
+      "dn": "uni/tn-TEST-ABC1/BD-BD-L2-TESTABC1"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "TEST",
+      "dn": "uni/tn-TEST/BD-TESTBD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/BD-BD-LAB"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/BD-test-BD-01"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "UT",
+      "dn": "uni/tn-UT/BD-FBD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "UT",
+      "dn": "uni/tn-UT/BD-UBD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.100.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.101.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.102.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.103.0_24"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "MUHC",
+      "dn": "uni/tn-MUHC/BD-VLAN_2701_BD/subnet-[172.26.200.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "OS1",
+      "dn": "uni/tn-OS1/BD-vlan/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "TEST-ABC1",
+      "dn": "uni/tn-TEST-ABC1/BD-BD-INT-TESTABC1/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "TEST-ABC1",
+      "dn": "uni/tn-TEST-ABC1/BD-BD-INT-TESTABC1/subnet-[10.10.20.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "TEST",
+      "dn": "uni/tn-TEST/BD-TESTBD/subnet-[1.1.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/BD-BD-LAB/subnet-[10.99.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.10.254/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.11.254/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.12.254/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/BD-test-BD-01/subnet-[10.10.14.254/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "UT",
+      "dn": "uni/tn-UT/BD-UBD/subnet-[192.168.10.254/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.100.0_24/subnet-[10.1.100.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.101.0_24/subnet-[10.1.101.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.102.0_24/subnet-[10.1.102.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/BD-10.1.103.0_24/subnet-[10.1.103.1/24]"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "MUHC",
+      "dn": "uni/tn-MUHC/ap-LEGACY_APR"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "OS1",
+      "dn": "uni/tn-OS1/ap-APP-Prod"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "TEST",
+      "dn": "uni/tn-TEST/ap-TEST_AAEP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/ap-Test-APP-Profile-01"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "UT",
+      "dn": "uni/tn-UT/ap-UAP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/ap-vlans"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "MUHC",
+      "dn": "uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2701_EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "MUHC",
+      "dn": "uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2780_EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "OS1",
+      "dn": "uni/tn-OS1/ap-APP-Prod/epg-APP-WEB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TEST",
+      "dn": "uni/tn-TEST/ap-TEST_AAEP/epg-TESTEPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-App"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Backup"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-DB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Dir"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Infra"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Mail"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Mgmt"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Mon"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "TN-DEDUP-LAB",
+      "dn": "uni/tn-TN-DEDUP-LAB/ap-AP-LAB/epg-EPG-Web"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "Test-Tenant",
+      "dn": "uni/tn-Test-Tenant/ap-Test-APP-Profile-01/epg-test-epg-01"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "UT",
+      "dn": "uni/tn-UT/ap-UAP/epg-USER_EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/ap-vlans/epg-vlan100"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/ap-vlans/epg-vlan101"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "prod",
+      "dn": "uni/tn-prod/ap-vlans/epg-vlan102"
+    }
+  ],
+  "faults": {
+    "critical": 59,
+    "major": 3,
+    "minor": 15,
+    "warning": 590,
+    "info": 0,
+    "cleared": 24,
+    "total": 691
+  },
+  "errors": [],
+  "note": null
+}

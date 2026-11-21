@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "date": "2026-11-22",
+  "status": "attention",
+  "headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
+  "generated_at": "2026-11-22T09:25:24+11:00",
+  "generated_at_local": "2026-11-22 09:25:24 AEDT",
+  "drift": {
+    "status": "drift",
+    "headline": "DRIFT DETECTED - tests 56/129 passed, 73 failed; 84 added, 73 removed",
+    "tests": 129,
+    "failed": 73,
+    "added": 84,
+    "removed": 73,
+    "folder": "drift/"
+  },
+  "integrity": {
+    "status": "broken",
+    "headline": "BROKEN RELATIONS FOUND - 25 broken, 50 warnings (8 of 21 tenants broken: Common, DEV, Heroes, LAB-ACI, My-Lab-1, NKN-IT, PROD, SnV)",
+    "broken": 25,
+    "warnings": 50,
+    "robot": {
+      "total": 130,
+      "passed": 117,
+      "failed": 13
+    },
+    "scorecard": [
+      {
+        "tenant": "CCC-IT",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "common",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 3,
+        "score": 91,
+        "status": "WARN"
+      },
+      {
+        "tenant": "Common",
+        "in_baseline": false,
+        "broken": 1,
+        "warnings": 1,
+        "score": 87,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "CORDELLISSIMO_NETLAB_Tenant",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "Demo1",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "DEV",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 1,
+        "score": 77,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "Heroes",
+        "in_baseline": true,
+        "broken": 4,
+        "warnings": 0,
+        "score": 60,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "hocine_VRF",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "infra",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 0,
+        "score": 100,
+        "status": "HEALTHY"
+      },
+      {
+        "tenant": "JaimeTenant",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 17,
+        "score": 49,
+        "status": "WARN"
+      },
+      {
+        "tenant": "LAB-ACI",
+        "in_baseline": false,
+        "broken": 1,
+        "warnings": 6,
+        "score": 72,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "mgmt",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
+        "status": "WARN"
+      },
+      {
+        "tenant": "My-Lab-1",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 1,
+        "score": 77,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "NKN-IT",
+        "in_baseline": false,
+        "broken": 5,
+        "warnings": 4,
+        "score": 38,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "oneaciapp",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "PROD",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 3,
+        "score": 71,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "python3--303",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "ROR",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 4,
+        "score": 88,
+        "status": "WARN"
+      },
+      {
+        "tenant": "SnV",
+        "in_baseline": true,
+        "broken": 8,
+        "warnings": 1,
+        "score": 17,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "TN_TESTE",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 0,
+        "score": 100,
+        "status": "HEALTHY"
+      },
+      {
+        "tenant": "ULISE",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      }
+    ],
+    "folder": "integrity/"
+  }
+}
