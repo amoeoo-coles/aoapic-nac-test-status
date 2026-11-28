@@ -1,0 +1,14 @@
+{
+ "stamp": "2026-11-29-0835",
+ "kind": "scheduled",
+ "morning": true,
+ "published_at": "2026-11-29T08:36:00+11:00",
+ "files": [
+  "daily-summary.json",
+  "daily-summary.md",
+  "drift-summary.json",
+  "drift-summary.md",
+  "integrity-summary.json",
+  "integrity-summary.md"
+ ]
+}

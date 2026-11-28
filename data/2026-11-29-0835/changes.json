@@ -1,0 +1,323 @@
+{
+ "schema": 1,
+ "current": "2026-11-29-0835",
+ "previous": "2026-11-28-1103",
+ "current_snapshot": "2026-11-29 08:35:51 AEDT",
+ "previous_snapshot": "2026-11-28 11:03:15 AEDT",
+ "current_status": "attention",
+ "current_headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
+ "tests": {
+  "integrity": {
+   "total": {
+    "prev": 71,
+    "now": 96,
+    "delta": 25
+   },
+   "passed": {
+    "prev": 70,
+    "now": 94,
+    "delta": 24
+   },
+   "failed": {
+    "prev": 1,
+    "now": 2,
+    "delta": 1
+   }
+  },
+  "drift": {
+   "total": {
+    "prev": 129,
+    "now": 129,
+    "delta": 0
+   },
+   "passed": {
+    "prev": 56,
+    "now": 56,
+    "delta": 0
+   },
+   "failed": {
+    "prev": 73,
+    "now": 73,
+    "delta": 0
+   }
+  }
+ },
+ "tests_newly_failing": [
+  "J TEST TENANT :: Integrity J_TEST_TENANT: no critical or major faults"
+ ],
+ "tests_fixed": [],
+ "tenants": {
+  "prev_total": 10,
+  "now_total": 14,
+  "added": [
+   "cursor_tenant_10",
+   "J_TEST_TENANT",
+   "RAD-TN",
+   "RJIO"
+  ],
+  "removed": [],
+  "newly_broken": [],
+  "added_broken": [
+   "J_TEST_TENANT"
+  ],
+  "fixed": [],
+  "status_changes": [],
+  "broken_prev": 1,
+  "broken_now": 2
+ },
+ "broken_relations": {
+  "prev": 4,
+  "now": 5,
+  "added": [
+   {
+    "tenant": "J_TEST_TENANT",
+    "check": "Critical fault F0467 (EPG deployment on path failed)",
+    "dn": "uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT",
+    "reason": "Configuration failed for uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT node 101 eth1/1 due to Interface Configured For Breakout, debug message: "
+   }
+  ],
+  "resolved": [],
+  "reason_changed": []
+ },
+ "warnings": {
+  "prev": 19,
+  "now": 22,
+  "delta": 3
+ },
+ "faults": {
+  "new_critical": [
+   {
+    "tenant": "J_TEST_TENANT",
+    "severity": "critical",
+    "code": "F0467",
+    "affected": "uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT",
+    "descr": "Configuration failed for uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT node 101 eth1/1 due to Interface Configured For Breakout, debug message: "
+   }
+  ],
+  "new_major": [],
+  "cleared_critical_major": [],
+  "fabric_totals": {
+   "critical": {
+    "prev": 6,
+    "now": 7
+   },
+   "major": {
+    "prev": 2,
+    "now": 2
+   },
+   "minor": {
+    "prev": 0,
+    "now": 3
+   },
+   "warning": {
+    "prev": 660,
+    "now": 705
+   },
+   "total": {
+    "prev": 704,
+    "now": 727
+   }
+  }
+ },
+ "drift_table": [
+  {
+   "type": "Tenant",
+   "baseline": 16,
+   "prev": 10,
+   "now": 14,
+   "delta": 4,
+   "added_vs_baseline": 7,
+   "removed_vs_baseline": 9
+  },
+  {
+   "type": "VRF",
+   "baseline": 18,
+   "prev": 11,
+   "now": 15,
+   "delta": 4,
+   "added_vs_baseline": 6,
+   "removed_vs_baseline": 9
+  },
+  {
+   "type": "BD",
+   "baseline": 23,
+   "prev": 10,
+   "now": 14,
+   "delta": 4,
+   "added_vs_baseline": 6,
+   "removed_vs_baseline": 15
+  },
+  {
+   "type": "Subnet (BD)",
+   "baseline": 23,
+   "prev": 8,
+   "now": 11,
+   "delta": 3,
+   "added_vs_baseline": 3,
+   "removed_vs_baseline": 15
+  },
+  {
+   "type": "AP",
+   "baseline": 16,
+   "prev": 11,
+   "now": 14,
+   "delta": 3,
+   "added_vs_baseline": 5,
+   "removed_vs_baseline": 7
+  },
+  {
+   "type": "EPG",
+   "baseline": 33,
+   "prev": 19,
+   "now": 24,
+   "delta": 5,
+   "added_vs_baseline": 9,
+   "removed_vs_baseline": 18
+  }
+ ],
+ "drift_objects": {
+  "appeared": [
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "J_TEST_TENANT",
+    "dn": "uni/tn-J_TEST_TENANT"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "J_TEST_TENANT",
+    "dn": "uni/tn-J_TEST_TENANT/ctx-J_TEST_VRF"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/BD-RadBD1"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/ap-RAD_App"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/ctx-RAD-VRF1"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "RJIO",
+    "dn": "uni/tn-RJIO"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "RJIO",
+    "dn": "uni/tn-RJIO/BD-RJIO_DATA_BD"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "RJIO",
+    "dn": "uni/tn-RJIO/ap-RJIO_1"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "RJIO",
+    "dn": "uni/tn-RJIO/ap-RJIO_1/epg-RJIO_DATA"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "RJIO",
+    "dn": "uni/tn-RJIO/ctx-RJIO_DATA_VRF"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_app_bd"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_app_bd/subnet-[10.250.102.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_web_bd"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_web_bd/subnet-[10.250.101.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-app"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-db"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-web"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "cursor_tenant_10",
+    "dn": "uni/tn-cursor_tenant_10/ctx-cursor10_vrf"
+   }
+  ],
+  "disappeared_again": [],
+  "newly_removed_from_baseline": [],
+  "restored_to_baseline": []
+ }
+}

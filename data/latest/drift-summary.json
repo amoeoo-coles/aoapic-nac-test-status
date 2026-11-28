@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "status": "drift",
   "drift": true,
-  "headline": "DRIFT DETECTED - tests 56/129 passed, 73 failed; 13 added, 73 removed",
-  "generated_at": "2026-11-28T11:03:11+11:00",
-  "generated_at_local": "2026-11-28 11:03:11 AEDT",
+  "headline": "DRIFT DETECTED - tests 56/129 passed, 73 failed; 36 added, 73 removed",
+  "generated_at": "2026-11-29T08:35:47+11:00",
+  "generated_at_local": "2026-11-29 08:35:47 AEDT",
   "apic_url": "https://sandboxapicdc.cisco.com",
   "nac_test_rc": 73,
   "baseline": {
@@ -464,48 +464,48 @@
       "type": "Tenant",
       "class": "fvTenant",
       "baseline": 16,
-      "current": 10,
-      "added": 3,
+      "current": 14,
+      "added": 7,
       "removed": 9
     },
     {
       "type": "VRF",
       "class": "fvCtx",
       "baseline": 18,
-      "current": 11,
-      "added": 2,
+      "current": 15,
+      "added": 6,
       "removed": 9
     },
     {
       "type": "BD",
       "class": "fvBD",
       "baseline": 23,
-      "current": 10,
-      "added": 2,
+      "current": 14,
+      "added": 6,
       "removed": 15
     },
     {
       "type": "Subnet (BD)",
       "class": "fvSubnet",
       "baseline": 23,
-      "current": 8,
-      "added": 0,
+      "current": 11,
+      "added": 3,
       "removed": 15
     },
     {
       "type": "AP",
       "class": "fvAp",
       "baseline": 16,
-      "current": 11,
-      "added": 2,
+      "current": 14,
+      "added": 5,
       "removed": 7
     },
     {
       "type": "EPG",
       "class": "fvAEPg",
       "baseline": 33,
-      "current": 19,
-      "added": 4,
+      "current": 24,
+      "added": 9,
       "removed": 18
     }
   ],
@@ -513,8 +513,32 @@
     {
       "type": "Tenant",
       "class": "fvTenant",
+      "tenant": "J_TEST_TENANT",
+      "dn": "uni/tn-J_TEST_TENANT"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
       "tenant": "Niyi_Lab_Tenant",
       "dn": "uni/tn-Niyi_Lab_Tenant"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10"
     },
     {
       "type": "Tenant",
@@ -531,8 +555,32 @@
     {
       "type": "VRF",
       "class": "fvCtx",
+      "tenant": "J_TEST_TENANT",
+      "dn": "uni/tn-J_TEST_TENANT/ctx-J_TEST_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
       "tenant": "Niyi_Lab_Tenant",
       "dn": "uni/tn-Niyi_Lab_Tenant/ctx-Niyi_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/ctx-RAD-VRF1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/ctx-RJIO_DATA_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ctx-cursor10_vrf"
     },
     {
       "type": "VRF",
@@ -549,14 +597,74 @@
     {
       "type": "BD",
       "class": "fvBD",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/BD-RadBD1"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/BD-RJIO_DATA_BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/BD-cursor10_app_bd"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/BD-cursor10_web_bd"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
       "tenant": "suar",
       "dn": "uni/tn-suar/BD-suar-bd"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/BD-cursor10_app_bd/subnet-[10.250.102.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/BD-cursor10_web_bd/subnet-[10.250.101.1/24]"
     },
     {
       "type": "AP",
       "class": "fvAp",
       "tenant": "Niyi_Lab_Tenant",
       "dn": "uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/ap-RAD_App"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/ap-RJIO_1"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap"
     },
     {
       "type": "AP",
@@ -569,6 +677,36 @@
       "class": "fvAEPg",
       "tenant": "Niyi_Lab_Tenant",
       "dn": "uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP/epg-Web_EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/ap-RJIO_1/epg-RJIO_DATA"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-app"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-db"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-web"
     },
     {
       "type": "EPG",
@@ -1030,13 +1168,13 @@
     }
   ],
   "faults": {
-    "critical": 6,
+    "critical": 7,
     "major": 2,
-    "minor": 0,
-    "warning": 660,
+    "minor": 3,
+    "warning": 705,
     "info": 0,
-    "cleared": 36,
-    "total": 704
+    "cleared": 10,
+    "total": 727
   },
   "errors": [],
   "note": null

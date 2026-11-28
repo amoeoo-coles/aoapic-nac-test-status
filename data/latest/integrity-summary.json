@@ -1,18 +1,22 @@
 {
   "schema": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "status": "broken",
-  "broken": 4,
-  "warnings": 19,
-  "info": 33,
-  "headline": "BROKEN RELATIONS FOUND - 4 broken, 19 warnings (1 of 10 tenants broken: SnV)",
-  "generated_at": "2026-11-28T11:03:23+11:00",
-  "generated_at_local": "2026-11-28 11:03:23 AEDT",
-  "pulled_at_local": "2026-11-28 11:03:15 AEDT",
+  "broken": 5,
+  "warnings": 22,
+  "info": 42,
+  "headline": "BROKEN RELATIONS FOUND - 5 broken, 22 warnings (2 of 14 tenants broken: J_TEST_TENANT, SnV)",
+  "generated_at": "2026-11-29T08:36:00+11:00",
+  "generated_at_local": "2026-11-29 08:36:00 AEDT",
+  "pulled_at_local": "2026-11-29 08:35:51 AEDT",
   "apic_url": "https://sandboxapicdc.cisco.com",
   "baseline_count": 7,
   "new_tenants": [
+    "cursor_tenant_10",
+    "J_TEST_TENANT",
     "Niyi_Lab_Tenant",
+    "RAD-TN",
+    "RJIO",
     "suar",
     "terraform_tenant_DT"
   ],
@@ -37,12 +41,32 @@
       "subnet": 0,
       "ap": 1,
       "epg": 0,
-      "contract": 4,
-      "filter": 9,
-      "l3out": 1,
+      "contract": 5,
+      "filter": 10,
+      "l3out": 2,
       "broken": 0,
       "warnings": 0,
-      "info": 12,
+      "info": 11,
+      "faults_crit_major": 0,
+      "faults_total": 0,
+      "score": 100,
+      "status": "HEALTHY"
+    },
+    {
+      "tenant": "cursor_tenant_10",
+      "in_baseline": false,
+      "scope": "full",
+      "vrf": 1,
+      "bd": 2,
+      "subnet": 2,
+      "ap": 1,
+      "epg": 3,
+      "contract": 2,
+      "filter": 2,
+      "l3out": 0,
+      "broken": 0,
+      "warnings": 0,
+      "info": 8,
       "faults_crit_major": 0,
       "faults_total": 0,
       "score": 100,
@@ -87,6 +111,26 @@
       "faults_total": 0,
       "score": 100,
       "status": "HEALTHY"
+    },
+    {
+      "tenant": "J_TEST_TENANT",
+      "in_baseline": false,
+      "scope": "full",
+      "vrf": 1,
+      "bd": 0,
+      "subnet": 0,
+      "ap": 0,
+      "epg": 0,
+      "contract": 0,
+      "filter": 0,
+      "l3out": 1,
+      "broken": 1,
+      "warnings": 0,
+      "info": 0,
+      "faults_crit_major": 1,
+      "faults_total": 1,
+      "score": 90,
+      "status": "BROKEN"
     },
     {
       "tenant": "mgmt",
@@ -149,6 +193,46 @@
       "status": "WARN"
     },
     {
+      "tenant": "RAD-TN",
+      "in_baseline": false,
+      "scope": "full",
+      "vrf": 1,
+      "bd": 1,
+      "subnet": 1,
+      "ap": 1,
+      "epg": 1,
+      "contract": 0,
+      "filter": 0,
+      "l3out": 0,
+      "broken": 0,
+      "warnings": 1,
+      "info": 0,
+      "faults_crit_major": 0,
+      "faults_total": 2,
+      "score": 97,
+      "status": "WARN"
+    },
+    {
+      "tenant": "RJIO",
+      "in_baseline": false,
+      "scope": "full",
+      "vrf": 1,
+      "bd": 1,
+      "subnet": 0,
+      "ap": 1,
+      "epg": 1,
+      "contract": 0,
+      "filter": 0,
+      "l3out": 0,
+      "broken": 0,
+      "warnings": 2,
+      "info": 2,
+      "faults_crit_major": 0,
+      "faults_total": 0,
+      "score": 94,
+      "status": "WARN"
+    },
+    {
       "tenant": "ROR",
       "in_baseline": true,
       "scope": "full",
@@ -184,7 +268,7 @@
       "warnings": 1,
       "info": 1,
       "faults_crit_major": 4,
-      "faults_total": 21,
+      "faults_total": 24,
       "score": 57,
       "status": "BROKEN"
     },
@@ -230,6 +314,16 @@
     }
   ],
   "findings": [
+    {
+      "severity": "fail",
+      "check": "Critical fault F0467 (EPG deployment on path failed)",
+      "tenant": "J_TEST_TENANT",
+      "dn": "uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT",
+      "reason": "Configuration failed for uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT node 101 eth1/1 due to Interface Configured For Breakout, debug message: ",
+      "fix": "Check the static path: interface policy group/AAEP, VLAN pool and domain must allow the EPG's encap on that port.",
+      "category": "fault",
+      "system": false
+    },
     {
       "severity": "fail",
       "check": "Critical fault F0467 (EPG deployment on path failed)",
@@ -335,6 +429,36 @@
       "check": "L3 BD without subnet",
       "tenant": "Niyi_Lab_Tenant",
       "dn": "uni/tn-Niyi_Lab_Tenant/BD-Niyi_BD",
+      "reason": "Unicast routing is enabled but the BD has no subnet (no gateway; IP learning without a subnet).",
+      "fix": "Add the gateway subnet, or disable unicast routing if the BD is meant to be Layer-2 only.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "warn",
+      "check": "EPG isolated (no contracts)",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1",
+      "reason": "EPG neither provides nor consumes any contract, so in an enforced VRF it can only talk inside itself.",
+      "fix": "Add provider/consumer contracts for the flows it needs, or remove the EPG if unused.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "warn",
+      "check": "EPG isolated (no contracts)",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/ap-RJIO_1/epg-RJIO_DATA",
+      "reason": "EPG neither provides nor consumes any contract, so in an enforced VRF it can only talk inside itself.",
+      "fix": "Add provider/consumer contracts for the flows it needs, or remove the EPG if unused.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "warn",
+      "check": "L3 BD without subnet",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/BD-RJIO_DATA_BD",
       "reason": "Unicast routing is enabled but the BD has no subnet (no gateway; IP learning without a subnet).",
       "fix": "Add the gateway subnet, or disable unicast routing if the BD is meant to be Layer-2 only.",
       "category": "design",
@@ -533,6 +657,26 @@
     {
       "severity": "info",
       "check": "EPG without domain",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/ap-RJIO_1/epg-RJIO_DATA",
+      "reason": "No domain (fvRsDomAtt): the EPG cannot be deployed on any leaf port or VMM.",
+      "fix": "Associate a physical/VMM domain if the EPG should carry endpoints.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "EPG without static path",
+      "tenant": "RJIO",
+      "dn": "uni/tn-RJIO/ap-RJIO_1/epg-RJIO_DATA",
+      "reason": "No static path bindings (fvRsPathAtt).",
+      "fix": "Expected for VMM/AAEP-bound EPGs; otherwise add static ports.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "EPG without domain",
       "tenant": "ROR",
       "dn": "uni/tn-ROR/ap-ROR_WEB_AP/epg-ROR_DB_EPG",
       "reason": "No domain (fvRsDomAtt): the EPG cannot be deployed on any leaf port or VMM.",
@@ -632,16 +776,6 @@
     },
     {
       "severity": "info",
-      "check": "Contract consumed, never provided",
-      "tenant": "common",
-      "dn": "uni/tn-common/brc-default",
-      "reason": "Consumed by 1 object(s) (e.g. tn-Heroes/ap-Save_The_Planet/esg-inS) but no provider, so it permits no flow. (APIC system default object - informational)",
-      "fix": "Add the provider EPG(s) or remove the consumer relation.",
-      "category": "relation",
-      "system": true
-    },
-    {
-      "severity": "info",
       "check": "Filter unused",
       "tenant": "common",
       "dn": "uni/tn-common/flt-arp",
@@ -722,6 +856,86 @@
     },
     {
       "severity": "info",
+      "check": "EPG without domain",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-app",
+      "reason": "No domain (fvRsDomAtt): the EPG cannot be deployed on any leaf port or VMM.",
+      "fix": "Associate a physical/VMM domain if the EPG should carry endpoints.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "EPG without domain",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-db",
+      "reason": "No domain (fvRsDomAtt): the EPG cannot be deployed on any leaf port or VMM.",
+      "fix": "Associate a physical/VMM domain if the EPG should carry endpoints.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "EPG without domain",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-web",
+      "reason": "No domain (fvRsDomAtt): the EPG cannot be deployed on any leaf port or VMM.",
+      "fix": "Associate a physical/VMM domain if the EPG should carry endpoints.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "EPG without static path",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-app",
+      "reason": "No static path bindings (fvRsPathAtt).",
+      "fix": "Expected for VMM/AAEP-bound EPGs; otherwise add static ports.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "EPG without static path",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-db",
+      "reason": "No static path bindings (fvRsPathAtt).",
+      "fix": "Expected for VMM/AAEP-bound EPGs; otherwise add static ports.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "EPG without static path",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-web",
+      "reason": "No static path bindings (fvRsPathAtt).",
+      "fix": "Expected for VMM/AAEP-bound EPGs; otherwise add static ports.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "L3 BD flooding",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/BD-cursor10_app_bd",
+      "reason": "Routed BD with arpFlood=yes, unkMacUcastAct=flood (legacy/migration style).",
+      "fix": "For a pure L3 BD consider hardware proxy and ARP flooding off.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
+      "check": "L3 BD flooding",
+      "tenant": "cursor_tenant_10",
+      "dn": "uni/tn-cursor_tenant_10/BD-cursor10_web_bd",
+      "reason": "Routed BD with arpFlood=yes, unkMacUcastAct=flood (legacy/migration style).",
+      "fix": "For a pure L3 BD consider hardware proxy and ARP flooding off.",
+      "category": "design",
+      "system": false
+    },
+    {
+      "severity": "info",
       "check": "VRF unused",
       "tenant": "mgmt",
       "dn": "uni/tn-mgmt/ctx-oob",
@@ -794,9 +1008,9 @@
   "recommendations": [
     {
       "title": "Fix the broken relations first",
-      "found": "4 broken relation(s) in 1 tenant(s): Critical fault F0467 (EPG deployment on path failed) (4)",
+      "found": "5 broken relation(s) in 2 tenant(s): Critical fault F0467 (EPG deployment on path failed) (5)",
       "action": "Create the missing targets (VRF, domain, L3Out, device context) or remove the stale relations; missing-target objects never deploy and APIC may silently fall back to tn-common defaults.",
-      "count": 4
+      "count": 5
     },
     {
       "title": "Contract design: no permit-any, keep vzAny/preferred groups deliberate",
@@ -806,15 +1020,15 @@
     },
     {
       "title": "Every contract needs both a provider and a consumer; remove dead/duplicate contracts",
-      "found": "Contract provided, never consumed: 3 (e.g. tn-ROR/brc-ALLOW_ICMP_Ct, tn-ROR/brc-WEB_TO_OUTSIDE); Contract consumed, never provided: 1 (e.g. tn-common/brc-default); Contract unused: 1 (e.g. tn-Heroes/brc-anyy); EPG isolated (no contracts): 4 (e.g. tn-Niyi_Lab_Tenant/ap-Niyi_AP/epg-Web_EPG, tn-suar/ap-suar-app/epg-suar-epg-1)",
+      "found": "Contract provided, never consumed: 3 (e.g. tn-ROR/brc-ALLOW_ICMP_Ct, tn-ROR/brc-WEB_TO_OUTSIDE); Contract unused: 1 (e.g. tn-Heroes/brc-anyy); EPG isolated (no contracts): 6 (e.g. tn-Niyi_Lab_Tenant/ap-Niyi_AP/epg-Web_EPG, tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1)",
       "action": "Model each flow as provider (server side) + consumer (client side) in NaC; delete unused and duplicate contracts (e.g. *-OLD) so the policy matches the intent.",
-      "count": 9
+      "count": 10
     },
     {
       "title": "Make BD settings match their role (L2 vs L3)",
-      "found": "L3 BD without subnet: 4 (e.g. tn-Niyi_Lab_Tenant/BD-Niyi_BD, tn-mgmt/BD-inb); L3 BD flooding: 2 (e.g. tn-ROR/BD-ROR_DB_BD, tn-ROR/BD-ROR_WEB_BD)",
+      "found": "L3 BD without subnet: 5 (e.g. tn-Niyi_Lab_Tenant/BD-Niyi_BD, tn-RJIO/BD-RJIO_DATA_BD); L3 BD flooding: 4 (e.g. tn-ROR/BD-ROR_DB_BD, tn-ROR/BD-ROR_WEB_BD)",
       "action": "L3 BD: unicast routing + gateway subnet, hardware proxy, ARP flooding off, limit IP learning to subnet. L2 BD: unicast routing off, ARP flooding on, unknown unicast flood, no subnets.",
-      "count": 6
+      "count": 9
     },
     {
       "title": "Clean up unused objects",
@@ -824,36 +1038,42 @@
     },
     {
       "title": "Add descriptions",
-      "found": "55 of 60 VRF/BD/AP/EPG/contract/filter/L3Out objects have no description.",
+      "found": "67 of 84 VRF/BD/AP/EPG/contract/filter/L3Out objects have no description.",
       "action": "Set descr on every object (NaC: description:) - owner, purpose, ticket/change ID.",
       "count": null
     },
     {
       "title": "Tag ownership (annotations) for NaC",
-      "found": "56 of 60 objects have no annotation; in use: 'orchestrator:ansible' x4.",
+      "found": "66 of 84 objects have no annotation; in use: 'orchestrator:ansible' x18.",
       "action": "Push everything through NaC/Terraform so objects carry 'orchestrator:terraform' (or a tag such as nac:owner=<team>); objects without it are hand-made and drift-prone.",
       "count": null
     },
     {
       "title": "Adopt one naming convention",
-      "found": "name styles in use: Mixed 27, UPPER_SNAKE 8, lower 25; 0 generic/VLAN/IP-style names (e.g. ).",
+      "found": "name styles in use: Mixed 30, UPPER_SNAKE 15, lower 39; 0 generic/VLAN/IP-style names (e.g. ).",
       "action": "e.g. <app>_VRF, <app>_<tier>_BD, <app>_AP, <tier>_EPG, <consumer>-to-<provider>_CON, <proto>-<port>_FLT; enforce it in the NaC schema/linting.",
       "count": null
     },
     {
       "title": "Bind EPGs to a domain",
-      "found": "no domain: 6, missing domain: 0",
+      "found": "no domain: 10, missing domain: 0",
       "action": "Every EPG that should carry endpoints needs a physical/VMM domain whose VLAN pool covers the encap.",
-      "count": 6
+      "count": 10
     }
   ],
   "robot": {
     "available": true,
-    "total": 71,
-    "passed": 70,
-    "failed": 1,
+    "total": 96,
+    "passed": 94,
+    "failed": 2,
     "skipped": 0,
     "failures": [
+      {
+        "suite": "J TEST TENANT",
+        "test": "Integrity J_TEST_TENANT: no critical or major faults",
+        "reason": "Critical/major faults: ['F0467 critical: Configuration failed for uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT node 101 eth1/1 due to Interface Configured For Breakout, debug message: ']",
+        "kind": "integrity"
+      },
       {
         "suite": "SnV",
         "test": "Integrity SnV: no critical or major faults",
@@ -863,13 +1083,13 @@
     ],
     "run_errors": 0
   },
-  "robot_rc": 1,
+  "robot_rc": 2,
   "faults": {
     "by_severity": {
-      "warning": 27,
-      "critical": 4
+      "warning": 32,
+      "critical": 5
     },
-    "tca": 25,
+    "tca": 30,
     "critical_major": [
       {
         "tenant": "SnV",
@@ -908,6 +1128,16 @@
         "dn": "topology/pod-1/node-101/local/svc-policyelem-id-0/uni/epp/fv-[uni/tn-SnV/ap-Evolution_X/epg-Web]/node-101/stpathatt-[eth1/10]/nwissues/fault-F0467",
         "affected": "uni/tn-SnV/ap-Evolution_X/epg-Web",
         "descr": "Configuration failed for uni/tn-SnV/ap-Evolution_X/epg-Web node 101 eth1/10 due to Port is Member of Port Channel, debug message: port-part-of-port-channel: Port is part of a port-channel with name SnV_FI-1B;",
+        "tca": false,
+        "covered": false
+      },
+      {
+        "tenant": "J_TEST_TENANT",
+        "severity": "critical",
+        "code": "F0467",
+        "dn": "topology/pod-1/node-101/local/svc-policyelem-id-0/resPolCont/rtdOutCont/rtdOutDef-[uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT]/node-101/stpathatt-[eth1/1]/nwissues/fault-F0467",
+        "affected": "uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT",
+        "descr": "Configuration failed for uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT node 101 eth1/1 due to Interface Configured For Breakout, debug message: ",
         "tca": false,
         "covered": false
       }

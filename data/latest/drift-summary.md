@@ -1,9 +1,9 @@
-# ACI drift report: 2026-11-28
+# ACI drift report: 2026-11-29
 
-## DRIFT DETECTED - tests 56/129 passed, 73 failed; 13 added, 73 removed
+## DRIFT DETECTED - tests 56/129 passed, 73 failed; 36 added, 73 removed
 
 - APIC: https://sandboxapicdc.cisco.com
-- Generated: 2026-11-28 11:03:11 AEDT (Australia/Melbourne)
+- Generated: 2026-11-29 08:35:47 AEDT (Australia/Melbourne)
 - Baseline: `baseline/data/` (frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`)
 - Status: `drift`
 
@@ -91,29 +91,52 @@
 
 | Type | Baseline | Current (APIC, all tenants) | Added | Removed |
 |---|---:|---:|---:|---:|
-| Tenant | 16 | 10 | 3 | 9 |
-| VRF | 18 | 11 | 2 | 9 |
-| BD | 23 | 10 | 2 | 15 |
-| Subnet (BD) | 23 | 8 | 0 | 15 |
-| AP | 16 | 11 | 2 | 7 |
-| EPG | 33 | 19 | 4 | 18 |
+| Tenant | 16 | 14 | 7 | 9 |
+| VRF | 18 | 15 | 6 | 9 |
+| BD | 23 | 14 | 6 | 15 |
+| Subnet (BD) | 23 | 11 | 3 | 15 |
+| AP | 16 | 14 | 5 | 7 |
+| EPG | 33 | 24 | 9 | 18 |
 
 Subnets are bridge-domain subnets only (EPG-level subnets are not in the baseline model).
 
-## Added since baseline (13)
+## Added since baseline (36)
 
 | Type | Tenant | DN |
 |---|---|---|
+| Tenant | J_TEST_TENANT | `uni/tn-J_TEST_TENANT` |
 | Tenant | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant` |
+| Tenant | RAD-TN | `uni/tn-RAD-TN` |
+| Tenant | RJIO | `uni/tn-RJIO` |
+| Tenant | cursor_tenant_10 | `uni/tn-cursor_tenant_10` |
 | Tenant | suar | `uni/tn-suar` |
 | Tenant | terraform_tenant_DT | `uni/tn-terraform_tenant_DT` |
+| VRF | J_TEST_TENANT | `uni/tn-J_TEST_TENANT/ctx-J_TEST_VRF` |
 | VRF | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/ctx-Niyi_VRF` |
+| VRF | RAD-TN | `uni/tn-RAD-TN/ctx-RAD-VRF1` |
+| VRF | RJIO | `uni/tn-RJIO/ctx-RJIO_DATA_VRF` |
+| VRF | cursor_tenant_10 | `uni/tn-cursor_tenant_10/ctx-cursor10_vrf` |
 | VRF | suar | `uni/tn-suar/ctx-suar-vrf` |
 | BD | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/BD-Niyi_BD` |
+| BD | RAD-TN | `uni/tn-RAD-TN/BD-RadBD1` |
+| BD | RJIO | `uni/tn-RJIO/BD-RJIO_DATA_BD` |
+| BD | cursor_tenant_10 | `uni/tn-cursor_tenant_10/BD-cursor10_app_bd` |
+| BD | cursor_tenant_10 | `uni/tn-cursor_tenant_10/BD-cursor10_web_bd` |
 | BD | suar | `uni/tn-suar/BD-suar-bd` |
+| Subnet (BD) | RAD-TN | `uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]` |
+| Subnet (BD) | cursor_tenant_10 | `uni/tn-cursor_tenant_10/BD-cursor10_app_bd/subnet-[10.250.102.1/24]` |
+| Subnet (BD) | cursor_tenant_10 | `uni/tn-cursor_tenant_10/BD-cursor10_web_bd/subnet-[10.250.101.1/24]` |
 | AP | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP` |
+| AP | RAD-TN | `uni/tn-RAD-TN/ap-RAD_App` |
+| AP | RJIO | `uni/tn-RJIO/ap-RJIO_1` |
+| AP | cursor_tenant_10 | `uni/tn-cursor_tenant_10/ap-cursor10_ap` |
 | AP | suar | `uni/tn-suar/ap-suar-app` |
 | EPG | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP/epg-Web_EPG` |
+| EPG | RAD-TN | `uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1` |
+| EPG | RJIO | `uni/tn-RJIO/ap-RJIO_1/epg-RJIO_DATA` |
+| EPG | cursor_tenant_10 | `uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-app` |
+| EPG | cursor_tenant_10 | `uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-db` |
+| EPG | cursor_tenant_10 | `uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-web` |
 | EPG | suar | `uni/tn-suar/ap-suar-app/epg-suar-epg-1` |
 | EPG | suar | `uni/tn-suar/ap-suar-app/epg-suar-epg-2` |
 | EPG | suar | `uni/tn-suar/ap-suar-app/epg-suar-epg-3` |
@@ -200,7 +223,7 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 
 | critical | major | minor | warning | info | cleared | total |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6 | 2 | 0 | 660 | 0 | 36 | 704 |
+| 7 | 2 | 3 | 705 | 0 | 10 | 727 |
 
 ## Artifacts
 

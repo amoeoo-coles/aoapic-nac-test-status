@@ -1,33 +1,41 @@
 {
   "schema": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "status": "attention",
   "headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
-  "generated_at": "2026-11-28T11:03:23+11:00",
-  "generated_at_local": "2026-11-28 11:03:23 AEDT",
+  "generated_at": "2026-11-29T08:36:00+11:00",
+  "generated_at_local": "2026-11-29 08:36:00 AEDT",
   "drift": {
     "status": "drift",
-    "headline": "DRIFT DETECTED - tests 56/129 passed, 73 failed; 13 added, 73 removed",
+    "headline": "DRIFT DETECTED - tests 56/129 passed, 73 failed; 36 added, 73 removed",
     "tests": 129,
     "failed": 73,
-    "added": 13,
+    "added": 36,
     "removed": 73,
     "folder": "drift/"
   },
   "integrity": {
     "status": "broken",
-    "headline": "BROKEN RELATIONS FOUND - 4 broken, 19 warnings (1 of 10 tenants broken: SnV)",
-    "broken": 4,
-    "warnings": 19,
+    "headline": "BROKEN RELATIONS FOUND - 5 broken, 22 warnings (2 of 14 tenants broken: J_TEST_TENANT, SnV)",
+    "broken": 5,
+    "warnings": 22,
     "robot": {
-      "total": 71,
-      "passed": 70,
-      "failed": 1
+      "total": 96,
+      "passed": 94,
+      "failed": 2
     },
     "scorecard": [
       {
         "tenant": "common",
         "in_baseline": true,
+        "broken": 0,
+        "warnings": 0,
+        "score": 100,
+        "status": "HEALTHY"
+      },
+      {
+        "tenant": "cursor_tenant_10",
+        "in_baseline": false,
         "broken": 0,
         "warnings": 0,
         "score": 100,
@@ -48,6 +56,14 @@
         "warnings": 0,
         "score": 100,
         "status": "HEALTHY"
+      },
+      {
+        "tenant": "J_TEST_TENANT",
+        "in_baseline": false,
+        "broken": 1,
+        "warnings": 0,
+        "score": 90,
+        "status": "BROKEN"
       },
       {
         "tenant": "mgmt",
@@ -71,6 +87,22 @@
         "broken": 0,
         "warnings": 1,
         "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "RAD-TN",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "RJIO",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
         "status": "WARN"
       },
       {
