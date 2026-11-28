@@ -1,9 +1,9 @@
-# ACI drift report: 2026-11-22
+# ACI drift report: 2026-11-28
 
-## DRIFT DETECTED - tests 56/129 passed, 73 failed; 84 added, 73 removed
+## DRIFT DETECTED - tests 56/129 passed, 73 failed; 13 added, 73 removed
 
 - APIC: https://sandboxapicdc.cisco.com
-- Generated: 2026-11-22 09:25:06 AEDT (Australia/Melbourne)
+- Generated: 2026-11-28 11:03:11 AEDT (Australia/Melbourne)
 - Baseline: `baseline/data/` (frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`)
 - Status: `drift`
 
@@ -91,103 +91,32 @@
 
 | Type | Baseline | Current (APIC, all tenants) | Added | Removed |
 |---|---:|---:|---:|---:|
-| Tenant | 16 | 21 | 14 | 9 |
-| VRF | 18 | 21 | 12 | 9 |
-| BD | 23 | 19 | 11 | 15 |
-| Subnet (BD) | 23 | 19 | 11 | 15 |
-| AP | 16 | 23 | 14 | 7 |
-| EPG | 33 | 37 | 22 | 18 |
+| Tenant | 16 | 10 | 3 | 9 |
+| VRF | 18 | 11 | 2 | 9 |
+| BD | 23 | 10 | 2 | 15 |
+| Subnet (BD) | 23 | 8 | 0 | 15 |
+| AP | 16 | 11 | 2 | 7 |
+| EPG | 33 | 19 | 4 | 18 |
 
 Subnets are bridge-domain subnets only (EPG-level subnets are not in the baseline model).
 
-## Added since baseline (84)
+## Added since baseline (13)
 
 | Type | Tenant | DN |
 |---|---|---|
-| Tenant | CCC-IT | `uni/tn-CCC-IT` |
-| Tenant | CORDELLISSIMO_NETLAB_Tenant | `uni/tn-CORDELLISSIMO_NETLAB_Tenant` |
-| Tenant | Common | `uni/tn-Common` |
-| Tenant | DEV | `uni/tn-DEV` |
-| Tenant | Demo1 | `uni/tn-Demo1` |
-| Tenant | JaimeTenant | `uni/tn-JaimeTenant` |
-| Tenant | LAB-ACI | `uni/tn-LAB-ACI` |
-| Tenant | My-Lab-1 | `uni/tn-My-Lab-1` |
-| Tenant | NKN-IT | `uni/tn-NKN-IT` |
-| Tenant | PROD | `uni/tn-PROD` |
-| Tenant | TN_TESTE | `uni/tn-TN_TESTE` |
-| Tenant | ULISE | `uni/tn-ULISE` |
-| Tenant | hocine_VRF | `uni/tn-hocine_VRF` |
-| Tenant | python3--303 | `uni/tn-python3--303` |
-| VRF | CCC-IT | `uni/tn-CCC-IT/ctx-VRF-BMS` |
-| VRF | Common | `uni/tn-Common/ctx-Default-1` |
-| VRF | DEV | `uni/tn-DEV/ctx-Dev` |
-| VRF | JaimeTenant | `uni/tn-JaimeTenant/ctx-Task_122_VRF` |
-| VRF | LAB-ACI | `uni/tn-LAB-ACI/ctx-LAB-ACI-vrf2` |
-| VRF | LAB-ACI | `uni/tn-LAB-ACI/ctx-LAB-vrf1` |
-| VRF | My-Lab-1 | `uni/tn-My-Lab-1/ctx-VRF-1` |
-| VRF | NKN-IT | `uni/tn-NKN-IT/ctx-VRF-IT` |
-| VRF | PROD | `uni/tn-PROD/ctx-PROD-VRF` |
-| VRF | ROR | `uni/tn-ROR/ctx-VRF_OUT` |
-| VRF | ULISE | `uni/tn-ULISE/ctx-vrf1` |
-| VRF | python3--303 | `uni/tn-python3--303/ctx-python3--303` |
-| BD | CCC-IT | `uni/tn-CCC-IT/BD-BD_BMS` |
-| BD | JaimeTenant | `uni/tn-JaimeTenant/BD-Task_122_BD` |
-| BD | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD1` |
-| BD | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD2` |
-| BD | LAB-ACI | `uni/tn-LAB-ACI/BD-Lab-Web-BD` |
-| BD | My-Lab-1 | `uni/tn-My-Lab-1/BD-VRF-1` |
-| BD | NKN-IT | `uni/tn-NKN-IT/BD-BD_IT` |
-| BD | PROD | `uni/tn-PROD/BD-BD-DB` |
-| BD | PROD | `uni/tn-PROD/BD-BD-WEB` |
-| BD | ROR | `uni/tn-ROR/BD-BG_OUT` |
-| BD | common | `uni/tn-common/BD-BD_TESTE` |
-| Subnet (BD) | CCC-IT | `uni/tn-CCC-IT/BD-BD_BMS/subnet-[10.10.9.1/24]` |
-| Subnet (BD) | JaimeTenant | `uni/tn-JaimeTenant/BD-Task_122_BD/subnet-[10.12.3.1/24]` |
-| Subnet (BD) | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD1/subnet-[10.23.11.1/24]` |
-| Subnet (BD) | LAB-ACI | `uni/tn-LAB-ACI/BD-LAB-BD1/subnet-[10.27.11.1/24]` |
-| Subnet (BD) | LAB-ACI | `uni/tn-LAB-ACI/BD-Lab-Web-BD/subnet-[192.168.233.1/24]` |
-| Subnet (BD) | My-Lab-1 | `uni/tn-My-Lab-1/BD-VRF-1/subnet-[192.168.10.1/24]` |
-| Subnet (BD) | NKN-IT | `uni/tn-NKN-IT/BD-BD_IT/subnet-[10.10.10.1/24]` |
-| Subnet (BD) | PROD | `uni/tn-PROD/BD-BD-DB/subnet-[10.20.20.1/24]` |
-| Subnet (BD) | PROD | `uni/tn-PROD/BD-BD-WEB/subnet-[10.10.10.1/24]` |
-| Subnet (BD) | ROR | `uni/tn-ROR/BD-BG_OUT/subnet-[10.10.212.100/24]` |
-| Subnet (BD) | common | `uni/tn-common/BD-BD_TESTE/subnet-[10.0.1.1/24]` |
-| AP | CCC-IT | `uni/tn-CCC-IT/ap-AP_BMS` |
-| AP | DEV | `uni/tn-DEV/ap-Dev-AP` |
-| AP | Demo1 | `uni/tn-Demo1/ap-app-demo1` |
-| AP | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE` |
-| AP | JaimeTenant | `uni/tn-JaimeTenant/ap-TELEMETRY` |
-| AP | JaimeTenant | `uni/tn-JaimeTenant/ap-WEBSITE` |
-| AP | LAB-ACI | `uni/tn-LAB-ACI/ap-ACI-BD1` |
-| AP | LAB-ACI | `uni/tn-LAB-ACI/ap-LAB-AP02` |
-| AP | My-Lab-1 | `uni/tn-My-Lab-1/ap-App` |
-| AP | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT` |
-| AP | PROD | `uni/tn-PROD/ap-APP-PROFILE` |
-| AP | TN_TESTE | `uni/tn-TN_TESTE/ap-APP_TESTE` |
-| AP | common | `uni/tn-common/ap-kyletesting` |
-| AP | common | `uni/tn-common/ap-testingnew` |
-| EPG | CCC-IT | `uni/tn-CCC-IT/ap-AP_BMS/epg-EPG_APP_BMS` |
-| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Associate` |
-| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Expert` |
-| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Professional` |
-| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-Specialist` |
-| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-USER_epg` |
-| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-app_epg` |
-| EPG | JaimeTenant | `uni/tn-JaimeTenant/ap-DEVNETAPPPROFILE/epg-web_epg` |
-| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-ACI-BD1/epg-ACI-EPG1` |
-| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-ACI-BD1/epg-LAB-EPG2` |
-| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-LAB-AP02/epg-LAB-EPG3` |
-| EPG | LAB-ACI | `uni/tn-LAB-ACI/ap-LAB-AP02/epg-LAB-EPG4` |
-| EPG | My-Lab-1 | `uni/tn-My-Lab-1/ap-App/epg-DB-EPG` |
-| EPG | My-Lab-1 | `uni/tn-My-Lab-1/ap-App/epg-Web-EPG` |
-| EPG | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT/epg-EPG_APP` |
-| EPG | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT/epg-EPG_DB` |
-| EPG | NKN-IT | `uni/tn-NKN-IT/ap-AP_IT/epg-EPG_WEB` |
-| EPG | PROD | `uni/tn-PROD/ap-APP-PROFILE/epg-DB-EPG` |
-| EPG | PROD | `uni/tn-PROD/ap-APP-PROFILE/epg-WEB-EPG` |
-| EPG | ROR | `uni/tn-ROR/ap-ROR_WEB_AP/epg-VLAN_10` |
-| EPG | TN_TESTE | `uni/tn-TN_TESTE/ap-APP_TESTE/epg-EPG_TESTE` |
-| EPG | infra | `uni/tn-infra/ap-access/epg-VLAN605_EPG` |
+| Tenant | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant` |
+| Tenant | suar | `uni/tn-suar` |
+| Tenant | terraform_tenant_DT | `uni/tn-terraform_tenant_DT` |
+| VRF | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/ctx-Niyi_VRF` |
+| VRF | suar | `uni/tn-suar/ctx-suar-vrf` |
+| BD | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/BD-Niyi_BD` |
+| BD | suar | `uni/tn-suar/BD-suar-bd` |
+| AP | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP` |
+| AP | suar | `uni/tn-suar/ap-suar-app` |
+| EPG | Niyi_Lab_Tenant | `uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP/epg-Web_EPG` |
+| EPG | suar | `uni/tn-suar/ap-suar-app/epg-suar-epg-1` |
+| EPG | suar | `uni/tn-suar/ap-suar-app/epg-suar-epg-2` |
+| EPG | suar | `uni/tn-suar/ap-suar-app/epg-suar-epg-3` |
 
 ## Removed since baseline (73)
 
@@ -271,7 +200,7 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 
 | critical | major | minor | warning | info | cleared | total |
 |---:|---:|---:|---:|---:|---:|---:|
-| 59 | 3 | 15 | 590 | 0 | 24 | 691 |
+| 6 | 2 | 0 | 660 | 0 | 36 | 704 |
 
 ## Artifacts
 
