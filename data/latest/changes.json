@@ -1,27 +1,27 @@
 {
  "schema": 1,
- "current": "2026-12-05-0835",
- "previous": "2026-11-29-0835",
- "current_snapshot": "2026-12-05 08:36:03 AEDT",
- "previous_snapshot": "2026-11-29 08:35:51 AEDT",
+ "current": "2026-12-06-0831",
+ "previous": "2026-12-05-0835",
+ "current_snapshot": "2026-12-06 08:32:06 AEDT",
+ "previous_snapshot": "2026-12-05 08:36:03 AEDT",
  "current_status": "attention",
  "current_headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
  "tests": {
   "integrity": {
    "total": {
-    "prev": 96,
-    "now": 154,
-    "delta": 58
+    "prev": 154,
+    "now": 49,
+    "delta": -105
    },
    "passed": {
-    "prev": 94,
-    "now": 148,
-    "delta": 54
+    "prev": 148,
+    "now": 48,
+    "delta": -100
    },
    "failed": {
-    "prev": 2,
-    "now": 6,
-    "delta": 4
+    "prev": 6,
+    "now": 1,
+    "delta": -5
    }
   },
   "drift": {
@@ -31,18 +31,19 @@
     "delta": 0
    },
    "passed": {
-    "prev": 56,
-    "now": 32,
-    "delta": -24
+    "prev": 32,
+    "now": 45,
+    "delta": 13
    },
    "failed": {
-    "prev": 73,
-    "now": 97,
-    "delta": 24
+    "prev": 97,
+    "now": 84,
+    "delta": -13
    }
   }
  },
- "tests_newly_failing": [
+ "tests_newly_failing": [],
+ "tests_fixed": [
   "LAB-IAC-CHAIN :: Integrity LAB-IAC-CHAIN: no critical or major faults",
   "LAB-IAC-ESG :: Integrity LAB-IAC-ESG: no critical or major faults",
   "LAB-IAC-USEG :: Integrity LAB-IAC-USEG: no critical or major faults",
@@ -60,26 +61,15 @@
   "Infra :: Verify AP infra/ave-ctrl",
   "Infra :: Verify BD infra/default",
   "Infra :: Verify VRF infra/overlay-1",
-  "Mgmt :: Verify BD mgmt/inb",
-  "ROR :: Verify AP ROR/ROR_WEB_AP",
-  "ROR :: Verify BD ROR/ROR_DB_BD",
-  "ROR :: Verify BD ROR/ROR_WEB_BD",
-  "ROR :: Verify EPG ROR/ROR_WEB_AP/ROR_DB_EPG",
-  "ROR :: Verify EPG ROR/ROR_WEB_AP/ROR_WEB_EPG",
-  "ROR :: Verify Subnet ROR/ROR_DB_BD/10.33.6.1/24",
-  "ROR :: Verify Subnet ROR/ROR_DB_BD/fd00:a:17:6::1/64",
-  "ROR :: Verify Subnet ROR/ROR_WEB_BD/203.0.113.1/24",
-  "ROR :: Verify Subnet ROR/ROR_WEB_BD/3fff:cb:0:71::1/64",
-  "ROR :: Verify Tenant ROR",
-  "ROR :: Verify VRF ROR/ROR_VRF"
- ],
- "tests_fixed": [
-  "J TEST TENANT :: Integrity J_TEST_TENANT: no critical or major faults"
+  "Mgmt :: Verify BD mgmt/inb"
  ],
  "tenants": {
-  "prev_total": 14,
-  "now_total": 13,
+  "prev_total": 13,
+  "now_total": 7,
   "added": [
+   "DevNetty_byJaime"
+  ],
+  "removed": [
    "Ansible-PROD",
    "Ansible-QA",
    "LAB-IAC-CHAIN",
@@ -88,41 +78,18 @@
    "LAB-IAC-VLANREUSE",
    "TEST"
   ],
-  "removed": [
-   "cursor_tenant_10",
-   "J_TEST_TENANT",
-   "Niyi_Lab_Tenant",
-   "RAD-TN",
-   "RJIO",
-   "ROR",
-   "suar",
-   "terraform_tenant_DT"
-  ],
   "newly_broken": [],
-  "added_broken": [
-   "LAB-IAC-CHAIN",
-   "LAB-IAC-ESG",
-   "LAB-IAC-USEG",
-   "LAB-IAC-VLANREUSE",
-   "TEST"
-  ],
+  "added_broken": [],
   "fixed": [],
-  "status_changes": [
-   {
-    "tenant": "Heroes",
-    "prev": "WARN",
-    "now": "HEALTHY",
-    "prev_score": 85,
-    "now_score": 100
-   }
-  ],
-  "broken_prev": 2,
-  "broken_now": 6
+  "status_changes": [],
+  "broken_prev": 6,
+  "broken_now": 1
  },
  "broken_relations": {
-  "prev": 5,
-  "now": 13,
-  "added": [
+  "prev": 13,
+  "now": 4,
+  "added": [],
+  "resolved": [
    {
     "tenant": "LAB-IAC-CHAIN",
     "check": "Critical fault F0467 (EPG deployment on path failed)",
@@ -178,23 +145,17 @@
     "reason": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-__int_BGP_C9K_M1_L3OUT_topo node 201 eth1/49 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
    }
   ],
-  "resolved": [
-   {
-    "tenant": "J_TEST_TENANT",
-    "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT",
-    "reason": "Configuration failed for uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT node 101 eth1/1 due to Interface Configured For Breakout, debug message: "
-   }
-  ],
   "reason_changed": []
  },
  "warnings": {
-  "prev": 22,
-  "now": 61,
-  "delta": 39
+  "prev": 61,
+  "now": 5,
+  "delta": -56
  },
  "faults": {
-  "new_critical": [
+  "new_critical": [],
+  "new_major": [],
+  "cleared_critical_major": [
    {
     "tenant": "LAB-IAC-CHAIN",
     "severity": "critical",
@@ -259,36 +220,26 @@
     "descr": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-__int_BGP_C9K_M1_L3OUT_topo node 201 eth1/50 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
    }
   ],
-  "new_major": [],
-  "cleared_critical_major": [
-   {
-    "tenant": "J_TEST_TENANT",
-    "severity": "critical",
-    "code": "F0467",
-    "affected": "uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT",
-    "descr": "Configuration failed for uni/tn-J_TEST_TENANT/out-J_TEST_L3OUT node 101 eth1/1 due to Interface Configured For Breakout, debug message: "
-   }
-  ],
   "fabric_totals": {
    "critical": {
-    "prev": 7,
-    "now": 19
+    "prev": 19,
+    "now": 6
    },
    "major": {
-    "prev": 2,
-    "now": 90
+    "prev": 90,
+    "now": 2
    },
    "minor": {
-    "prev": 3,
-    "now": 270
+    "prev": 270,
+    "now": 0
    },
    "warning": {
-    "prev": 705,
-    "now": 737
+    "prev": 737,
+    "now": 677
    },
    "total": {
-    "prev": 727,
-    "now": 1119
+    "prev": 1119,
+    "now": 693
    }
   }
  },
@@ -296,60 +247,86 @@
   {
    "type": "Tenant",
    "baseline": 16,
-   "prev": 14,
-   "now": 13,
-   "delta": -1,
-   "added_vs_baseline": 6,
-   "removed_vs_baseline": 9
+   "prev": 13,
+   "now": 7,
+   "delta": -6,
+   "added_vs_baseline": 1,
+   "removed_vs_baseline": 10
   },
   {
    "type": "VRF",
    "baseline": 18,
-   "prev": 15,
-   "now": 14,
-   "delta": -1,
-   "added_vs_baseline": 6,
+   "prev": 14,
+   "now": 9,
+   "delta": -5,
+   "added_vs_baseline": 1,
    "removed_vs_baseline": 10
   },
   {
    "type": "BD",
    "baseline": 23,
-   "prev": 14,
-   "now": 30,
-   "delta": 16,
-   "added_vs_baseline": 24,
+   "prev": 30,
+   "now": 7,
+   "delta": -23,
+   "added_vs_baseline": 1,
    "removed_vs_baseline": 17
   },
   {
    "type": "Subnet (BD)",
    "baseline": 23,
-   "prev": 11,
-   "now": 29,
-   "delta": 18,
-   "added_vs_baseline": 25,
+   "prev": 29,
+   "now": 5,
+   "delta": -24,
+   "added_vs_baseline": 1,
    "removed_vs_baseline": 19
   },
   {
    "type": "AP",
    "baseline": 16,
-   "prev": 14,
-   "now": 18,
-   "delta": 4,
-   "added_vs_baseline": 10,
+   "prev": 18,
+   "now": 8,
+   "delta": -10,
+   "added_vs_baseline": 0,
    "removed_vs_baseline": 8
   },
   {
    "type": "EPG",
    "baseline": 33,
-   "prev": 24,
-   "now": 47,
-   "delta": 23,
-   "added_vs_baseline": 34,
+   "prev": 47,
+   "now": 13,
+   "delta": -34,
+   "added_vs_baseline": 0,
    "removed_vs_baseline": 20
   }
  ],
  "drift_objects": {
   "appeared": [
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "DevNetty_byJaime",
+    "dn": "uni/tn-DevNetty_byJaime"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "DevNetty_byJaime",
+    "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "DevNetty_byJaime",
+    "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD/subnet-[10.1.1.1/24]"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "DevNetty_byJaime",
+    "dn": "uni/tn-DevNetty_byJaime/ctx-VRF_ANSIBLE"
+   }
+  ],
+  "disappeared_again": [
    {
     "type": "Tenant",
     "class": "fvTenant",
@@ -981,299 +958,14 @@
     "dn": "uni/tn-mgmt/BD-inb/subnet-[10.120.251.1/24]"
    }
   ],
-  "disappeared_again": [
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "J_TEST_TENANT",
-    "dn": "uni/tn-J_TEST_TENANT"
-   },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "J_TEST_TENANT",
-    "dn": "uni/tn-J_TEST_TENANT/ctx-J_TEST_VRF"
-   },
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "Niyi_Lab_Tenant",
-    "dn": "uni/tn-Niyi_Lab_Tenant"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "Niyi_Lab_Tenant",
-    "dn": "uni/tn-Niyi_Lab_Tenant/BD-Niyi_BD"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "Niyi_Lab_Tenant",
-    "dn": "uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "Niyi_Lab_Tenant",
-    "dn": "uni/tn-Niyi_Lab_Tenant/ap-Niyi_AP/epg-Web_EPG"
-   },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "Niyi_Lab_Tenant",
-    "dn": "uni/tn-Niyi_Lab_Tenant/ctx-Niyi_VRF"
-   },
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "RAD-TN",
-    "dn": "uni/tn-RAD-TN"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "RAD-TN",
-    "dn": "uni/tn-RAD-TN/BD-RadBD1"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "RAD-TN",
-    "dn": "uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "RAD-TN",
-    "dn": "uni/tn-RAD-TN/ap-RAD_App"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "RAD-TN",
-    "dn": "uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1"
-   },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "RAD-TN",
-    "dn": "uni/tn-RAD-TN/ctx-RAD-VRF1"
-   },
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "RJIO",
-    "dn": "uni/tn-RJIO"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "RJIO",
-    "dn": "uni/tn-RJIO/BD-RJIO_DATA_BD"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "RJIO",
-    "dn": "uni/tn-RJIO/ap-RJIO_1"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "RJIO",
-    "dn": "uni/tn-RJIO/ap-RJIO_1/epg-RJIO_DATA"
-   },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "RJIO",
-    "dn": "uni/tn-RJIO/ctx-RJIO_DATA_VRF"
-   },
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_app_bd"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_app_bd/subnet-[10.250.102.1/24]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_web_bd"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/BD-cursor10_web_bd/subnet-[10.250.101.1/24]"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-app"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-db"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/ap-cursor10_ap/epg-web"
-   },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "cursor_tenant_10",
-    "dn": "uni/tn-cursor_tenant_10/ctx-cursor10_vrf"
-   },
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "suar",
-    "dn": "uni/tn-suar"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "suar",
-    "dn": "uni/tn-suar/BD-suar-bd"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "suar",
-    "dn": "uni/tn-suar/ap-suar-app"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "suar",
-    "dn": "uni/tn-suar/ap-suar-app/epg-suar-epg-1"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "suar",
-    "dn": "uni/tn-suar/ap-suar-app/epg-suar-epg-2"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "suar",
-    "dn": "uni/tn-suar/ap-suar-app/epg-suar-epg-3"
-   },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "suar",
-    "dn": "uni/tn-suar/ctx-suar-vrf"
-   },
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "terraform_tenant_DT",
-    "dn": "uni/tn-terraform_tenant_DT"
-   }
-  ],
   "newly_removed_from_baseline": [
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/BD-ROR_DB_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/BD-ROR_DB_BD/subnet-[10.33.6.1/24]"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/BD-ROR_DB_BD/subnet-[fd00:a:17:6::1/64]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/BD-ROR_WEB_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/BD-ROR_WEB_BD/subnet-[203.0.113.1/24]"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/BD-ROR_WEB_BD/subnet-[3fff:cb:0:71::1/64]"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/ap-ROR_WEB_AP"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/ap-ROR_WEB_AP/epg-ROR_DB_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/ap-ROR_WEB_AP/epg-ROR_WEB_EPG"
-   },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "ROR",
-    "dn": "uni/tn-ROR/ctx-ROR_VRF"
-   }
-  ],
-  "restored_to_baseline": [
    {
     "type": "Tenant",
     "class": "fvTenant",
     "tenant": "TEST",
     "dn": "uni/tn-TEST"
    }
-  ]
+  ],
+  "restored_to_baseline": []
  }
 }

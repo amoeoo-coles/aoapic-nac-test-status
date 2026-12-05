@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "status": "drift",
   "drift": true,
-  "headline": "DRIFT DETECTED - tests 32/129 passed, 97 failed; 105 added, 83 removed",
-  "generated_at": "2026-12-05T08:35:43+11:00",
-  "generated_at_local": "2026-12-05 08:35:43 AEDT",
+  "headline": "DRIFT DETECTED - tests 45/129 passed, 84 failed; 4 added, 84 removed",
+  "generated_at": "2026-12-06T08:31:46+11:00",
+  "generated_at_local": "2026-12-06 08:31:46 AEDT",
   "apic_url": "https://sandboxapicdc.cisco.com",
-  "nac_test_rc": 97,
+  "nac_test_rc": 84,
   "baseline": {
     "path": "baseline/data",
     "info": "frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`"
@@ -15,87 +15,15 @@
   "tests": {
     "available": true,
     "total": 129,
-    "passed": 32,
-    "failed": 97,
+    "passed": 45,
+    "failed": 84,
     "skipped": 0,
     "failures": [
       {
-        "suite": "Heroes",
-        "test": "Verify Tenant Heroes",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify VRF Heroes/Heroes_Only",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify BD Heroes/Hero_Land",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify Subnet Heroes/Hero_Land/10.1.120.1/22",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify Subnet Heroes/Hero_Land/192.168.120.1/22",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify AP Heroes/Save_The_Planet",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify EPG Heroes/Save_The_Planet/web",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify EPG Heroes/Save_The_Planet/app",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Heroes",
-        "test": "Verify EPG Heroes/Save_The_Planet/db",
-        "kind": "changed",
-        "reason": "Parent suite setup failed:\nUrl: https://sandboxapicdc.cisco.com/api/aaaLogin.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Infra",
-        "test": "Verify VRF infra/overlay-1",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-infra/ctx-overlay-1.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Infra",
-        "test": "Verify BD infra/default",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-infra/BD-default.json Expected status: 500 != 200"
-      },
-      {
-        "suite": "Infra",
-        "test": "Verify AP infra/ave-ctrl",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-infra/ap-ave-ctrl.json Expected status: 500 != 200"
-      },
-      {
         "suite": "MUHC",
         "test": "Verify Tenant MUHC",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-MUHC.json Expected status: 500 != 200"
+        "kind": "missing",
+        "reason": "Object uni/tn-MUHC not found on APIC"
       },
       {
         "suite": "MUHC",
@@ -132,12 +60,6 @@
         "test": "Verify EPG MUHC/LEGACY_APR/VLAN_2701_EPG",
         "kind": "missing",
         "reason": "Object uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2701_EPG not found on APIC"
-      },
-      {
-        "suite": "Mgmt",
-        "test": "Verify BD mgmt/inb",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-mgmt/BD-inb.json Expected status: 500 != 200"
       },
       {
         "suite": "OS1",
@@ -184,8 +106,8 @@
       {
         "suite": "Prod",
         "test": "Verify Tenant prod",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-prod.json Expected status: 500 != 200"
+        "kind": "missing",
+        "reason": "Object uni/tn-prod not found on APIC"
       },
       {
         "suite": "Prod",
@@ -202,8 +124,8 @@
       {
         "suite": "Prod",
         "test": "Verify Subnet prod/10.1.103.0_24/10.1.103.1/24",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-prod/BD-10.1.103.0_24/subnet-%5B10.1.103.1/24%5D.json Expected status: 500 != 200"
+        "kind": "missing",
+        "reason": "Object uni/tn-prod/BD-10.1.103.0_24/subnet-[10.1.103.1/24] not found on APIC"
       },
       {
         "suite": "Prod",
@@ -310,8 +232,8 @@
       {
         "suite": "ROR",
         "test": "Verify Subnet ROR/ROR_DB_BD/fd00:a:17:6::1/64",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-ROR/BD-ROR_DB_BD/subnet-%5Bfd00:a:17:6::1/64%5D.json Expected status: 500 != 200"
+        "kind": "missing",
+        "reason": "Object uni/tn-ROR/BD-ROR_DB_BD/subnet-[fd00:a:17:6::1/64] not found on APIC"
       },
       {
         "suite": "ROR",
@@ -334,8 +256,8 @@
       {
         "suite": "TEST",
         "test": "Verify Tenant TEST",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-TEST.json Expected status: 500 != 200"
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST not found on APIC"
       },
       {
         "suite": "TEST",
@@ -376,8 +298,8 @@
       {
         "suite": "TEST-ABC1",
         "test": "Verify VRF TEST-ABC1/VRF-INT-TESTABC1",
-        "kind": "changed",
-        "reason": "Url: https://sandboxapicdc.cisco.com/api/mo/uni/tn-TEST-ABC1/ctx-VRF-INT-TESTABC1.json Expected status: 500 != 200"
+        "kind": "missing",
+        "reason": "Object uni/tn-TEST-ABC1/ctx-VRF-INT-TESTABC1 not found on APIC"
       },
       {
         "suite": "TEST-ABC1",
@@ -608,48 +530,48 @@
       "type": "Tenant",
       "class": "fvTenant",
       "baseline": 16,
-      "current": 13,
-      "added": 6,
-      "removed": 9
+      "current": 7,
+      "added": 1,
+      "removed": 10
     },
     {
       "type": "VRF",
       "class": "fvCtx",
       "baseline": 18,
-      "current": 14,
-      "added": 6,
+      "current": 9,
+      "added": 1,
       "removed": 10
     },
     {
       "type": "BD",
       "class": "fvBD",
       "baseline": 23,
-      "current": 30,
-      "added": 24,
+      "current": 7,
+      "added": 1,
       "removed": 17
     },
     {
       "type": "Subnet (BD)",
       "class": "fvSubnet",
       "baseline": 23,
-      "current": 29,
-      "added": 25,
+      "current": 5,
+      "added": 1,
       "removed": 19
     },
     {
       "type": "AP",
       "class": "fvAp",
       "baseline": 16,
-      "current": 18,
-      "added": 10,
+      "current": 8,
+      "added": 0,
       "removed": 8
     },
     {
       "type": "EPG",
       "class": "fvAEPg",
       "baseline": 33,
-      "current": 47,
-      "added": 34,
+      "current": 13,
+      "added": 0,
       "removed": 20
     }
   ],
@@ -657,632 +579,26 @@
     {
       "type": "Tenant",
       "class": "fvTenant",
-      "tenant": "Ansible-PROD",
-      "dn": "uni/tn-Ansible-PROD"
-    },
-    {
-      "type": "Tenant",
-      "class": "fvTenant",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA"
-    },
-    {
-      "type": "Tenant",
-      "class": "fvTenant",
-      "tenant": "LAB-IAC-CHAIN",
-      "dn": "uni/tn-LAB-IAC-CHAIN"
-    },
-    {
-      "type": "Tenant",
-      "class": "fvTenant",
-      "tenant": "LAB-IAC-ESG",
-      "dn": "uni/tn-LAB-IAC-ESG"
-    },
-    {
-      "type": "Tenant",
-      "class": "fvTenant",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG"
-    },
-    {
-      "type": "Tenant",
-      "class": "fvTenant",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE"
+      "tenant": "DevNetty_byJaime",
+      "dn": "uni/tn-DevNetty_byJaime"
     },
     {
       "type": "VRF",
       "class": "fvCtx",
-      "tenant": "LAB-IAC-CHAIN",
-      "dn": "uni/tn-LAB-IAC-CHAIN/ctx-VRF1"
-    },
-    {
-      "type": "VRF",
-      "class": "fvCtx",
-      "tenant": "LAB-IAC-ESG",
-      "dn": "uni/tn-LAB-IAC-ESG/ctx-VRF1"
-    },
-    {
-      "type": "VRF",
-      "class": "fvCtx",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/ctx-VRF1"
-    },
-    {
-      "type": "VRF",
-      "class": "fvCtx",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/ctx-VRF1"
-    },
-    {
-      "type": "VRF",
-      "class": "fvCtx",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ctx-TEST_M0_VRF"
-    },
-    {
-      "type": "VRF",
-      "class": "fvCtx",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ctx-TEST_M1_M2_VRF"
+      "tenant": "DevNetty_byJaime",
+      "dn": "uni/tn-DevNetty_byJaime/ctx-VRF_ANSIBLE"
     },
     {
       "type": "BD",
       "class": "fvBD",
-      "tenant": "LAB-IAC-CHAIN",
-      "dn": "uni/tn-LAB-IAC-CHAIN/BD-BD-SRV"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "LAB-IAC-ESG",
-      "dn": "uni/tn-LAB-IAC-ESG/BD-BD-20"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/BD-BD-10"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-A"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-B"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M0_COMPUTE_NFS_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M0_TEST_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M0_VCENTER_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_BACKUP_FRONTEND_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_HOST_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_NFS_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_UCS_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_VMOTION_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_GENERAL_LOM_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_TEST_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_VMGUEST_1_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_BACKUP_FRONTEND_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_HOST_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_NFS_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_UCS_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_VMOTION_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_GENERAL_LOM_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_TEST_BD"
-    },
-    {
-      "type": "BD",
-      "class": "fvBD",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_VMGUEST_1_BD"
+      "tenant": "DevNetty_byJaime",
+      "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD"
     },
     {
       "type": "Subnet (BD)",
       "class": "fvSubnet",
-      "tenant": "LAB-IAC-CHAIN",
-      "dn": "uni/tn-LAB-IAC-CHAIN/BD-BD-SRV/subnet-[10.36.0.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "LAB-IAC-ESG",
-      "dn": "uni/tn-LAB-IAC-ESG/BD-BD-20/subnet-[10.20.20.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/BD-BD-10/subnet-[10.10.10.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-A/subnet-[10.61.0.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-B/subnet-[10.62.0.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M0_COMPUTE_NFS_BD/subnet-[10.90.12.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M0_TEST_BD/subnet-[10.90.100.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M0_VCENTER_BD/subnet-[10.90.56.33/27]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_BACKUP_FRONTEND_BD/subnet-[10.91.32.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_HOST_BD/subnet-[10.91.8.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_NFS_BD/subnet-[10.91.12.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_UCS_BD/subnet-[10.91.4.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_VMOTION_BD/subnet-[10.91.16.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_GENERAL_LOM_BD/subnet-[10.91.28.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_TEST_BD/subnet-[10.91.100.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M1_VMGUEST_1_BD/subnet-[10.91.40.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_BACKUP_FRONTEND_BD/subnet-[10.92.32.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_HOST_BD/subnet-[10.92.8.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_NFS_BD/subnet-[10.92.12.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_UCS_BD/subnet-[10.92.4.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_VMOTION_BD/subnet-[10.92.16.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_GENERAL_LOM_BD/subnet-[10.92.28.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_TEST_BD/subnet-[10.92.100.1/24]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/BD-TEST_M2_VMGUEST_1_BD/subnet-[10.92.40.1/22]"
-    },
-    {
-      "type": "Subnet (BD)",
-      "class": "fvSubnet",
-      "tenant": "mgmt",
-      "dn": "uni/tn-mgmt/BD-inb/subnet-[10.120.251.1/24]"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "Ansible-PROD",
-      "dn": "uni/tn-Ansible-PROD/ap-Hypervisors"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA/ap-Bare-Metals"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA/ap-Hypervisors"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "LAB-IAC-CHAIN",
-      "dn": "uni/tn-LAB-IAC-CHAIN/ap-AP1"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "LAB-IAC-ESG",
-      "dn": "uni/tn-LAB-IAC-ESG/ap-AP1"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M0_ANP"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP"
-    },
-    {
-      "type": "AP",
-      "class": "fvAp",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "Ansible-PROD",
-      "dn": "uni/tn-Ansible-PROD/ap-Hypervisors/epg-Subnet-192-168-1-0"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "Ansible-PROD",
-      "dn": "uni/tn-Ansible-PROD/ap-Hypervisors/epg-Subnet-192-168-2-0"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA/ap-Bare-Metals/epg-Subnet-192-168-13-0"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA/ap-Bare-Metals/epg-Subnet-192-168-14-0"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA/ap-Bare-Metals/epg-Subnet-192-168-15-0"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA/ap-Hypervisors/epg-Subnet-192-168-11-0"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "Ansible-QA",
-      "dn": "uni/tn-Ansible-QA/ap-Hypervisors/epg-Subnet-192-168-12-0"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-CHAIN",
-      "dn": "uni/tn-LAB-IAC-CHAIN/ap-AP1/epg-EPG-SRV"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-ESG",
-      "dn": "uni/tn-LAB-IAC-ESG/ap-AP1/epg-EPG-BASE"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-APP"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-BASE"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-DB"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-USEG",
-      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-WEB"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "LAB-IAC-VLANREUSE",
-      "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-B"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M0_ANP/epg-TEST_COMPUTE_NFS_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M0_ANP/epg-TEST_TEST_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M0_ANP/epg-TEST_VCENTER_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_BACKUP_FRONTEND_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_HOST_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_NFS_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_UCS_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_VMOTION_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_GENERAL_LOM_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_TEST_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_VMGUEST_1_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_BACKUP_FRONTEND_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_HOST_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_NFS_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_UCS_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_VMOTION_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_GENERAL_LOM_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_TEST_EPG"
-    },
-    {
-      "type": "EPG",
-      "class": "fvAEPg",
-      "tenant": "TEST",
-      "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_VMGUEST_1_EPG"
+      "tenant": "DevNetty_byJaime",
+      "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD/subnet-[10.1.1.1/24]"
     }
   ],
   "removed": [
@@ -1303,6 +619,12 @@
       "class": "fvTenant",
       "tenant": "ROR",
       "dn": "uni/tn-ROR"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "TEST",
+      "dn": "uni/tn-TEST"
     },
     {
       "type": "Tenant",
@@ -1786,13 +1108,13 @@
     }
   ],
   "faults": {
-    "critical": 19,
-    "major": 90,
-    "minor": 270,
-    "warning": 737,
+    "critical": 6,
+    "major": 2,
+    "minor": 0,
+    "warning": 677,
     "info": 0,
-    "cleared": 3,
-    "total": 1119
+    "cleared": 8,
+    "total": 693
   },
   "errors": [],
   "note": null

@@ -1,34 +1,28 @@
-# Daily ACI report: 2026-12-05
+# Daily ACI report: 2026-12-06
 
 ## DRIFT DETECTED | BROKEN RELATIONS FOUND
 
-- Generated: 2026-12-05 08:36:58 AEDT
+- Generated: 2026-12-06 08:32:29 AEDT
 - Overall status: `attention`
 
 ## 1. Drift (baseline vs live)
 
-**DRIFT DETECTED - tests 32/129 passed, 97 failed; 105 added, 83 removed**
+**DRIFT DETECTED - tests 45/129 passed, 84 failed; 4 added, 84 removed**
 
 Details: `drift/drift-summary.md`
 
 ## 2. Tenant logical integrity (tenant -> VRF -> BD -> EPG -> contract)
 
-**BROKEN RELATIONS FOUND - 13 broken, 61 warnings (6 of 13 tenants broken: LAB-IAC-CHAIN, LAB-IAC-ESG, LAB-IAC-USEG, LAB-IAC-VLANREUSE, SnV, TEST)**
+**BROKEN RELATIONS FOUND - 4 broken, 5 warnings (1 of 7 tenants broken: SnV)**
 
 | Tenant | Baseline | Broken | Warn | Score | Status |
 |---|---|---:|---:|---:|---|
-| Ansible-PROD | NEW | 0 | 4 | 88 | WARN |
-| Ansible-QA | NEW | 0 | 10 | 70 | WARN |
 | common | yes | 0 | 0 | 100 | HEALTHY |
+| DevNetty_byJaime | NEW | 0 | 1 | 97 | WARN |
 | Heroes | yes | 0 | 0 | 100 | HEALTHY |
 | infra | yes | 0 | 0 | 100 | HEALTHY |
-| LAB-IAC-CHAIN | NEW | 1 | 1 | 87 | BROKEN |
-| LAB-IAC-ESG | NEW | 1 | 1 | 87 | BROKEN |
-| LAB-IAC-USEG | NEW | 1 | 1 | 87 | BROKEN |
-| LAB-IAC-VLANREUSE | NEW | 2 | 2 | 74 | BROKEN |
 | mgmt | yes | 0 | 2 | 94 | WARN |
 | oneaciapp | yes | 0 | 1 | 97 | WARN |
 | SnV | yes | 4 | 1 | 57 | BROKEN |
-| TEST | yes | 4 | 38 | 0 | BROKEN |
 
 Details: `integrity/integrity-summary.md`

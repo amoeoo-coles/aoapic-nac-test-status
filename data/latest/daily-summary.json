@@ -1,46 +1,30 @@
 {
   "schema": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "status": "attention",
   "headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
-  "generated_at": "2026-12-05T08:36:58+11:00",
-  "generated_at_local": "2026-12-05 08:36:58 AEDT",
+  "generated_at": "2026-12-06T08:32:29+11:00",
+  "generated_at_local": "2026-12-06 08:32:29 AEDT",
   "drift": {
     "status": "drift",
-    "headline": "DRIFT DETECTED - tests 32/129 passed, 97 failed; 105 added, 83 removed",
+    "headline": "DRIFT DETECTED - tests 45/129 passed, 84 failed; 4 added, 84 removed",
     "tests": 129,
-    "failed": 97,
-    "added": 105,
-    "removed": 83,
+    "failed": 84,
+    "added": 4,
+    "removed": 84,
     "folder": "drift/"
   },
   "integrity": {
     "status": "broken",
-    "headline": "BROKEN RELATIONS FOUND - 13 broken, 61 warnings (6 of 13 tenants broken: LAB-IAC-CHAIN, LAB-IAC-ESG, LAB-IAC-USEG, LAB-IAC-VLANREUSE, SnV, TEST)",
-    "broken": 13,
-    "warnings": 61,
+    "headline": "BROKEN RELATIONS FOUND - 4 broken, 5 warnings (1 of 7 tenants broken: SnV)",
+    "broken": 4,
+    "warnings": 5,
     "robot": {
-      "total": 154,
-      "passed": 148,
-      "failed": 6
+      "total": 49,
+      "passed": 48,
+      "failed": 1
     },
     "scorecard": [
-      {
-        "tenant": "Ansible-PROD",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 4,
-        "score": 88,
-        "status": "WARN"
-      },
-      {
-        "tenant": "Ansible-QA",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 10,
-        "score": 70,
-        "status": "WARN"
-      },
       {
         "tenant": "common",
         "in_baseline": true,
@@ -48,6 +32,14 @@
         "warnings": 0,
         "score": 100,
         "status": "HEALTHY"
+      },
+      {
+        "tenant": "DevNetty_byJaime",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
       },
       {
         "tenant": "Heroes",
@@ -64,38 +56,6 @@
         "warnings": 0,
         "score": 100,
         "status": "HEALTHY"
-      },
-      {
-        "tenant": "LAB-IAC-CHAIN",
-        "in_baseline": false,
-        "broken": 1,
-        "warnings": 1,
-        "score": 87,
-        "status": "BROKEN"
-      },
-      {
-        "tenant": "LAB-IAC-ESG",
-        "in_baseline": false,
-        "broken": 1,
-        "warnings": 1,
-        "score": 87,
-        "status": "BROKEN"
-      },
-      {
-        "tenant": "LAB-IAC-USEG",
-        "in_baseline": false,
-        "broken": 1,
-        "warnings": 1,
-        "score": 87,
-        "status": "BROKEN"
-      },
-      {
-        "tenant": "LAB-IAC-VLANREUSE",
-        "in_baseline": false,
-        "broken": 2,
-        "warnings": 2,
-        "score": 74,
-        "status": "BROKEN"
       },
       {
         "tenant": "mgmt",
@@ -119,14 +79,6 @@
         "broken": 4,
         "warnings": 1,
         "score": 57,
-        "status": "BROKEN"
-      },
-      {
-        "tenant": "TEST",
-        "in_baseline": true,
-        "broken": 4,
-        "warnings": 38,
-        "score": 0,
         "status": "BROKEN"
       }
     ],
