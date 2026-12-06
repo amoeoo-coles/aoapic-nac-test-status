@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "status": "drift",
   "drift": true,
-  "headline": "DRIFT DETECTED - tests 45/129 passed, 84 failed; 4 added, 84 removed",
-  "generated_at": "2026-12-06T08:31:46+11:00",
-  "generated_at_local": "2026-12-06 08:31:46 AEDT",
+  "headline": "DRIFT DETECTED - tests 46/129 passed, 83 failed; 123 added, 83 removed",
+  "generated_at": "2026-12-07T08:31:12+11:00",
+  "generated_at_local": "2026-12-07 08:31:12 AEDT",
   "apic_url": "https://sandboxapicdc.cisco.com",
-  "nac_test_rc": 84,
+  "nac_test_rc": 83,
   "baseline": {
     "path": "baseline/data",
     "info": "frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`"
@@ -15,8 +15,8 @@
   "tests": {
     "available": true,
     "total": 129,
-    "passed": 45,
-    "failed": 84,
+    "passed": 46,
+    "failed": 83,
     "skipped": 0,
     "failures": [
       {
@@ -102,12 +102,6 @@
         "test": "Verify EPG OS1/APP-Prod/APP-WEB",
         "kind": "missing",
         "reason": "Object uni/tn-OS1/ap-APP-Prod/epg-APP-WEB not found on APIC"
-      },
-      {
-        "suite": "Prod",
-        "test": "Verify Tenant prod",
-        "kind": "missing",
-        "reason": "Object uni/tn-prod not found on APIC"
       },
       {
         "suite": "Prod",
@@ -530,48 +524,48 @@
       "type": "Tenant",
       "class": "fvTenant",
       "baseline": 16,
-      "current": 7,
-      "added": 1,
-      "removed": 10
+      "current": 22,
+      "added": 15,
+      "removed": 9
     },
     {
       "type": "VRF",
       "class": "fvCtx",
       "baseline": 18,
-      "current": 9,
-      "added": 1,
+      "current": 24,
+      "added": 16,
       "removed": 10
     },
     {
       "type": "BD",
       "class": "fvBD",
       "baseline": 23,
-      "current": 7,
-      "added": 1,
+      "current": 31,
+      "added": 25,
       "removed": 17
     },
     {
       "type": "Subnet (BD)",
       "class": "fvSubnet",
       "baseline": 23,
-      "current": 5,
-      "added": 1,
+      "current": 27,
+      "added": 23,
       "removed": 19
     },
     {
       "type": "AP",
       "class": "fvAp",
       "baseline": 16,
-      "current": 8,
-      "added": 0,
+      "current": 25,
+      "added": 17,
       "removed": 8
     },
     {
       "type": "EPG",
       "class": "fvAEPg",
       "baseline": 33,
-      "current": 13,
-      "added": 0,
+      "current": 40,
+      "added": 27,
       "removed": 20
     }
   ],
@@ -579,8 +573,98 @@
     {
       "type": "Tenant",
       "class": "fvTenant",
+      "tenant": "Customer",
+      "dn": "uni/tn-Customer"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
       "tenant": "DevNetty_byJaime",
       "dn": "uni/tn-DevNetty_byJaime"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-CHAIN",
+      "dn": "uni/tn-LAB-IAC-CHAIN"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-ESG",
+      "dn": "uni/tn-LAB-IAC-ESG"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "LAB-IAC-VMM",
+      "dn": "uni/tn-LAB-IAC-VMM"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "TF_LAB_SAMAN",
+      "dn": "uni/tn-TF_LAB_SAMAN"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "Customer",
+      "dn": "uni/tn-Customer/ctx-default"
     },
     {
       "type": "VRF",
@@ -589,16 +673,640 @@
       "dn": "uni/tn-DevNetty_byJaime/ctx-VRF_ANSIBLE"
     },
     {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/ctx-NAC-VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/ctx-KPMG-VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ctx-VRF-PROD"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-CHAIN",
+      "dn": "uni/tn-LAB-IAC-CHAIN/ctx-VRF1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-ESG",
+      "dn": "uni/tn-LAB-IAC-ESG/ctx-VRF1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/ctx-VRF-CONS"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/ctx-VRF-PROV"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/ctx-VRF-SVC"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/ctx-VRF1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/ctx-VRF1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "LAB-IAC-VMM",
+      "dn": "uni/tn-LAB-IAC-VMM/ctx-VRF-VMM"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/ctx-MUNSUR-AVAYA-VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/ctx-RAD-VRF1"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "TF_LAB_SAMAN",
+      "dn": "uni/tn-TF_LAB_SAMAN/ctx-VRF_PROD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "Customer",
+      "dn": "uni/tn-Customer/BD-servers"
+    },
+    {
       "type": "BD",
       "class": "fvBD",
       "tenant": "DevNetty_byJaime",
       "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD"
     },
     {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/BD-NAC-BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/BD-web-BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/BD-KPMG-DB_BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.1.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.2.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.3.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.9.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-CHAIN",
+      "dn": "uni/tn-LAB-IAC-CHAIN/BD-BD-SRV"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-ESG",
+      "dn": "uni/tn-LAB-IAC-ESG/BD-BD-20"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-CONS"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-PROV"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/BD-BD-APP"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/BD-BD-FW-SVC"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/BD-BD-WEB"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/BD-BD-10"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-A"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-B"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "LAB-IAC-VMM",
+      "dn": "uni/tn-LAB-IAC-VMM/BD-BD-10.62.1.0_24"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/BD-RadBD1"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "TF_LAB_SAMAN",
+      "dn": "uni/tn-TF_LAB_SAMAN/BD-BD_10"
+    },
+    {
       "type": "Subnet (BD)",
       "class": "fvSubnet",
       "tenant": "DevNetty_byJaime",
       "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD/subnet-[10.1.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/BD-NAC-BD/subnet-[10.250.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/BD-web-BD/subnet-[10.250.0.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/BD-KPMG-DB_BD/subnet-[10.10.20.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.1.0_24/subnet-[10.61.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.2.0_24/subnet-[10.61.2.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.3.0_24/subnet-[10.61.3.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.9.0_24/subnet-[10.61.9.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-CHAIN",
+      "dn": "uni/tn-LAB-IAC-CHAIN/BD-BD-SRV/subnet-[10.36.0.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-ESG",
+      "dn": "uni/tn-LAB-IAC-ESG/BD-BD-20/subnet-[10.20.20.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-CONS/subnet-[10.67.2.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-PROV/subnet-[10.67.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/BD-BD-APP/subnet-[10.66.2.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/BD-BD-FW-SVC/subnet-[10.66.250.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/BD-BD-WEB/subnet-[10.66.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/BD-BD-10/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-A/subnet-[10.61.0.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/BD-BD-B/subnet-[10.62.0.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "LAB-IAC-VMM",
+      "dn": "uni/tn-LAB-IAC-VMM/BD-BD-10.62.1.0_24/subnet-[10.62.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP/subnet-[10.20.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA/subnet-[10.20.20.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "Customer",
+      "dn": "uni/tn-Customer/ap-all"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/ap-NAC-AP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/ap-web-AP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-CRM"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-PAYROLL"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-SHARED"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-CHAIN",
+      "dn": "uni/tn-LAB-IAC-CHAIN/ap-AP1"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-ESG",
+      "dn": "uni/tn-LAB-IAC-ESG/ap-AP1"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/ap-AP-SVC"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "LAB-IAC-VMM",
+      "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/ap-RAD_App"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "Customer",
+      "dn": "uni/tn-Customer/ap-all/epg-servers"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/ap-NAC-AP/epg-NAC-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/ap-web-AP/epg-web-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "KPMG-TENANT",
+      "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3611"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3612"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3613"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-APPS",
+      "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3614"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-CHAIN",
+      "dn": "uni/tn-LAB-IAC-CHAIN/ap-AP1/epg-EPG-SRV"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-ESG",
+      "dn": "uni/tn-LAB-IAC-ESG/ap-AP1/epg-EPG-BASE"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL/epg-EPG-CONS"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-RTCTL",
+      "dn": "uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL/epg-EPG-PROV"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/ap-AP-SVC/epg-EPG-APP"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-SVC",
+      "dn": "uni/tn-LAB-IAC-SVC/ap-AP-SVC/epg-EPG-WEB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-APP"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-BASE"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-DB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-USEG",
+      "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-WEB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-VLANREUSE",
+      "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-B"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-VMM",
+      "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-ESXI-MGMT"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "LAB-IAC-VMM",
+      "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-WEB"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "MUNSUR-AVAYA-APP",
+      "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "RAD-TN",
+      "dn": "uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "common",
+      "dn": "uni/tn-common/ap-default/epg-deep"
     }
   ],
   "removed": [
@@ -649,12 +1357,6 @@
       "class": "fvTenant",
       "tenant": "UT",
       "dn": "uni/tn-UT"
-    },
-    {
-      "type": "Tenant",
-      "class": "fvTenant",
-      "tenant": "prod",
-      "dn": "uni/tn-prod"
     },
     {
       "type": "Tenant",
@@ -1108,13 +1810,13 @@
     }
   ],
   "faults": {
-    "critical": 6,
-    "major": 2,
-    "minor": 0,
-    "warning": 677,
+    "critical": 9,
+    "major": 31,
+    "minor": 3,
+    "warning": 712,
     "info": 0,
     "cleared": 8,
-    "total": 693
+    "total": 763
   },
   "errors": [],
   "note": null

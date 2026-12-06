@@ -1,27 +1,27 @@
 {
  "schema": 1,
- "current": "2026-12-06-0831",
- "previous": "2026-12-05-0835",
- "current_snapshot": "2026-12-06 08:32:06 AEDT",
- "previous_snapshot": "2026-12-05 08:36:03 AEDT",
+ "current": "2026-12-07-0830",
+ "previous": "2026-12-06-0831",
+ "current_snapshot": "2026-12-07 08:31:30 AEDT",
+ "previous_snapshot": "2026-12-06 08:32:06 AEDT",
  "current_status": "attention",
  "current_headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
  "tests": {
   "integrity": {
    "total": {
-    "prev": 154,
-    "now": 49,
-    "delta": -105
+    "prev": 49,
+    "now": 157,
+    "delta": 108
    },
    "passed": {
-    "prev": 148,
-    "now": 48,
-    "delta": -100
+    "prev": 48,
+    "now": 150,
+    "delta": 102
    },
    "failed": {
-    "prev": 6,
-    "now": 1,
-    "delta": -5
+    "prev": 1,
+    "now": 7,
+    "delta": 6
    }
   },
   "drift": {
@@ -31,215 +31,500 @@
     "delta": 0
    },
    "passed": {
-    "prev": 32,
-    "now": 45,
-    "delta": 13
+    "prev": 45,
+    "now": 46,
+    "delta": 1
    },
    "failed": {
-    "prev": 97,
-    "now": 84,
-    "delta": -13
+    "prev": 84,
+    "now": 83,
+    "delta": -1
    }
   }
  },
- "tests_newly_failing": [],
- "tests_fixed": [
-  "LAB-IAC-CHAIN :: Integrity LAB-IAC-CHAIN: no critical or major faults",
-  "LAB-IAC-ESG :: Integrity LAB-IAC-ESG: no critical or major faults",
-  "LAB-IAC-USEG :: Integrity LAB-IAC-USEG: no critical or major faults",
+ "tests_newly_failing": [
+  "Common :: Integrity contract common/deep: subjects and filters",
+  "Customer :: Integrity Customer: all named relations resolve",
+  "KPMG-TENANT :: Integrity KPMG-TENANT: no critical or major faults",
   "LAB-IAC-VLANREUSE :: Integrity LAB-IAC-VLANREUSE: no critical or major faults",
-  "TEST :: Integrity TEST: no critical or major faults",
-  "Heroes :: Verify AP Heroes/Save_The_Planet",
-  "Heroes :: Verify BD Heroes/Hero_Land",
-  "Heroes :: Verify EPG Heroes/Save_The_Planet/app",
-  "Heroes :: Verify EPG Heroes/Save_The_Planet/db",
-  "Heroes :: Verify EPG Heroes/Save_The_Planet/web",
-  "Heroes :: Verify Subnet Heroes/Hero_Land/10.1.120.1/22",
-  "Heroes :: Verify Subnet Heroes/Hero_Land/192.168.120.1/22",
-  "Heroes :: Verify Tenant Heroes",
-  "Heroes :: Verify VRF Heroes/Heroes_Only",
-  "Infra :: Verify AP infra/ave-ctrl",
-  "Infra :: Verify BD infra/default",
-  "Infra :: Verify VRF infra/overlay-1",
-  "Mgmt :: Verify BD mgmt/inb"
+  "LAB-IAC-VMM :: Integrity LAB-IAC-VMM: no critical or major faults",
+  "MUNSUR-AVAYA-APP :: Integrity MUNSUR-AVAYA-APP: no critical or major faults"
+ ],
+ "tests_fixed": [
+  "Prod :: Verify Tenant prod"
  ],
  "tenants": {
-  "prev_total": 13,
-  "now_total": 7,
+  "prev_total": 7,
+  "now_total": 22,
   "added": [
-   "DevNetty_byJaime"
-  ],
-  "removed": [
-   "Ansible-PROD",
-   "Ansible-QA",
+   "Customer",
+   "INFRAHUB-NAC",
+   "KPMG-TENANT",
+   "LAB-IAC-APPS",
    "LAB-IAC-CHAIN",
    "LAB-IAC-ESG",
+   "LAB-IAC-RTCTL",
+   "LAB-IAC-SVC",
    "LAB-IAC-USEG",
    "LAB-IAC-VLANREUSE",
-   "TEST"
+   "LAB-IAC-VMM",
+   "MUNSUR-AVAYA-APP",
+   "prod",
+   "RAD-TN",
+   "TF_LAB_SAMAN"
   ],
-  "newly_broken": [],
-  "added_broken": [],
+  "removed": [],
+  "newly_broken": [
+   "common"
+  ],
+  "added_broken": [
+   "Customer",
+   "KPMG-TENANT",
+   "LAB-IAC-VLANREUSE",
+   "LAB-IAC-VMM",
+   "MUNSUR-AVAYA-APP"
+  ],
   "fixed": [],
-  "status_changes": [],
-  "broken_prev": 6,
-  "broken_now": 1
+  "status_changes": [
+   {
+    "tenant": "common",
+    "prev": "HEALTHY",
+    "now": "BROKEN",
+    "prev_score": 100,
+    "now_score": 87
+   }
+  ],
+  "broken_prev": 1,
+  "broken_now": 7
  },
  "broken_relations": {
-  "prev": 13,
-  "now": 4,
-  "added": [],
-  "resolved": [
+  "prev": 4,
+  "now": 35,
+  "added": [
    {
-    "tenant": "LAB-IAC-CHAIN",
-    "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-LAB-IAC-CHAIN/ap-AP1/epg-EPG-SRV",
-    "reason": "Configuration failed for uni/tn-LAB-IAC-CHAIN/ap-AP1/epg-EPG-SRV node 101 eth1/37 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
+    "tenant": "Customer",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-Customer/ap-all/epg-servers",
+    "reason": "Domain uni/phys-SHARED_PHYSDOMAIN does not exist (state missing-target)."
    },
    {
-    "tenant": "LAB-IAC-ESG",
-    "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-LAB-IAC-ESG/ap-AP1/epg-EPG-BASE",
-    "reason": "Configuration failed for uni/tn-LAB-IAC-ESG/ap-AP1/epg-EPG-BASE node 101 eth1/38 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:4D:BD:C4:00:00/ip-[10.193.101.25]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.25 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
    },
    {
-    "tenant": "LAB-IAC-USEG",
-    "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-BASE",
-    "reason": "Configuration failed for uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-BASE node 101 eth1/38 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:4D:BD:C4:00:00/ip-[2222::65:19]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:19 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:5D:BD:C4:00:00/ip-[10.193.101.26]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.26 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:5D:BD:C4:00:00/ip-[2222::65:1a]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1a is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:6D:BD:C4:00:00/ip-[10.193.101.27]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.27 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:6D:BD:C4:00:00/ip-[2222::65:1b]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1b is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:7D:BD:C4:00:00/ip-[10.193.101.28]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.28 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:7D:BD:C4:00:00/ip-[2222::65:1c]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1c is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:8D:BD:C4:00:00/ip-[10.193.101.29]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.29 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:8D:BD:C4:00:00/ip-[2222::65:1d]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1d is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:9D:BD:C4:00:00/ip-[10.193.101.30]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.30 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:9D:BD:C4:00:00/ip-[2222::65:1e]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1e is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00/ip-[10.193.101.25]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.25 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00/ip-[2222::65:19]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:19 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00/ip-[10.193.101.26]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.26 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00/ip-[2222::65:1a]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1a is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00/ip-[10.193.101.27]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.27 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00/ip-[2222::65:1b]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1b is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00/ip-[10.193.101.28]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.28 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00/ip-[2222::65:1c]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1c is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00/ip-[10.193.101.29]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.29 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00/ip-[2222::65:1d]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1d is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00/ip-[10.193.101.30]",
+    "reason": "In Tenant KPMG-TENANT, 10.193.101.30 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate ex"
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00/ip-[2222::65:1e]",
+    "reason": "In Tenant KPMG-TENANT, 2222::65:1e is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate exte"
    },
    {
     "tenant": "LAB-IAC-VLANREUSE",
     "check": "Critical fault F0467 (EPG deployment on path failed)",
     "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A",
-    "reason": "Configuration failed for uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A node 101 eth1/39 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
+    "reason": "Configuration failed for uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A node 101 eth1/39 due to Encap Already Used in Another EPG, debug message: encap-already-in-use: Encap (vlan-3610) is already in use by LAB-IAC-VLANREUSE:AP1:EPG-B;"
    },
    {
-    "tenant": "LAB-IAC-VLANREUSE",
-    "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-B",
-    "reason": "Configuration failed for uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-B node 101 eth1/40 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
+    "tenant": "LAB-IAC-VMM",
+    "check": "Major fault F606347",
+    "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-ESXI-MGMT",
+    "reason": "[FSM:FAILED]: Addition or Deletion of Port Group for: (uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-ESXI-MGMT) Tenant: LAB-IAC-VMM associated with either EPG:(Ap: AP-VMM Epg: EPG-ESXI-MGMT) or Services:(LDevInst:   EPpInfo:   ) on VM Controller: LAB-IAC-VC VM Domain: LAB-IAC-VMM-DVS VM Provider: VMware, fai"
    },
    {
-    "tenant": "TEST",
-    "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-L3OUT_EPG",
-    "reason": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-L3OUT_EPG node 201 eth1/50 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
+    "tenant": "LAB-IAC-VMM",
+    "check": "Major fault F606347",
+    "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-WEB",
+    "reason": "[FSM:FAILED]: Addition or Deletion of Port Group for: (uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-WEB) Tenant: LAB-IAC-VMM associated with either EPG:(Ap: AP-VMM Epg: EPG-WEB) or Services:(LDevInst:   EPpInfo:   ) on VM Controller: LAB-IAC-VC VM Domain: LAB-IAC-VMM-DVS VM Provider: VMware, failed with err"
    },
    {
-    "tenant": "TEST",
+    "tenant": "MUNSUR-AVAYA-APP",
     "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-__int_BGP_C9K_M0_M1_L3OUT_topo",
-    "reason": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-__int_BGP_C9K_M0_M1_L3OUT_topo node 201 eth1/50 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP",
+    "reason": "Configuration failed for uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP node 101 eth1/1 due to Invalid Path Configuration,Invalid VLAN Configuration, debug message: invalid-vlan: vlan-100 :Either the EpG is not associated with a domain or the domain does not have this vlan "
    },
    {
-    "tenant": "TEST",
+    "tenant": "MUNSUR-AVAYA-APP",
     "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-L3OUT_EPG",
-    "reason": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-L3OUT_EPG node 201 eth1/49 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA",
+    "reason": "Configuration failed for uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA node 101 eth1/2 due to Invalid Path Configuration,Invalid VLAN Configuration, debug message: invalid-vlan: vlan-120 :Either the EpG is not associated with a domain or the domain does not have this vla"
    },
    {
-    "tenant": "TEST",
-    "check": "Critical fault F0467 (EPG deployment on path failed)",
-    "dn": "uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-__int_BGP_C9K_M1_L3OUT_topo",
-    "reason": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-__int_BGP_C9K_M1_L3OUT_topo node 201 eth1/49 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
+    "tenant": "common",
+    "check": "Subject without filters",
+    "dn": "uni/tn-common/brc-deep/subj-deep",
+    "reason": "Contract subject has no filter, so it permits nothing."
    }
   ],
+  "resolved": [],
   "reason_changed": []
  },
  "warnings": {
-  "prev": 61,
-  "now": 5,
-  "delta": -56
+  "prev": 5,
+  "now": 27,
+  "delta": 22
  },
  "faults": {
-  "new_critical": [],
-  "new_major": [],
-  "cleared_critical_major": [
-   {
-    "tenant": "LAB-IAC-CHAIN",
-    "severity": "critical",
-    "code": "F0467",
-    "affected": "uni/tn-LAB-IAC-CHAIN/ap-AP1/epg-EPG-SRV",
-    "descr": "Configuration failed for uni/tn-LAB-IAC-CHAIN/ap-AP1/epg-EPG-SRV node 101 eth1/37 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
-   },
-   {
-    "tenant": "LAB-IAC-ESG",
-    "severity": "critical",
-    "code": "F0467",
-    "affected": "uni/tn-LAB-IAC-ESG/ap-AP1/epg-EPG-BASE",
-    "descr": "Configuration failed for uni/tn-LAB-IAC-ESG/ap-AP1/epg-EPG-BASE node 101 eth1/38 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
-   },
-   {
-    "tenant": "LAB-IAC-USEG",
-    "severity": "critical",
-    "code": "F0467",
-    "affected": "uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-BASE",
-    "descr": "Configuration failed for uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-BASE node 101 eth1/38 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
-   },
+  "new_critical": [
    {
     "tenant": "LAB-IAC-VLANREUSE",
     "severity": "critical",
     "code": "F0467",
     "affected": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A",
-    "descr": "Configuration failed for uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A node 101 eth1/39 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
+    "descr": "Configuration failed for uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A node 101 eth1/39 due to Encap Already Used in Another EPG, debug message: encap-already-in-use: Encap (vlan-3610) is already in use by LAB-IAC-VLANREUSE:AP1:EPG-B;"
    },
    {
-    "tenant": "LAB-IAC-VLANREUSE",
+    "tenant": "MUNSUR-AVAYA-APP",
     "severity": "critical",
     "code": "F0467",
-    "affected": "uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-B",
-    "descr": "Configuration failed for uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-B node 101 eth1/40 due to Invalid Path Configuration, debug message: invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
+    "affected": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP",
+    "descr": "Configuration failed for uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP node 101 eth1/1 due to Invalid Path Configuration,Invalid VLAN Configuration, debug message: invalid-vlan: vlan-100 :Either the EpG is not associated with a domain or the domain does not have this vlan assigned to it;invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
    },
    {
-    "tenant": "TEST",
+    "tenant": "MUNSUR-AVAYA-APP",
     "severity": "critical",
     "code": "F0467",
-    "affected": "uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-L3OUT_EPG",
-    "descr": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-L3OUT_EPG node 201 eth1/49 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
-   },
-   {
-    "tenant": "TEST",
-    "severity": "critical",
-    "code": "F0467",
-    "affected": "uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-__int_BGP_C9K_M0_M1_L3OUT_topo",
-    "descr": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M0_M1_L3OUT/instP-__int_BGP_C9K_M0_M1_L3OUT_topo node 201 eth1/49 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
-   },
-   {
-    "tenant": "TEST",
-    "severity": "critical",
-    "code": "F0467",
-    "affected": "uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-L3OUT_EPG",
-    "descr": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-L3OUT_EPG node 201 eth1/50 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
-   },
-   {
-    "tenant": "TEST",
-    "severity": "critical",
-    "code": "F0467",
-    "affected": "uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-__int_BGP_C9K_M1_L3OUT_topo",
-    "descr": "Configuration failed for uni/tn-TEST/out-BGP_C9K_M1_L3OUT/instP-__int_BGP_C9K_M1_L3OUT_topo node 201 eth1/50 due to Invalid Path Configuration, debug message: invalid-path: Interface does not exist;"
+    "affected": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA",
+    "descr": "Configuration failed for uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA node 101 eth1/2 due to Invalid Path Configuration,Invalid VLAN Configuration, debug message: invalid-vlan: vlan-120 :Either the EpG is not associated with a domain or the domain does not have this vlan assigned to it;invalid-path: Either the EpG/L3Out is not associated with a domain or the domain does not have this interface assigned to it;"
    }
   ],
+  "new_major": [
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:4D:BD:C4:00:00/ip-[10.193.101.25]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.25 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:4D:BD:C4:00:00/ip-[2222::65:19]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:19 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:5D:BD:C4:00:00/ip-[10.193.101.26]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.26 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:5D:BD:C4:00:00/ip-[2222::65:1a]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1a is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:6D:BD:C4:00:00/ip-[10.193.101.27]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.27 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:6D:BD:C4:00:00/ip-[2222::65:1b]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1b is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:7D:BD:C4:00:00/ip-[10.193.101.28]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.28 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:7D:BD:C4:00:00/ip-[2222::65:1c]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1c is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:8D:BD:C4:00:00/ip-[10.193.101.29]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.29 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:8D:BD:C4:00:00/ip-[2222::65:1d]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1d is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:9D:BD:C4:00:00/ip-[10.193.101.30]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.30 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG/cep-42:9D:BD:C4:00:00/ip-[2222::65:1e]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1e is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00/ip-[10.193.101.25]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.25 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00/ip-[2222::65:19]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:19 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:4D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00/ip-[10.193.101.26]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.26 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00/ip-[2222::65:1a]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1a is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:5D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00/ip-[10.193.101.27]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.27 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00/ip-[2222::65:1b]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1b is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:6D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00/ip-[10.193.101.28]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.28 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00/ip-[2222::65:1c]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1c is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:7D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00/ip-[10.193.101.29]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.29 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00/ip-[2222::65:1d]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1d is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:8D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00/ip-[10.193.101.30]",
+    "descr": "In Tenant KPMG-TENANT, 10.193.101.30 is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "KPMG-TENANT",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00/ip-[2222::65:1e]",
+    "descr": "In Tenant KPMG-TENANT, 2222::65:1e is detected on multiple MACs (Context: 3047424. First 3 fvCEps: uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG/cep-42:9D:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "LAB-IAC-VMM",
+    "severity": "major",
+    "code": "F606347",
+    "affected": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-ESXI-MGMT",
+    "descr": "[FSM:FAILED]: Addition or Deletion of Port Group for: (uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-ESXI-MGMT) Tenant: LAB-IAC-VMM associated with either EPG:(Ap: AP-VMM Epg: EPG-ESXI-MGMT) or Services:(LDevInst:   EPpInfo:   ) on VM Controller: LAB-IAC-VC VM Domain: LAB-IAC-VMM-DVS VM Provider: VMware, failed with error: (TASK:ifc:vmmmgr:CompEpPDAddorDelExtPol)"
+   },
+   {
+    "tenant": "LAB-IAC-VMM",
+    "severity": "major",
+    "code": "F606347",
+    "affected": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-WEB",
+    "descr": "[FSM:FAILED]: Addition or Deletion of Port Group for: (uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-WEB) Tenant: LAB-IAC-VMM associated with either EPG:(Ap: AP-VMM Epg: EPG-WEB) or Services:(LDevInst:   EPpInfo:   ) on VM Controller: LAB-IAC-VC VM Domain: LAB-IAC-VMM-DVS VM Provider: VMware, failed with error: (TASK:ifc:vmmmgr:CompEpPDAddorDelExtPol)"
+   }
+  ],
+  "cleared_critical_major": [],
   "fabric_totals": {
    "critical": {
-    "prev": 19,
-    "now": 6
+    "prev": 6,
+    "now": 9
    },
    "major": {
-    "prev": 90,
-    "now": 2
+    "prev": 2,
+    "now": 31
    },
    "minor": {
-    "prev": 270,
-    "now": 0
+    "prev": 0,
+    "now": 3
    },
    "warning": {
-    "prev": 737,
-    "now": 677
+    "prev": 677,
+    "now": 712
    },
    "total": {
-    "prev": 1119,
-    "now": 693
+    "prev": 693,
+    "now": 763
    }
   }
  },
@@ -247,55 +532,55 @@
   {
    "type": "Tenant",
    "baseline": 16,
-   "prev": 13,
-   "now": 7,
-   "delta": -6,
-   "added_vs_baseline": 1,
-   "removed_vs_baseline": 10
+   "prev": 7,
+   "now": 22,
+   "delta": 15,
+   "added_vs_baseline": 15,
+   "removed_vs_baseline": 9
   },
   {
    "type": "VRF",
    "baseline": 18,
-   "prev": 14,
-   "now": 9,
-   "delta": -5,
-   "added_vs_baseline": 1,
+   "prev": 9,
+   "now": 24,
+   "delta": 15,
+   "added_vs_baseline": 16,
    "removed_vs_baseline": 10
   },
   {
    "type": "BD",
    "baseline": 23,
-   "prev": 30,
-   "now": 7,
-   "delta": -23,
-   "added_vs_baseline": 1,
+   "prev": 7,
+   "now": 31,
+   "delta": 24,
+   "added_vs_baseline": 25,
    "removed_vs_baseline": 17
   },
   {
    "type": "Subnet (BD)",
    "baseline": 23,
-   "prev": 29,
-   "now": 5,
-   "delta": -24,
-   "added_vs_baseline": 1,
+   "prev": 5,
+   "now": 27,
+   "delta": 22,
+   "added_vs_baseline": 23,
    "removed_vs_baseline": 19
   },
   {
    "type": "AP",
    "baseline": 16,
-   "prev": 18,
-   "now": 8,
-   "delta": -10,
-   "added_vs_baseline": 0,
+   "prev": 8,
+   "now": 25,
+   "delta": 17,
+   "added_vs_baseline": 17,
    "removed_vs_baseline": 8
   },
   {
    "type": "EPG",
    "baseline": 33,
-   "prev": 47,
-   "now": 13,
-   "delta": -34,
-   "added_vs_baseline": 0,
+   "prev": 13,
+   "now": 40,
+   "delta": 27,
+   "added_vs_baseline": 27,
    "removed_vs_baseline": 20
   }
  ],
@@ -304,100 +589,254 @@
    {
     "type": "Tenant",
     "class": "fvTenant",
-    "tenant": "DevNetty_byJaime",
-    "dn": "uni/tn-DevNetty_byJaime"
+    "tenant": "Customer",
+    "dn": "uni/tn-Customer"
    },
    {
     "type": "BD",
     "class": "fvBD",
-    "tenant": "DevNetty_byJaime",
-    "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD"
+    "tenant": "Customer",
+    "dn": "uni/tn-Customer/BD-servers"
    },
    {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "DevNetty_byJaime",
-    "dn": "uni/tn-DevNetty_byJaime/BD-PROD_BD/subnet-[10.1.1.1/24]"
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "Customer",
+    "dn": "uni/tn-Customer/ap-all"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "Customer",
+    "dn": "uni/tn-Customer/ap-all/epg-servers"
    },
    {
     "type": "VRF",
     "class": "fvCtx",
-    "tenant": "DevNetty_byJaime",
-    "dn": "uni/tn-DevNetty_byJaime/ctx-VRF_ANSIBLE"
-   }
-  ],
-  "disappeared_again": [
-   {
-    "type": "Tenant",
-    "class": "fvTenant",
-    "tenant": "Ansible-PROD",
-    "dn": "uni/tn-Ansible-PROD"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "Ansible-PROD",
-    "dn": "uni/tn-Ansible-PROD/ap-Hypervisors"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "Ansible-PROD",
-    "dn": "uni/tn-Ansible-PROD/ap-Hypervisors/epg-Subnet-192-168-1-0"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "Ansible-PROD",
-    "dn": "uni/tn-Ansible-PROD/ap-Hypervisors/epg-Subnet-192-168-2-0"
+    "tenant": "Customer",
+    "dn": "uni/tn-Customer/ctx-default"
    },
    {
     "type": "Tenant",
     "class": "fvTenant",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA"
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/BD-NAC-BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/BD-NAC-BD/subnet-[10.250.1.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/BD-web-BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/BD-web-BD/subnet-[10.250.0.1/24]"
    },
    {
     "type": "AP",
     "class": "fvAp",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA/ap-Bare-Metals"
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/ap-NAC-AP"
    },
    {
     "type": "EPG",
     "class": "fvAEPg",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA/ap-Bare-Metals/epg-Subnet-192-168-13-0"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA/ap-Bare-Metals/epg-Subnet-192-168-14-0"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA/ap-Bare-Metals/epg-Subnet-192-168-15-0"
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/ap-NAC-AP/epg-NAC-EPG"
    },
    {
     "type": "AP",
     "class": "fvAp",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA/ap-Hypervisors"
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/ap-web-AP"
    },
    {
     "type": "EPG",
     "class": "fvAEPg",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA/ap-Hypervisors/epg-Subnet-192-168-11-0"
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/ap-web-AP/epg-web-EPG"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/ctx-NAC-VRF"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/BD-KPMG-DB_BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/BD-KPMG-DB_BD/subnet-[10.10.20.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD/subnet-[10.10.10.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP"
    },
    {
     "type": "EPG",
     "class": "fvAEPg",
-    "tenant": "Ansible-QA",
-    "dn": "uni/tn-Ansible-QA/ap-Hypervisors/epg-Subnet-192-168-12-0"
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "KPMG-TENANT",
+    "dn": "uni/tn-KPMG-TENANT/ctx-KPMG-VRF"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.1.0_24"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.1.0_24/subnet-[10.61.1.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.2.0_24"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.2.0_24/subnet-[10.61.2.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.3.0_24"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.3.0_24/subnet-[10.61.3.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.9.0_24"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/BD-BD-10.61.9.0_24/subnet-[10.61.9.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-CRM"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3611"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3612"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3613"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3614"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-PAYROLL"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ap-AP-SHARED"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "LAB-IAC-APPS",
+    "dn": "uni/tn-LAB-IAC-APPS/ctx-VRF-PROD"
    },
    {
     "type": "Tenant",
@@ -470,6 +909,132 @@
     "class": "fvCtx",
     "tenant": "LAB-IAC-ESG",
     "dn": "uni/tn-LAB-IAC-ESG/ctx-VRF1"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-CONS"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-CONS/subnet-[10.67.2.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-PROV"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/BD-BD-PROV/subnet-[10.67.1.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL/epg-EPG-CONS"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL/epg-EPG-PROV"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/ctx-VRF-CONS"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "LAB-IAC-RTCTL",
+    "dn": "uni/tn-LAB-IAC-RTCTL/ctx-VRF-PROV"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/BD-BD-APP"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/BD-BD-APP/subnet-[10.66.2.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/BD-BD-FW-SVC"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/BD-BD-FW-SVC/subnet-[10.66.250.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/BD-BD-WEB"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/BD-BD-WEB/subnet-[10.66.1.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/ap-AP-SVC"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/ap-AP-SVC/epg-EPG-APP"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/ap-AP-SVC/epg-EPG-WEB"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "LAB-IAC-SVC",
+    "dn": "uni/tn-LAB-IAC-SVC/ctx-VRF-SVC"
    },
    {
     "type": "Tenant",
@@ -580,392 +1145,171 @@
     "dn": "uni/tn-LAB-IAC-VLANREUSE/ctx-VRF1"
    },
    {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M0_COMPUTE_NFS_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M0_COMPUTE_NFS_BD/subnet-[10.90.12.1/22]"
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "LAB-IAC-VMM",
+    "dn": "uni/tn-LAB-IAC-VMM"
    },
    {
     "type": "BD",
     "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M0_TEST_BD"
+    "tenant": "LAB-IAC-VMM",
+    "dn": "uni/tn-LAB-IAC-VMM/BD-BD-10.62.1.0_24"
    },
    {
     "type": "Subnet (BD)",
     "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M0_TEST_BD/subnet-[10.90.100.1/24]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M0_VCENTER_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M0_VCENTER_BD/subnet-[10.90.56.33/27]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_BACKUP_FRONTEND_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_BACKUP_FRONTEND_BD/subnet-[10.91.32.1/24]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_HOST_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_HOST_BD/subnet-[10.91.8.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_NFS_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_NFS_BD/subnet-[10.91.12.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_UCS_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_UCS_BD/subnet-[10.91.4.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_VMOTION_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_COMPUTE_VMOTION_BD/subnet-[10.91.16.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_GENERAL_LOM_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_GENERAL_LOM_BD/subnet-[10.91.28.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_TEST_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_TEST_BD/subnet-[10.91.100.1/24]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_VMGUEST_1_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M1_VMGUEST_1_BD/subnet-[10.91.40.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_BACKUP_FRONTEND_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_BACKUP_FRONTEND_BD/subnet-[10.92.32.1/24]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_HOST_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_HOST_BD/subnet-[10.92.8.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_NFS_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_NFS_BD/subnet-[10.92.12.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_UCS_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_UCS_BD/subnet-[10.92.4.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_VMOTION_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_COMPUTE_VMOTION_BD/subnet-[10.92.16.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_GENERAL_LOM_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_GENERAL_LOM_BD/subnet-[10.92.28.1/22]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_TEST_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_TEST_BD/subnet-[10.92.100.1/24]"
-   },
-   {
-    "type": "BD",
-    "class": "fvBD",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_VMGUEST_1_BD"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/BD-TEST_M2_VMGUEST_1_BD/subnet-[10.92.40.1/22]"
+    "tenant": "LAB-IAC-VMM",
+    "dn": "uni/tn-LAB-IAC-VMM/BD-BD-10.62.1.0_24/subnet-[10.62.1.1/24]"
    },
    {
     "type": "AP",
     "class": "fvAp",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M0_ANP"
+    "tenant": "LAB-IAC-VMM",
+    "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM"
    },
    {
     "type": "EPG",
     "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M0_ANP/epg-TEST_COMPUTE_NFS_EPG"
+    "tenant": "LAB-IAC-VMM",
+    "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-ESXI-MGMT"
    },
    {
     "type": "EPG",
     "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M0_ANP/epg-TEST_TEST_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M0_ANP/epg-TEST_VCENTER_EPG"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_BACKUP_FRONTEND_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_HOST_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_NFS_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_UCS_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_COMPUTE_VMOTION_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_GENERAL_LOM_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_TEST_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M1_ANP/epg-TEST_VMGUEST_1_EPG"
-   },
-   {
-    "type": "AP",
-    "class": "fvAp",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_BACKUP_FRONTEND_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_HOST_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_NFS_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_UCS_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_COMPUTE_VMOTION_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_GENERAL_LOM_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_TEST_EPG"
-   },
-   {
-    "type": "EPG",
-    "class": "fvAEPg",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ap-TEST_M2_ANP/epg-TEST_VMGUEST_1_EPG"
+    "tenant": "LAB-IAC-VMM",
+    "dn": "uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-WEB"
    },
    {
     "type": "VRF",
     "class": "fvCtx",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ctx-TEST_M0_VRF"
+    "tenant": "LAB-IAC-VMM",
+    "dn": "uni/tn-LAB-IAC-VMM/ctx-VRF-VMM"
    },
-   {
-    "type": "VRF",
-    "class": "fvCtx",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST/ctx-TEST_M1_M2_VRF"
-   },
-   {
-    "type": "Subnet (BD)",
-    "class": "fvSubnet",
-    "tenant": "mgmt",
-    "dn": "uni/tn-mgmt/BD-inb/subnet-[10.120.251.1/24]"
-   }
-  ],
-  "newly_removed_from_baseline": [
    {
     "type": "Tenant",
     "class": "fvTenant",
-    "tenant": "TEST",
-    "dn": "uni/tn-TEST"
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP/subnet-[10.20.10.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA/subnet-[10.20.20.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "MUNSUR-AVAYA-APP",
+    "dn": "uni/tn-MUNSUR-AVAYA-APP/ctx-MUNSUR-AVAYA-VRF"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/BD-RadBD1"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/ap-RAD_App"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "RAD-TN",
+    "dn": "uni/tn-RAD-TN/ctx-RAD-VRF1"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "TF_LAB_SAMAN",
+    "dn": "uni/tn-TF_LAB_SAMAN"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "TF_LAB_SAMAN",
+    "dn": "uni/tn-TF_LAB_SAMAN/BD-BD_10"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "TF_LAB_SAMAN",
+    "dn": "uni/tn-TF_LAB_SAMAN/ctx-VRF_PROD"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "common",
+    "dn": "uni/tn-common/ap-default/epg-deep"
    }
   ],
-  "restored_to_baseline": []
+  "disappeared_again": [],
+  "newly_removed_from_baseline": [],
+  "restored_to_baseline": [
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "prod",
+    "dn": "uni/tn-prod"
+   }
+  ]
  }
 }

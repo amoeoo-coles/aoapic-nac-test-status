@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "status": "attention",
+  "headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
+  "generated_at": "2026-12-07T08:32:17+11:00",
+  "generated_at_local": "2026-12-07 08:32:17 AEDT",
+  "drift": {
+    "status": "drift",
+    "headline": "DRIFT DETECTED - tests 46/129 passed, 83 failed; 123 added, 83 removed",
+    "tests": 129,
+    "failed": 83,
+    "added": 123,
+    "removed": 83,
+    "folder": "drift/"
+  },
+  "integrity": {
+    "status": "broken",
+    "headline": "BROKEN RELATIONS FOUND - 35 broken, 27 warnings (7 of 22 tenants broken: Customer, KPMG-TENANT, LAB-IAC-VLANREUSE, LAB-IAC-VMM, MUNSUR-AVAYA-APP, SnV, common)",
+    "broken": 35,
+    "warnings": 27,
+    "robot": {
+      "total": 157,
+      "passed": 150,
+      "failed": 7
+    },
+    "scorecard": [
+      {
+        "tenant": "common",
+        "in_baseline": true,
+        "broken": 1,
+        "warnings": 1,
+        "score": 87,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "Customer",
+        "in_baseline": false,
+        "broken": 1,
+        "warnings": 1,
+        "score": 87,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "DevNetty_byJaime",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "Heroes",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 0,
+        "score": 100,
+        "status": "HEALTHY"
+      },
+      {
+        "tenant": "infra",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 0,
+        "score": 100,
+        "status": "HEALTHY"
+      },
+      {
+        "tenant": "INFRAHUB-NAC",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
+        "status": "WARN"
+      },
+      {
+        "tenant": "KPMG-TENANT",
+        "in_baseline": false,
+        "broken": 24,
+        "warnings": 0,
+        "score": 0,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "LAB-IAC-APPS",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 4,
+        "score": 88,
+        "status": "WARN"
+      },
+      {
+        "tenant": "LAB-IAC-CHAIN",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "LAB-IAC-ESG",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "LAB-IAC-RTCTL",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "LAB-IAC-SVC",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "LAB-IAC-USEG",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "LAB-IAC-VLANREUSE",
+        "in_baseline": false,
+        "broken": 1,
+        "warnings": 2,
+        "score": 84,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "LAB-IAC-VMM",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 2,
+        "score": 74,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "mgmt",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
+        "status": "WARN"
+      },
+      {
+        "tenant": "MUNSUR-AVAYA-APP",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 1,
+        "score": 77,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "oneaciapp",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "prod",
+        "in_baseline": true,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "RAD-TN",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "SnV",
+        "in_baseline": true,
+        "broken": 4,
+        "warnings": 1,
+        "score": 57,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "TF_LAB_SAMAN",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
+        "status": "WARN"
+      }
+    ],
+    "folder": "integrity/"
+  }
+}

@@ -1,15 +1,15 @@
-# ACI drift report: 2026-12-06
+# ACI drift report: 2026-12-07
 
-## DRIFT DETECTED - tests 45/129 passed, 84 failed; 4 added, 84 removed
+## DRIFT DETECTED - tests 46/129 passed, 83 failed; 123 added, 83 removed
 
 - APIC: https://sandboxapicdc.cisco.com
-- Generated: 2026-12-06 08:31:46 AEDT (Australia/Melbourne)
+- Generated: 2026-12-07 08:31:12 AEDT (Australia/Melbourne)
 - Baseline: `baseline/data/` (frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`)
 - Status: `drift`
 
 ## nac-test
 
-- Tests: **129** total, **45** passed, **84** failed, 0 skipped (nac-test exit code 84)
+- Tests: **129** total, **46** passed, **83** failed, 0 skipped (nac-test exit code 83)
 
 | Suite | Test | Kind | Reason |
 |---|---|---|---|
@@ -27,7 +27,6 @@
 | OS1 | Verify Subnet OS1/vlan/10.10.10.1/24 | missing | Object uni/tn-OS1/BD-vlan/subnet-[10.10.10.1/24] not found on APIC |
 | OS1 | Verify AP OS1/APP-Prod | missing | Object uni/tn-OS1/ap-APP-Prod not found on APIC |
 | OS1 | Verify EPG OS1/APP-Prod/APP-WEB | missing | Object uni/tn-OS1/ap-APP-Prod/epg-APP-WEB not found on APIC |
-| Prod | Verify Tenant prod | missing | Object uni/tn-prod not found on APIC |
 | Prod | Verify VRF prod/prod.prod-vrf | missing | Object uni/tn-prod/ctx-prod.prod-vrf not found on APIC |
 | Prod | Verify BD prod/10.1.103.0_24 | missing | Object uni/tn-prod/BD-10.1.103.0_24 not found on APIC |
 | Prod | Verify Subnet prod/10.1.103.0_24/10.1.103.1/24 | missing | Object uni/tn-prod/BD-10.1.103.0_24/subnet-[10.1.103.1/24] not found on APIC |
@@ -102,25 +101,144 @@
 
 | Type | Baseline | Current (APIC, all tenants) | Added | Removed |
 |---|---:|---:|---:|---:|
-| Tenant | 16 | 7 | 1 | 10 |
-| VRF | 18 | 9 | 1 | 10 |
-| BD | 23 | 7 | 1 | 17 |
-| Subnet (BD) | 23 | 5 | 1 | 19 |
-| AP | 16 | 8 | 0 | 8 |
-| EPG | 33 | 13 | 0 | 20 |
+| Tenant | 16 | 22 | 15 | 9 |
+| VRF | 18 | 24 | 16 | 10 |
+| BD | 23 | 31 | 25 | 17 |
+| Subnet (BD) | 23 | 27 | 23 | 19 |
+| AP | 16 | 25 | 17 | 8 |
+| EPG | 33 | 40 | 27 | 20 |
 
 Subnets are bridge-domain subnets only (EPG-level subnets are not in the baseline model).
 
-## Added since baseline (4)
+## Added since baseline (123)
 
 | Type | Tenant | DN |
 |---|---|---|
+| Tenant | Customer | `uni/tn-Customer` |
 | Tenant | DevNetty_byJaime | `uni/tn-DevNetty_byJaime` |
+| Tenant | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC` |
+| Tenant | KPMG-TENANT | `uni/tn-KPMG-TENANT` |
+| Tenant | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS` |
+| Tenant | LAB-IAC-CHAIN | `uni/tn-LAB-IAC-CHAIN` |
+| Tenant | LAB-IAC-ESG | `uni/tn-LAB-IAC-ESG` |
+| Tenant | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL` |
+| Tenant | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC` |
+| Tenant | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG` |
+| Tenant | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE` |
+| Tenant | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM` |
+| Tenant | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP` |
+| Tenant | RAD-TN | `uni/tn-RAD-TN` |
+| Tenant | TF_LAB_SAMAN | `uni/tn-TF_LAB_SAMAN` |
+| VRF | Customer | `uni/tn-Customer/ctx-default` |
 | VRF | DevNetty_byJaime | `uni/tn-DevNetty_byJaime/ctx-VRF_ANSIBLE` |
+| VRF | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ctx-NAC-VRF` |
+| VRF | KPMG-TENANT | `uni/tn-KPMG-TENANT/ctx-KPMG-VRF` |
+| VRF | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ctx-VRF-PROD` |
+| VRF | LAB-IAC-CHAIN | `uni/tn-LAB-IAC-CHAIN/ctx-VRF1` |
+| VRF | LAB-IAC-ESG | `uni/tn-LAB-IAC-ESG/ctx-VRF1` |
+| VRF | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/ctx-VRF-CONS` |
+| VRF | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/ctx-VRF-PROV` |
+| VRF | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/ctx-VRF-SVC` |
+| VRF | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/ctx-VRF1` |
+| VRF | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/ctx-VRF1` |
+| VRF | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/ctx-VRF-VMM` |
+| VRF | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ctx-MUNSUR-AVAYA-VRF` |
+| VRF | RAD-TN | `uni/tn-RAD-TN/ctx-RAD-VRF1` |
+| VRF | TF_LAB_SAMAN | `uni/tn-TF_LAB_SAMAN/ctx-VRF_PROD` |
+| BD | Customer | `uni/tn-Customer/BD-servers` |
 | BD | DevNetty_byJaime | `uni/tn-DevNetty_byJaime/BD-PROD_BD` |
+| BD | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-NAC-BD` |
+| BD | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-web-BD` |
+| BD | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-DB_BD` |
+| BD | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD` |
+| BD | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.1.0_24` |
+| BD | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.2.0_24` |
+| BD | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.3.0_24` |
+| BD | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.9.0_24` |
+| BD | LAB-IAC-CHAIN | `uni/tn-LAB-IAC-CHAIN/BD-BD-SRV` |
+| BD | LAB-IAC-ESG | `uni/tn-LAB-IAC-ESG/BD-BD-20` |
+| BD | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/BD-BD-CONS` |
+| BD | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/BD-BD-PROV` |
+| BD | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/BD-BD-APP` |
+| BD | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/BD-BD-FW-SVC` |
+| BD | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/BD-BD-WEB` |
+| BD | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/BD-BD-10` |
+| BD | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/BD-BD-A` |
+| BD | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/BD-BD-B` |
+| BD | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/BD-BD-10.62.1.0_24` |
+| BD | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP` |
+| BD | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA` |
+| BD | RAD-TN | `uni/tn-RAD-TN/BD-RadBD1` |
+| BD | TF_LAB_SAMAN | `uni/tn-TF_LAB_SAMAN/BD-BD_10` |
 | Subnet (BD) | DevNetty_byJaime | `uni/tn-DevNetty_byJaime/BD-PROD_BD/subnet-[10.1.1.1/24]` |
+| Subnet (BD) | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-NAC-BD/subnet-[10.250.1.1/24]` |
+| Subnet (BD) | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-web-BD/subnet-[10.250.0.1/24]` |
+| Subnet (BD) | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-DB_BD/subnet-[10.10.20.1/24]` |
+| Subnet (BD) | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD/subnet-[10.10.10.1/24]` |
+| Subnet (BD) | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.1.0_24/subnet-[10.61.1.1/24]` |
+| Subnet (BD) | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.2.0_24/subnet-[10.61.2.1/24]` |
+| Subnet (BD) | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.3.0_24/subnet-[10.61.3.1/24]` |
+| Subnet (BD) | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/BD-BD-10.61.9.0_24/subnet-[10.61.9.1/24]` |
+| Subnet (BD) | LAB-IAC-CHAIN | `uni/tn-LAB-IAC-CHAIN/BD-BD-SRV/subnet-[10.36.0.1/24]` |
+| Subnet (BD) | LAB-IAC-ESG | `uni/tn-LAB-IAC-ESG/BD-BD-20/subnet-[10.20.20.1/24]` |
+| Subnet (BD) | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/BD-BD-CONS/subnet-[10.67.2.1/24]` |
+| Subnet (BD) | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/BD-BD-PROV/subnet-[10.67.1.1/24]` |
+| Subnet (BD) | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/BD-BD-APP/subnet-[10.66.2.1/24]` |
+| Subnet (BD) | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/BD-BD-FW-SVC/subnet-[10.66.250.1/24]` |
+| Subnet (BD) | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/BD-BD-WEB/subnet-[10.66.1.1/24]` |
+| Subnet (BD) | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/BD-BD-10/subnet-[10.10.10.1/24]` |
+| Subnet (BD) | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/BD-BD-A/subnet-[10.61.0.1/24]` |
+| Subnet (BD) | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/BD-BD-B/subnet-[10.62.0.1/24]` |
+| Subnet (BD) | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/BD-BD-10.62.1.0_24/subnet-[10.62.1.1/24]` |
+| Subnet (BD) | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP/subnet-[10.20.10.1/24]` |
+| Subnet (BD) | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA/subnet-[10.20.20.1/24]` |
+| Subnet (BD) | RAD-TN | `uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]` |
+| AP | Customer | `uni/tn-Customer/ap-all` |
+| AP | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-NAC-AP` |
+| AP | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-web-AP` |
+| AP | KPMG-TENANT | `uni/tn-KPMG-TENANT/ap-KPMG-APP` |
+| AP | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-CRM` |
+| AP | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-NETWORK` |
+| AP | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-PAYROLL` |
+| AP | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-SHARED` |
+| AP | LAB-IAC-CHAIN | `uni/tn-LAB-IAC-CHAIN/ap-AP1` |
+| AP | LAB-IAC-ESG | `uni/tn-LAB-IAC-ESG/ap-AP1` |
+| AP | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL` |
+| AP | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/ap-AP-SVC` |
+| AP | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/ap-AP1` |
+| AP | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/ap-AP1` |
+| AP | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/ap-AP-VMM` |
+| AP | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE` |
+| AP | RAD-TN | `uni/tn-RAD-TN/ap-RAD_App` |
+| EPG | Customer | `uni/tn-Customer/ap-all/epg-servers` |
+| EPG | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-NAC-AP/epg-NAC-EPG` |
+| EPG | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-web-AP/epg-web-EPG` |
+| EPG | KPMG-TENANT | `uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG` |
+| EPG | KPMG-TENANT | `uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG` |
+| EPG | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3611` |
+| EPG | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3612` |
+| EPG | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3613` |
+| EPG | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-NETWORK/epg-EPG-VLAN3614` |
+| EPG | LAB-IAC-CHAIN | `uni/tn-LAB-IAC-CHAIN/ap-AP1/epg-EPG-SRV` |
+| EPG | LAB-IAC-ESG | `uni/tn-LAB-IAC-ESG/ap-AP1/epg-EPG-BASE` |
+| EPG | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL/epg-EPG-CONS` |
+| EPG | LAB-IAC-RTCTL | `uni/tn-LAB-IAC-RTCTL/ap-AP-RTCTL/epg-EPG-PROV` |
+| EPG | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/ap-AP-SVC/epg-EPG-APP` |
+| EPG | LAB-IAC-SVC | `uni/tn-LAB-IAC-SVC/ap-AP-SVC/epg-EPG-WEB` |
+| EPG | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-APP` |
+| EPG | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-BASE` |
+| EPG | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-DB` |
+| EPG | LAB-IAC-USEG | `uni/tn-LAB-IAC-USEG/ap-AP1/epg-EPG-WEB` |
+| EPG | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-A` |
+| EPG | LAB-IAC-VLANREUSE | `uni/tn-LAB-IAC-VLANREUSE/ap-AP1/epg-EPG-B` |
+| EPG | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-ESXI-MGMT` |
+| EPG | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/ap-AP-VMM/epg-EPG-WEB` |
+| EPG | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP` |
+| EPG | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA` |
+| EPG | RAD-TN | `uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1` |
+| EPG | common | `uni/tn-common/ap-default/epg-deep` |
 
-## Removed since baseline (84)
+## Removed since baseline (83)
 
 | Type | Tenant | DN |
 |---|---|---|
@@ -132,7 +250,6 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | Tenant | TN-DEDUP-LAB | `uni/tn-TN-DEDUP-LAB` |
 | Tenant | Test-Tenant | `uni/tn-Test-Tenant` |
 | Tenant | UT | `uni/tn-UT` |
-| Tenant | prod | `uni/tn-prod` |
 | Tenant | tn-MGK | `uni/tn-tn-MGK` |
 | VRF | OS1 | `uni/tn-OS1/ctx-OS1` |
 | VRF | ROR | `uni/tn-ROR/ctx-ROR_VRF` |
@@ -213,7 +330,7 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 
 | critical | major | minor | warning | info | cleared | total |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6 | 2 | 0 | 677 | 0 | 8 | 693 |
+| 9 | 31 | 3 | 712 | 0 | 8 | 763 |
 
 ## Artifacts
 
