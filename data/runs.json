@@ -1,8 +1,27 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T08:32:20+11:00",
+ "generated_at": "2026-12-08T08:33:57+11:00",
  "morning_cutoff_hour": 12,
  "runs": [
+  {
+   "stamp": "2026-12-08-0832",
+   "date": "2026-12-08",
+   "time_local": "08:32 AEDT",
+   "morning": true,
+   "kind": "scheduled",
+   "snapshot": "2026-12-08 08:32:50 AEDT",
+   "status": "attention",
+   "headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
+   "integrity_tests": 210,
+   "integrity_failed": 43,
+   "drift_tests": 129,
+   "drift_failed": 87,
+   "broken": 98,
+   "warnings": 74,
+   "tenants": 30,
+   "tenants_broken": 12,
+   "path": "data/2026-12-08-0832/"
+  },
   {
    "stamp": "2026-12-07-0830",
    "date": "2026-12-07",

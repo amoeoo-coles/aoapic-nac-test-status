@@ -1,18 +1,22 @@
-# ACI drift report: 2026-12-07
+# ACI drift report: 2026-12-08
 
-## DRIFT DETECTED - tests 46/129 passed, 83 failed; 123 added, 83 removed
+## DRIFT DETECTED - tests 42/129 passed, 87 failed; 197 added, 87 removed
 
 - APIC: https://sandboxapicdc.cisco.com
-- Generated: 2026-12-07 08:31:12 AEDT (Australia/Melbourne)
+- Generated: 2026-12-08 08:32:30 AEDT (Australia/Melbourne)
 - Baseline: `baseline/data/` (frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`)
 - Status: `drift`
 
 ## nac-test
 
-- Tests: **129** total, **46** passed, **83** failed, 0 skipped (nac-test exit code 83)
+- Tests: **129** total, **42** passed, **87** failed, 0 skipped (nac-test exit code 87)
 
 | Suite | Test | Kind | Reason |
 |---|---|---|---|
+| Heroes | Verify AP Heroes/Save_The_Planet | missing | Object uni/tn-Heroes/ap-Save_The_Planet not found on APIC |
+| Heroes | Verify EPG Heroes/Save_The_Planet/web | missing | Object uni/tn-Heroes/ap-Save_The_Planet/epg-web not found on APIC |
+| Heroes | Verify EPG Heroes/Save_The_Planet/app | missing | Object uni/tn-Heroes/ap-Save_The_Planet/epg-app not found on APIC |
+| Heroes | Verify EPG Heroes/Save_The_Planet/db | missing | Object uni/tn-Heroes/ap-Save_The_Planet/epg-db not found on APIC |
 | MUHC | Verify Tenant MUHC | missing | Object uni/tn-MUHC not found on APIC |
 | MUHC | Verify BD MUHC/VLAN_2780_BD | missing | Object uni/tn-MUHC/BD-VLAN_2780_BD not found on APIC |
 | MUHC | Verify BD MUHC/VLAN_2701_BD | missing | Object uni/tn-MUHC/BD-VLAN_2701_BD not found on APIC |
@@ -101,21 +105,22 @@
 
 | Type | Baseline | Current (APIC, all tenants) | Added | Removed |
 |---|---:|---:|---:|---:|
-| Tenant | 16 | 22 | 15 | 9 |
-| VRF | 18 | 24 | 16 | 10 |
-| BD | 23 | 31 | 25 | 17 |
-| Subnet (BD) | 23 | 27 | 23 | 19 |
-| AP | 16 | 25 | 17 | 8 |
-| EPG | 33 | 40 | 27 | 20 |
+| Tenant | 16 | 30 | 23 | 9 |
+| VRF | 18 | 39 | 31 | 10 |
+| BD | 23 | 50 | 44 | 17 |
+| Subnet (BD) | 23 | 31 | 27 | 19 |
+| AP | 16 | 30 | 23 | 9 |
+| EPG | 33 | 59 | 49 | 23 |
 
 Subnets are bridge-domain subnets only (EPG-level subnets are not in the baseline model).
 
-## Added since baseline (123)
+## Added since baseline (197)
 
 | Type | Tenant | DN |
 |---|---|---|
 | Tenant | Customer | `uni/tn-Customer` |
 | Tenant | DevNetty_byJaime | `uni/tn-DevNetty_byJaime` |
+| Tenant | IKUSI-HMFW-SHIELD | `uni/tn-IKUSI-HMFW-SHIELD` |
 | Tenant | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC` |
 | Tenant | KPMG-TENANT | `uni/tn-KPMG-TENANT` |
 | Tenant | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS` |
@@ -128,7 +133,14 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | Tenant | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM` |
 | Tenant | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP` |
 | Tenant | RAD-TN | `uni/tn-RAD-TN` |
+| Tenant | Steve-NetCentric | `uni/tn-Steve-NetCentric` |
 | Tenant | TF_LAB_SAMAN | `uni/tn-TF_LAB_SAMAN` |
+| Tenant | Tenant_Account | `uni/tn-Tenant_Account` |
+| Tenant | ULISE | `uni/tn-ULISE` |
+| Tenant | Ujwal_Tenants | `uni/tn-Ujwal_Tenants` |
+| Tenant | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn` |
+| Tenant | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn` |
+| Tenant | test | `uni/tn-test` |
 | VRF | Customer | `uni/tn-Customer/ctx-default` |
 | VRF | DevNetty_byJaime | `uni/tn-DevNetty_byJaime/ctx-VRF_ANSIBLE` |
 | VRF | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ctx-NAC-VRF` |
@@ -144,10 +156,26 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | VRF | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/ctx-VRF-VMM` |
 | VRF | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ctx-MUNSUR-AVAYA-VRF` |
 | VRF | RAD-TN | `uni/tn-RAD-TN/ctx-RAD-VRF1` |
+| VRF | Steve-NetCentric | `uni/tn-Steve-NetCentric/ctx-NC-VRF` |
 | VRF | TF_LAB_SAMAN | `uni/tn-TF_LAB_SAMAN/ctx-VRF_PROD` |
+| VRF | Tenant_Account | `uni/tn-Tenant_Account/ctx-TE_VRF_ACC` |
+| VRF | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn/ctx-ft_default_VRF` |
+| VRF | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn/ctx-it_default_VRF` |
+| VRF | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn/ctx-mt_default_VRF` |
+| VRF | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn/ctx-pr_default_VRF` |
+| VRF | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn/ctx-pt_default_VRF` |
+| VRF | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn/ctx-st_default_VRF` |
+| VRF | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn/ctx-ft_default_VRF` |
+| VRF | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn/ctx-it_default_VRF` |
+| VRF | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn/ctx-mt_default_VRF` |
+| VRF | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn/ctx-pr_default_VRF` |
+| VRF | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn/ctx-pt_default_VRF` |
+| VRF | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn/ctx-st_default_VRF` |
+| VRF | test | `uni/tn-test/ctx-VRF` |
 | BD | Customer | `uni/tn-Customer/BD-servers` |
 | BD | DevNetty_byJaime | `uni/tn-DevNetty_byJaime/BD-PROD_BD` |
 | BD | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-NAC-BD` |
+| BD | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-testtest-BD` |
 | BD | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-web-BD` |
 | BD | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-DB_BD` |
 | BD | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD` |
@@ -169,9 +197,28 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | BD | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP` |
 | BD | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA` |
 | BD | RAD-TN | `uni/tn-RAD-TN/BD-RadBD1` |
+| BD | Steve-NetCentric | `uni/tn-Steve-NetCentric/BD-VLAN10-BD` |
+| BD | Steve-NetCentric | `uni/tn-Steve-NetCentric/BD-VLAN20-BD` |
+| BD | Steve-NetCentric | `uni/tn-Steve-NetCentric/BD-VLAN30-BD` |
 | BD | TF_LAB_SAMAN | `uni/tn-TF_LAB_SAMAN/BD-BD_10` |
+| BD | Tenant_Account | `uni/tn-Tenant_Account/BD-TE_ACC` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_01` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_02` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_03` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_04` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_05` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_06` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_07` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_08` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_10` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_11` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_12` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_13` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_14` |
+| BD | ULISE | `uni/tn-ULISE/BD-BD_15` |
 | Subnet (BD) | DevNetty_byJaime | `uni/tn-DevNetty_byJaime/BD-PROD_BD/subnet-[10.1.1.1/24]` |
 | Subnet (BD) | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-NAC-BD/subnet-[10.250.1.1/24]` |
+| Subnet (BD) | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-testtest-BD/subnet-[10.250.2.1/24]` |
 | Subnet (BD) | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/BD-web-BD/subnet-[10.250.0.1/24]` |
 | Subnet (BD) | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-DB_BD/subnet-[10.10.20.1/24]` |
 | Subnet (BD) | KPMG-TENANT | `uni/tn-KPMG-TENANT/BD-KPMG-WEB_BD/subnet-[10.10.10.1/24]` |
@@ -193,8 +240,12 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | Subnet (BD) | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-APP/subnet-[10.20.10.1/24]` |
 | Subnet (BD) | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/BD-MUNSUR-AVAYA-BD-MEDIA/subnet-[10.20.20.1/24]` |
 | Subnet (BD) | RAD-TN | `uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]` |
+| Subnet (BD) | Steve-NetCentric | `uni/tn-Steve-NetCentric/BD-VLAN10-BD/subnet-[10.10.10.1/24]` |
+| Subnet (BD) | Steve-NetCentric | `uni/tn-Steve-NetCentric/BD-VLAN20-BD/subnet-[10.10.20.1/24]` |
+| Subnet (BD) | Steve-NetCentric | `uni/tn-Steve-NetCentric/BD-VLAN30-BD/subnet-[10.10.30.1/24]` |
 | AP | Customer | `uni/tn-Customer/ap-all` |
 | AP | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-NAC-AP` |
+| AP | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-testtest-AP` |
 | AP | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-web-AP` |
 | AP | KPMG-TENANT | `uni/tn-KPMG-TENANT/ap-KPMG-APP` |
 | AP | LAB-IAC-APPS | `uni/tn-LAB-IAC-APPS/ap-AP-CRM` |
@@ -210,8 +261,14 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | AP | LAB-IAC-VMM | `uni/tn-LAB-IAC-VMM/ap-AP-VMM` |
 | AP | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE` |
 | AP | RAD-TN | `uni/tn-RAD-TN/ap-RAD_App` |
+| AP | Steve-NetCentric | `uni/tn-Steve-NetCentric/ap-Network-Centric` |
+| AP | ULISE | `uni/tn-ULISE/ap-AP_ULISE` |
+| AP | hubv2-sim-external_Tn | `uni/tn-hubv2-sim-external_Tn/ap-hubv2-sim-external_AP` |
+| AP | hubv2-sim-internal_Tn | `uni/tn-hubv2-sim-internal_Tn/ap-hubv2-sim-internal_AP` |
+| AP | oneaciapp | `uni/tn-oneaciapp/ap-oneaciapp` |
 | EPG | Customer | `uni/tn-Customer/ap-all/epg-servers` |
 | EPG | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-NAC-AP/epg-NAC-EPG` |
+| EPG | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-testtest-AP/epg-testtest-EPG` |
 | EPG | INFRAHUB-NAC | `uni/tn-INFRAHUB-NAC/ap-web-AP/epg-web-EPG` |
 | EPG | KPMG-TENANT | `uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-DB-EPG` |
 | EPG | KPMG-TENANT | `uni/tn-KPMG-TENANT/ap-KPMG-APP/epg-KPMG-WEB-EPG` |
@@ -236,9 +293,30 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | EPG | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-APP` |
 | EPG | MUNSUR-AVAYA-APP | `uni/tn-MUNSUR-AVAYA-APP/ap-MUNSUR-AVAYA-AP-CORE/epg-MUNSUR-AVAYA-EPG-MEDIA` |
 | EPG | RAD-TN | `uni/tn-RAD-TN/ap-RAD_App/epg-Rad_EPG1` |
+| EPG | Steve-NetCentric | `uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG` |
+| EPG | Steve-NetCentric | `uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG` |
+| EPG | Steve-NetCentric | `uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_01_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_02_A_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_B` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_04_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_05_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_06_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_07_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_08_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_B` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_10_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_11_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_12_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_13_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_14_A` |
+| EPG | ULISE | `uni/tn-ULISE/ap-AP_ULISE/epg-EPG_15_A` |
 | EPG | common | `uni/tn-common/ap-default/epg-deep` |
+| EPG | oneaciapp | `uni/tn-oneaciapp/ap-oneaciapp/epg-oneaciapp` |
 
-## Removed since baseline (83)
+## Removed since baseline (87)
 
 | Type | Tenant | DN |
 |---|---|---|
@@ -297,6 +375,7 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | Subnet (BD) | prod | `uni/tn-prod/BD-10.1.101.0_24/subnet-[10.1.101.1/24]` |
 | Subnet (BD) | prod | `uni/tn-prod/BD-10.1.102.0_24/subnet-[10.1.102.1/24]` |
 | Subnet (BD) | prod | `uni/tn-prod/BD-10.1.103.0_24/subnet-[10.1.103.1/24]` |
+| AP | Heroes | `uni/tn-Heroes/ap-Save_The_Planet` |
 | AP | MUHC | `uni/tn-MUHC/ap-LEGACY_APR` |
 | AP | OS1 | `uni/tn-OS1/ap-APP-Prod` |
 | AP | ROR | `uni/tn-ROR/ap-ROR_WEB_AP` |
@@ -305,6 +384,9 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 | AP | Test-Tenant | `uni/tn-Test-Tenant/ap-Test-APP-Profile-01` |
 | AP | UT | `uni/tn-UT/ap-UAP` |
 | AP | prod | `uni/tn-prod/ap-vlans` |
+| EPG | Heroes | `uni/tn-Heroes/ap-Save_The_Planet/epg-app` |
+| EPG | Heroes | `uni/tn-Heroes/ap-Save_The_Planet/epg-db` |
+| EPG | Heroes | `uni/tn-Heroes/ap-Save_The_Planet/epg-web` |
 | EPG | MUHC | `uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2701_EPG` |
 | EPG | MUHC | `uni/tn-MUHC/ap-LEGACY_APR/epg-VLAN_2780_EPG` |
 | EPG | OS1 | `uni/tn-OS1/ap-APP-Prod/epg-APP-WEB` |
@@ -330,7 +412,7 @@ Subnets are bridge-domain subnets only (EPG-level subnets are not in the baselin
 
 | critical | major | minor | warning | info | cleared | total |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9 | 31 | 3 | 712 | 0 | 8 | 763 |
+| 11 | 44 | 30 | 750 | 0 | 7 | 842 |
 
 ## Artifacts
 

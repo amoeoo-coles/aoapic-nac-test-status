@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "drift",
   "drift": true,
-  "headline": "DRIFT DETECTED - tests 46/129 passed, 83 failed; 123 added, 83 removed",
-  "generated_at": "2026-12-07T08:31:12+11:00",
-  "generated_at_local": "2026-12-07 08:31:12 AEDT",
+  "headline": "DRIFT DETECTED - tests 42/129 passed, 87 failed; 197 added, 87 removed",
+  "generated_at": "2026-12-08T08:32:30+11:00",
+  "generated_at_local": "2026-12-08 08:32:30 AEDT",
   "apic_url": "https://sandboxapicdc.cisco.com",
-  "nac_test_rc": 83,
+  "nac_test_rc": 87,
   "baseline": {
     "path": "baseline/data",
     "info": "frozen 2026-10-22 10:47 AEDT (Australia/Melbourne) by `scripts/drift_report.sh`"
@@ -15,10 +15,34 @@
   "tests": {
     "available": true,
     "total": 129,
-    "passed": 46,
-    "failed": 83,
+    "passed": 42,
+    "failed": 87,
     "skipped": 0,
     "failures": [
+      {
+        "suite": "Heroes",
+        "test": "Verify AP Heroes/Save_The_Planet",
+        "kind": "missing",
+        "reason": "Object uni/tn-Heroes/ap-Save_The_Planet not found on APIC"
+      },
+      {
+        "suite": "Heroes",
+        "test": "Verify EPG Heroes/Save_The_Planet/web",
+        "kind": "missing",
+        "reason": "Object uni/tn-Heroes/ap-Save_The_Planet/epg-web not found on APIC"
+      },
+      {
+        "suite": "Heroes",
+        "test": "Verify EPG Heroes/Save_The_Planet/app",
+        "kind": "missing",
+        "reason": "Object uni/tn-Heroes/ap-Save_The_Planet/epg-app not found on APIC"
+      },
+      {
+        "suite": "Heroes",
+        "test": "Verify EPG Heroes/Save_The_Planet/db",
+        "kind": "missing",
+        "reason": "Object uni/tn-Heroes/ap-Save_The_Planet/epg-db not found on APIC"
+      },
       {
         "suite": "MUHC",
         "test": "Verify Tenant MUHC",
@@ -524,49 +548,49 @@
       "type": "Tenant",
       "class": "fvTenant",
       "baseline": 16,
-      "current": 22,
-      "added": 15,
+      "current": 30,
+      "added": 23,
       "removed": 9
     },
     {
       "type": "VRF",
       "class": "fvCtx",
       "baseline": 18,
-      "current": 24,
-      "added": 16,
+      "current": 39,
+      "added": 31,
       "removed": 10
     },
     {
       "type": "BD",
       "class": "fvBD",
       "baseline": 23,
-      "current": 31,
-      "added": 25,
+      "current": 50,
+      "added": 44,
       "removed": 17
     },
     {
       "type": "Subnet (BD)",
       "class": "fvSubnet",
       "baseline": 23,
-      "current": 27,
-      "added": 23,
+      "current": 31,
+      "added": 27,
       "removed": 19
     },
     {
       "type": "AP",
       "class": "fvAp",
       "baseline": 16,
-      "current": 25,
-      "added": 17,
-      "removed": 8
+      "current": 30,
+      "added": 23,
+      "removed": 9
     },
     {
       "type": "EPG",
       "class": "fvAEPg",
       "baseline": 33,
-      "current": 40,
-      "added": 27,
-      "removed": 20
+      "current": 59,
+      "added": 49,
+      "removed": 23
     }
   ],
   "added": [
@@ -581,6 +605,12 @@
       "class": "fvTenant",
       "tenant": "DevNetty_byJaime",
       "dn": "uni/tn-DevNetty_byJaime"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "IKUSI-HMFW-SHIELD",
+      "dn": "uni/tn-IKUSI-HMFW-SHIELD"
     },
     {
       "type": "Tenant",
@@ -657,8 +687,50 @@
     {
       "type": "Tenant",
       "class": "fvTenant",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
       "tenant": "TF_LAB_SAMAN",
       "dn": "uni/tn-TF_LAB_SAMAN"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "Tenant_Account",
+      "dn": "uni/tn-Tenant_Account"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "Ujwal_Tenants",
+      "dn": "uni/tn-Ujwal_Tenants"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn"
+    },
+    {
+      "type": "Tenant",
+      "class": "fvTenant",
+      "tenant": "test",
+      "dn": "uni/tn-test"
     },
     {
       "type": "VRF",
@@ -753,8 +825,98 @@
     {
       "type": "VRF",
       "class": "fvCtx",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/ctx-NC-VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
       "tenant": "TF_LAB_SAMAN",
       "dn": "uni/tn-TF_LAB_SAMAN/ctx-VRF_PROD"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "Tenant_Account",
+      "dn": "uni/tn-Tenant_Account/ctx-TE_VRF_ACC"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn/ctx-ft_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn/ctx-it_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn/ctx-mt_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn/ctx-pr_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn/ctx-pt_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn/ctx-st_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-ft_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-it_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-mt_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-pr_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-pt_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-st_default_VRF"
+    },
+    {
+      "type": "VRF",
+      "class": "fvCtx",
+      "tenant": "test",
+      "dn": "uni/tn-test/ctx-VRF"
     },
     {
       "type": "BD",
@@ -773,6 +935,12 @@
       "class": "fvBD",
       "tenant": "INFRAHUB-NAC",
       "dn": "uni/tn-INFRAHUB-NAC/BD-NAC-BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/BD-testtest-BD"
     },
     {
       "type": "BD",
@@ -903,8 +1071,116 @@
     {
       "type": "BD",
       "class": "fvBD",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/BD-VLAN10-BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/BD-VLAN20-BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/BD-VLAN30-BD"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
       "tenant": "TF_LAB_SAMAN",
       "dn": "uni/tn-TF_LAB_SAMAN/BD-BD_10"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "Tenant_Account",
+      "dn": "uni/tn-Tenant_Account/BD-TE_ACC"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_01"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_02"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_03"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_04"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_05"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_06"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_07"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_08"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_10"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_11"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_12"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_13"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_14"
+    },
+    {
+      "type": "BD",
+      "class": "fvBD",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/BD-BD_15"
     },
     {
       "type": "Subnet (BD)",
@@ -917,6 +1193,12 @@
       "class": "fvSubnet",
       "tenant": "INFRAHUB-NAC",
       "dn": "uni/tn-INFRAHUB-NAC/BD-NAC-BD/subnet-[10.250.1.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/BD-testtest-BD/subnet-[10.250.2.1/24]"
     },
     {
       "type": "Subnet (BD)",
@@ -1045,6 +1327,24 @@
       "dn": "uni/tn-RAD-TN/BD-RadBD1/subnet-[10.10.10.1/24]"
     },
     {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/BD-VLAN10-BD/subnet-[10.10.10.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/BD-VLAN20-BD/subnet-[10.10.20.1/24]"
+    },
+    {
+      "type": "Subnet (BD)",
+      "class": "fvSubnet",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/BD-VLAN30-BD/subnet-[10.10.30.1/24]"
+    },
+    {
       "type": "AP",
       "class": "fvAp",
       "tenant": "Customer",
@@ -1055,6 +1355,12 @@
       "class": "fvAp",
       "tenant": "INFRAHUB-NAC",
       "dn": "uni/tn-INFRAHUB-NAC/ap-NAC-AP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/ap-testtest-AP"
     },
     {
       "type": "AP",
@@ -1147,6 +1453,36 @@
       "dn": "uni/tn-RAD-TN/ap-RAD_App"
     },
     {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "hubv2-sim-external_Tn",
+      "dn": "uni/tn-hubv2-sim-external_Tn/ap-hubv2-sim-external_AP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "hubv2-sim-internal_Tn",
+      "dn": "uni/tn-hubv2-sim-internal_Tn/ap-hubv2-sim-internal_AP"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
+      "tenant": "oneaciapp",
+      "dn": "uni/tn-oneaciapp/ap-oneaciapp"
+    },
+    {
       "type": "EPG",
       "class": "fvAEPg",
       "tenant": "Customer",
@@ -1157,6 +1493,12 @@
       "class": "fvAEPg",
       "tenant": "INFRAHUB-NAC",
       "dn": "uni/tn-INFRAHUB-NAC/ap-NAC-AP/epg-NAC-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "INFRAHUB-NAC",
+      "dn": "uni/tn-INFRAHUB-NAC/ap-testtest-AP/epg-testtest-EPG"
     },
     {
       "type": "EPG",
@@ -1305,8 +1647,134 @@
     {
       "type": "EPG",
       "class": "fvAEPg",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "Steve-NetCentric",
+      "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_01_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_02_A_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_B"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_04_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_05_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_06_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_07_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_08_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_B"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_10_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_11_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_12_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_13_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_14_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "ULISE",
+      "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_15_A"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
       "tenant": "common",
       "dn": "uni/tn-common/ap-default/epg-deep"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "oneaciapp",
+      "dn": "uni/tn-oneaciapp/ap-oneaciapp/epg-oneaciapp"
     }
   ],
   "removed": [
@@ -1643,6 +2111,12 @@
     {
       "type": "AP",
       "class": "fvAp",
+      "tenant": "Heroes",
+      "dn": "uni/tn-Heroes/ap-Save_The_Planet"
+    },
+    {
+      "type": "AP",
+      "class": "fvAp",
       "tenant": "MUHC",
       "dn": "uni/tn-MUHC/ap-LEGACY_APR"
     },
@@ -1687,6 +2161,24 @@
       "class": "fvAp",
       "tenant": "prod",
       "dn": "uni/tn-prod/ap-vlans"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "Heroes",
+      "dn": "uni/tn-Heroes/ap-Save_The_Planet/epg-app"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "Heroes",
+      "dn": "uni/tn-Heroes/ap-Save_The_Planet/epg-db"
+    },
+    {
+      "type": "EPG",
+      "class": "fvAEPg",
+      "tenant": "Heroes",
+      "dn": "uni/tn-Heroes/ap-Save_The_Planet/epg-web"
     },
     {
       "type": "EPG",
@@ -1810,13 +2302,13 @@
     }
   ],
   "faults": {
-    "critical": 9,
-    "major": 31,
-    "minor": 3,
-    "warning": 712,
+    "critical": 11,
+    "major": 44,
+    "minor": 30,
+    "warning": 750,
     "info": 0,
-    "cleared": 8,
-    "total": 763
+    "cleared": 7,
+    "total": 842
   },
   "errors": [],
   "note": null

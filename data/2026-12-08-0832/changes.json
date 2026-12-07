@@ -1,0 +1,1202 @@
+{
+ "schema": 1,
+ "current": "2026-12-08-0832",
+ "previous": "2026-12-07-0830",
+ "current_snapshot": "2026-12-08 08:32:50 AEDT",
+ "previous_snapshot": "2026-12-07 08:31:30 AEDT",
+ "current_status": "attention",
+ "current_headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
+ "tests": {
+  "integrity": {
+   "total": {
+    "prev": 157,
+    "now": 210,
+    "delta": 53
+   },
+   "passed": {
+    "prev": 150,
+    "now": 167,
+    "delta": 17
+   },
+   "failed": {
+    "prev": 7,
+    "now": 43,
+    "delta": 36
+   }
+  },
+  "drift": {
+   "total": {
+    "prev": 129,
+    "now": 129,
+    "delta": 0
+   },
+   "passed": {
+    "prev": 46,
+    "now": 42,
+    "delta": -4
+   },
+   "failed": {
+    "prev": 83,
+    "now": 87,
+    "delta": 4
+   }
+  }
+ },
+ "tests_newly_failing": [
+  "IKUSI-HMFW-SHIELD :: Integrity contract IKUSI-HMFW-SHIELD/CONTRACT-REDIRECT-TO-HMFW-TALOS: subjects and filters",
+  "Infra :: Integrity infra: no critical or major faults",
+  "Oneaciapp :: Integrity oneaciapp: no critical or major faults",
+  "Steve-NetCentric :: Integrity Steve-NetCentric: no critical or major faults",
+  "ULISE :: Integrity BD ULISE/BD_01: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_02: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_03: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_04: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_05: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_06: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_07: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_08: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_10: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_11: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_12: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_13: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_14: VRF resolves",
+  "ULISE :: Integrity BD ULISE/BD_15: VRF resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_01_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_02_A_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_03_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_03_B: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_04_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_05_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_06_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_07_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_08_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_09_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_09_B: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_10_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_11_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_12_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_13_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_14_A: BD and VRF chain resolves",
+  "ULISE :: Integrity EPG ULISE/AP_ULISE/EPG_15_A: BD and VRF chain resolves",
+  "ULISE :: Integrity ULISE: all named relations resolve",
+  "Heroes :: Verify AP Heroes/Save_The_Planet",
+  "Heroes :: Verify EPG Heroes/Save_The_Planet/app",
+  "Heroes :: Verify EPG Heroes/Save_The_Planet/db",
+  "Heroes :: Verify EPG Heroes/Save_The_Planet/web"
+ ],
+ "tests_fixed": [],
+ "tenants": {
+  "prev_total": 22,
+  "now_total": 30,
+  "added": [
+   "hubv2-sim-external_Tn",
+   "hubv2-sim-internal_Tn",
+   "IKUSI-HMFW-SHIELD",
+   "Steve-NetCentric",
+   "Tenant_Account",
+   "test",
+   "Ujwal_Tenants",
+   "ULISE"
+  ],
+  "removed": [],
+  "newly_broken": [
+   "infra",
+   "oneaciapp"
+  ],
+  "added_broken": [
+   "IKUSI-HMFW-SHIELD",
+   "Steve-NetCentric",
+   "ULISE"
+  ],
+  "fixed": [],
+  "status_changes": [
+   {
+    "tenant": "common",
+    "prev": "BROKEN",
+    "now": "BROKEN",
+    "prev_score": 87,
+    "now_score": 72
+   },
+   {
+    "tenant": "Heroes",
+    "prev": "HEALTHY",
+    "now": "WARN",
+    "prev_score": 100,
+    "now_score": 97
+   },
+   {
+    "tenant": "infra",
+    "prev": "HEALTHY",
+    "now": "BROKEN",
+    "prev_score": 100,
+    "now_score": 90
+   },
+   {
+    "tenant": "INFRAHUB-NAC",
+    "prev": "WARN",
+    "now": "WARN",
+    "prev_score": 94,
+    "now_score": 91
+   },
+   {
+    "tenant": "oneaciapp",
+    "prev": "WARN",
+    "now": "BROKEN",
+    "prev_score": 97,
+    "now_score": 87
+   }
+  ],
+  "broken_prev": 7,
+  "broken_now": 12
+ },
+ "broken_relations": {
+  "prev": 35,
+  "now": 98,
+  "added": [
+   {
+    "tenant": "IKUSI-HMFW-SHIELD",
+    "check": "Contract without subjects",
+    "dn": "uni/tn-IKUSI-HMFW-SHIELD/brc-CONTRACT-REDIRECT-TO-HMFW-TALOS",
+    "reason": "Contract has no subject, so it permits nothing."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00/ip-[10.193.101.31]",
+    "reason": "In Tenant Steve-NetCentric, 10.193.101.31 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00/ip-[2222::65:1f]",
+    "reason": "In Tenant Steve-NetCentric, 2222::65:1f is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different M"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00/ip-[10.193.101.32]",
+    "reason": "In Tenant Steve-NetCentric, 10.193.101.32 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00/ip-[2222::65:20]",
+    "reason": "In Tenant Steve-NetCentric, 2222::65:20 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different M"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00/ip-[10.193.101.31]",
+    "reason": "In Tenant Steve-NetCentric, 10.193.101.31 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00/ip-[2222::65:1f]",
+    "reason": "In Tenant Steve-NetCentric, 2222::65:1f is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different M"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00/ip-[10.193.101.32]",
+    "reason": "In Tenant Steve-NetCentric, 10.193.101.32 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00/ip-[2222::65:20]",
+    "reason": "In Tenant Steve-NetCentric, 2222::65:20 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different M"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:AD:BD:C4:00:00/ip-[10.193.101.31]",
+    "reason": "In Tenant Steve-NetCentric, 10.193.101.31 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:AD:BD:C4:00:00/ip-[2222::65:1f]",
+    "reason": "In Tenant Steve-NetCentric, 2222::65:1f is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different M"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:BD:BD:C4:00:00/ip-[10.193.101.32]",
+    "reason": "In Tenant Steve-NetCentric, 10.193.101.32 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different"
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "check": "Major fault F3083",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:BD:BD:C4:00:00/ip-[2222::65:20]",
+    "reason": "In Tenant Steve-NetCentric, 2222::65:20 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different M"
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_01",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_02",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_03",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_04",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_05",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_06",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_07",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_08",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_10",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_11",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_12",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_13",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_14",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "BD VRF missing-target",
+    "dn": "uni/tn-ULISE/BD-BD_15",
+    "reason": "BD points to VRF 'vrf1' which does not exist in tenant ULISE or in tenant common (state missing-target). The BD and every EPG in it cannot be deployed."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG BD missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_A",
+    "reason": "EPG points to BD 'BD_09' which does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG BD missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_B",
+    "reason": "EPG points to BD 'BD_09' which does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_01_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_01 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_02_A_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_02 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_03 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_B",
+    "reason": "EPG -> tn-ULISE/BD-BD_03 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_04_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_04 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_05_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_05 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_06_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_06 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_07_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_07 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_08_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_08 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_10_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_10 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_11_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_11 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_12_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_12 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_13_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_13 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_14_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_14 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG chain broken (BD has no VRF)",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_15_A",
+    "reason": "EPG -> tn-ULISE/BD-BD_15 resolves, but that BD's VRF 'vrf1' is missing, so the EPG cannot be deployed (APIC fault F0523 'Context Not present')."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_01_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_02_A_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_B",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_04_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_05_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_06_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_07_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_08_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_B",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_10_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_11_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_12_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_13_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_14_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "ULISE",
+    "check": "EPG domain missing-target",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_15_A",
+    "reason": "Domain uni/phys-ULISE_PHYS_DOMAIN does not exist (state missing-target)."
+   },
+   {
+    "tenant": "infra",
+    "check": "Critical fault F0467 (EPG deployment on path failed)",
+    "dn": "uni/tn-infra/out-test/instP-test_mplsInstP",
+    "reason": "Configuration failed for uni/tn-infra/out-test/instP-test_mplsInstP node 101 eth1/15 due to Port is Member of Port Channel, debug message: port-part-of-port-channel: Port is part of a port-channel with name RAD-DPC;"
+   },
+   {
+    "tenant": "oneaciapp",
+    "check": "Critical fault F0467 (EPG deployment on path failed)",
+    "dn": "uni/tn-oneaciapp/ap-oneaciapp/epg-oneaciapp",
+    "reason": "Configuration failed for uni/tn-oneaciapp/ap-oneaciapp/epg-oneaciapp due to VRF Not Present, debug message: "
+   }
+  ],
+  "resolved": [],
+  "reason_changed": []
+ },
+ "warnings": {
+  "prev": 27,
+  "now": 74,
+  "delta": 47
+ },
+ "faults": {
+  "new_critical": [
+   {
+    "tenant": "infra",
+    "severity": "critical",
+    "code": "F0467",
+    "affected": "uni/tn-infra/out-test/instP-test_mplsInstP",
+    "descr": "Configuration failed for uni/tn-infra/out-test/instP-test_mplsInstP node 101 eth1/15 due to Port is Member of Port Channel, debug message: port-part-of-port-channel: Port is part of a port-channel with name RAD-DPC;"
+   },
+   {
+    "tenant": "oneaciapp",
+    "severity": "critical",
+    "code": "F0467",
+    "affected": "uni/tn-oneaciapp/ap-oneaciapp/epg-oneaciapp",
+    "descr": "Configuration failed for uni/tn-oneaciapp/ap-oneaciapp/epg-oneaciapp due to VRF Not Present, debug message: "
+   }
+  ],
+  "new_major": [
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00/ip-[10.193.101.31]",
+    "descr": "In Tenant Steve-NetCentric, 10.193.101.31 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00/ip-[2222::65:1f]",
+    "descr": "In Tenant Steve-NetCentric, 2222::65:1f is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00/ip-[10.193.101.32]",
+    "descr": "In Tenant Steve-NetCentric, 10.193.101.32 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00/ip-[2222::65:20]",
+    "descr": "In Tenant Steve-NetCentric, 2222::65:20 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00/ip-[10.193.101.31]",
+    "descr": "In Tenant Steve-NetCentric, 10.193.101.31 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00/ip-[2222::65:1f]",
+    "descr": "In Tenant Steve-NetCentric, 2222::65:1f is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00/ip-[10.193.101.32]",
+    "descr": "In Tenant Steve-NetCentric, 10.193.101.32 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00/ip-[2222::65:20]",
+    "descr": "In Tenant Steve-NetCentric, 2222::65:20 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:AD:BD:C4:00:00/ip-[10.193.101.31]",
+    "descr": "In Tenant Steve-NetCentric, 10.193.101.31 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:AD:BD:C4:00:00/ip-[2222::65:1f]",
+    "descr": "In Tenant Steve-NetCentric, 2222::65:1f is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:AD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:AD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:BD:BD:C4:00:00/ip-[10.193.101.32]",
+    "descr": "In Tenant Steve-NetCentric, 10.193.101.32 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   },
+   {
+    "tenant": "Steve-NetCentric",
+    "severity": "major",
+    "code": "F3083",
+    "affected": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG/cep-42:BD:BD:C4:00:00/ip-[2222::65:20]",
+    "descr": "In Tenant Steve-NetCentric, 2222::65:20 is detected on multiple MACs (Context: 2818049. First 3 fvCEps: uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG/cep-42:BD:BD:C4:00:00; uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG/cep-42:BD:BD:C4:00:00;). This can happen when different MACs                     are sourcing traffic with the same IP due to NIC teaming, duplicate external IP configuration on external devices, ect."
+   }
+  ],
+  "cleared_critical_major": [],
+  "fabric_totals": {
+   "critical": {
+    "prev": 9,
+    "now": 11
+   },
+   "major": {
+    "prev": 31,
+    "now": 44
+   },
+   "minor": {
+    "prev": 3,
+    "now": 30
+   },
+   "warning": {
+    "prev": 712,
+    "now": 750
+   },
+   "total": {
+    "prev": 763,
+    "now": 842
+   }
+  }
+ },
+ "drift_table": [
+  {
+   "type": "Tenant",
+   "baseline": 16,
+   "prev": 22,
+   "now": 30,
+   "delta": 8,
+   "added_vs_baseline": 23,
+   "removed_vs_baseline": 9
+  },
+  {
+   "type": "VRF",
+   "baseline": 18,
+   "prev": 24,
+   "now": 39,
+   "delta": 15,
+   "added_vs_baseline": 31,
+   "removed_vs_baseline": 10
+  },
+  {
+   "type": "BD",
+   "baseline": 23,
+   "prev": 31,
+   "now": 50,
+   "delta": 19,
+   "added_vs_baseline": 44,
+   "removed_vs_baseline": 17
+  },
+  {
+   "type": "Subnet (BD)",
+   "baseline": 23,
+   "prev": 27,
+   "now": 31,
+   "delta": 4,
+   "added_vs_baseline": 27,
+   "removed_vs_baseline": 19
+  },
+  {
+   "type": "AP",
+   "baseline": 16,
+   "prev": 25,
+   "now": 30,
+   "delta": 5,
+   "added_vs_baseline": 23,
+   "removed_vs_baseline": 9
+  },
+  {
+   "type": "EPG",
+   "baseline": 33,
+   "prev": 40,
+   "now": 59,
+   "delta": 19,
+   "added_vs_baseline": 49,
+   "removed_vs_baseline": 23
+  }
+ ],
+ "drift_objects": {
+  "appeared": [
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "IKUSI-HMFW-SHIELD",
+    "dn": "uni/tn-IKUSI-HMFW-SHIELD"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/BD-testtest-BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/BD-testtest-BD/subnet-[10.250.2.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/ap-testtest-AP"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "INFRAHUB-NAC",
+    "dn": "uni/tn-INFRAHUB-NAC/ap-testtest-AP/epg-testtest-EPG"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/BD-VLAN10-BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/BD-VLAN10-BD/subnet-[10.10.10.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/BD-VLAN20-BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/BD-VLAN20-BD/subnet-[10.10.20.1/24]"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/BD-VLAN30-BD"
+   },
+   {
+    "type": "Subnet (BD)",
+    "class": "fvSubnet",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/BD-VLAN30-BD/subnet-[10.10.30.1/24]"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN10-EPG"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN20-EPG"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/ap-Network-Centric/epg-VLAN30-EPG"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "Steve-NetCentric",
+    "dn": "uni/tn-Steve-NetCentric/ctx-NC-VRF"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "Tenant_Account",
+    "dn": "uni/tn-Tenant_Account"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "Tenant_Account",
+    "dn": "uni/tn-Tenant_Account/BD-TE_ACC"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "Tenant_Account",
+    "dn": "uni/tn-Tenant_Account/ctx-TE_VRF_ACC"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_01"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_02"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_03"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_04"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_05"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_06"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_07"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_08"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_10"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_11"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_12"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_13"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_14"
+   },
+   {
+    "type": "BD",
+    "class": "fvBD",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/BD-BD_15"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_01_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_02_A_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_03_B"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_04_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_05_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_06_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_07_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_08_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_09_B"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_10_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_11_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_12_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_13_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_14_A"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "ULISE",
+    "dn": "uni/tn-ULISE/ap-AP_ULISE/epg-EPG_15_A"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "Ujwal_Tenants",
+    "dn": "uni/tn-Ujwal_Tenants"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn/ap-hubv2-sim-external_AP"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn/ctx-ft_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn/ctx-it_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn/ctx-mt_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn/ctx-pr_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn/ctx-pt_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-external_Tn",
+    "dn": "uni/tn-hubv2-sim-external_Tn/ctx-st_default_VRF"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn/ap-hubv2-sim-internal_AP"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-ft_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-it_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-mt_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-pr_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-pt_default_VRF"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "hubv2-sim-internal_Tn",
+    "dn": "uni/tn-hubv2-sim-internal_Tn/ctx-st_default_VRF"
+   },
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "oneaciapp",
+    "dn": "uni/tn-oneaciapp/ap-oneaciapp"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "oneaciapp",
+    "dn": "uni/tn-oneaciapp/ap-oneaciapp/epg-oneaciapp"
+   },
+   {
+    "type": "Tenant",
+    "class": "fvTenant",
+    "tenant": "test",
+    "dn": "uni/tn-test"
+   },
+   {
+    "type": "VRF",
+    "class": "fvCtx",
+    "tenant": "test",
+    "dn": "uni/tn-test/ctx-VRF"
+   }
+  ],
+  "disappeared_again": [],
+  "newly_removed_from_baseline": [
+   {
+    "type": "AP",
+    "class": "fvAp",
+    "tenant": "Heroes",
+    "dn": "uni/tn-Heroes/ap-Save_The_Planet"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "Heroes",
+    "dn": "uni/tn-Heroes/ap-Save_The_Planet/epg-app"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "Heroes",
+    "dn": "uni/tn-Heroes/ap-Save_The_Planet/epg-db"
+   },
+   {
+    "type": "EPG",
+    "class": "fvAEPg",
+    "tenant": "Heroes",
+    "dn": "uni/tn-Heroes/ap-Save_The_Planet/epg-web"
+   }
+  ],
+  "restored_to_baseline": []
+ }
+}

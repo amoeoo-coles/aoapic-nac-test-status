@@ -1,36 +1,36 @@
 {
   "schema": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "attention",
   "headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
-  "generated_at": "2026-12-07T08:32:17+11:00",
-  "generated_at_local": "2026-12-07 08:32:17 AEDT",
+  "generated_at": "2026-12-08T08:33:53+11:00",
+  "generated_at_local": "2026-12-08 08:33:53 AEDT",
   "drift": {
     "status": "drift",
-    "headline": "DRIFT DETECTED - tests 46/129 passed, 83 failed; 123 added, 83 removed",
+    "headline": "DRIFT DETECTED - tests 42/129 passed, 87 failed; 197 added, 87 removed",
     "tests": 129,
-    "failed": 83,
-    "added": 123,
-    "removed": 83,
+    "failed": 87,
+    "added": 197,
+    "removed": 87,
     "folder": "drift/"
   },
   "integrity": {
     "status": "broken",
-    "headline": "BROKEN RELATIONS FOUND - 35 broken, 27 warnings (7 of 22 tenants broken: Customer, KPMG-TENANT, LAB-IAC-VLANREUSE, LAB-IAC-VMM, MUNSUR-AVAYA-APP, SnV, common)",
-    "broken": 35,
-    "warnings": 27,
+    "headline": "BROKEN RELATIONS FOUND - 98 broken, 74 warnings (12 of 30 tenants broken: Customer, IKUSI-HMFW-SHIELD, KPMG-TENANT, LAB-IAC-VLANREUSE, LAB-IAC-VMM, MUNSUR-AVAYA-APP, SnV, Steve-NetCentric, ULISE, common, infra, oneaciapp)",
+    "broken": 98,
+    "warnings": 74,
     "robot": {
-      "total": 157,
-      "passed": 150,
-      "failed": 7
+      "total": 210,
+      "passed": 167,
+      "failed": 43
     },
     "scorecard": [
       {
         "tenant": "common",
         "in_baseline": true,
         "broken": 1,
-        "warnings": 1,
-        "score": 87,
+        "warnings": 6,
+        "score": 72,
         "status": "BROKEN"
       },
       {
@@ -53,24 +53,48 @@
         "tenant": "Heroes",
         "in_baseline": true,
         "broken": 0,
-        "warnings": 0,
-        "score": 100,
-        "status": "HEALTHY"
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "hubv2-sim-external_Tn",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 7,
+        "score": 79,
+        "status": "WARN"
+      },
+      {
+        "tenant": "hubv2-sim-internal_Tn",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 7,
+        "score": 79,
+        "status": "WARN"
+      },
+      {
+        "tenant": "IKUSI-HMFW-SHIELD",
+        "in_baseline": false,
+        "broken": 1,
+        "warnings": 1,
+        "score": 87,
+        "status": "BROKEN"
       },
       {
         "tenant": "infra",
         "in_baseline": true,
-        "broken": 0,
+        "broken": 1,
         "warnings": 0,
-        "score": 100,
-        "status": "HEALTHY"
+        "score": 90,
+        "status": "BROKEN"
       },
       {
         "tenant": "INFRAHUB-NAC",
         "in_baseline": false,
         "broken": 0,
-        "warnings": 2,
-        "score": 94,
+        "warnings": 3,
+        "score": 91,
         "status": "WARN"
       },
       {
@@ -164,10 +188,10 @@
       {
         "tenant": "oneaciapp",
         "in_baseline": true,
-        "broken": 0,
+        "broken": 1,
         "warnings": 1,
-        "score": 97,
-        "status": "WARN"
+        "score": 87,
+        "status": "BROKEN"
       },
       {
         "tenant": "prod",
@@ -194,12 +218,52 @@
         "status": "BROKEN"
       },
       {
+        "tenant": "Steve-NetCentric",
+        "in_baseline": false,
+        "broken": 12,
+        "warnings": 4,
+        "score": 0,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "Tenant_Account",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
+        "status": "WARN"
+      },
+      {
+        "tenant": "test",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
         "tenant": "TF_LAB_SAMAN",
         "in_baseline": false,
         "broken": 0,
         "warnings": 2,
         "score": 94,
         "status": "WARN"
+      },
+      {
+        "tenant": "Ujwal_Tenants",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "ULISE",
+        "in_baseline": false,
+        "broken": 48,
+        "warnings": 17,
+        "score": 0,
+        "status": "BROKEN"
       }
     ],
     "folder": "integrity/"
