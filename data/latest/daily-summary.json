@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "attention",
   "headline": "DRIFT DETECTED | BROKEN RELATIONS FOUND",
-  "generated_at": "2026-12-08T08:33:53+11:00",
-  "generated_at_local": "2026-12-08 08:33:53 AEDT",
+  "generated_at": "2026-12-09T08:35:14+11:00",
+  "generated_at_local": "2026-12-09 08:35:14 AEDT",
   "drift": {
     "status": "drift",
-    "headline": "DRIFT DETECTED - tests 42/129 passed, 87 failed; 197 added, 87 removed",
+    "headline": "DRIFT DETECTED - tests 38/129 passed, 91 failed; 489 added, 91 removed",
     "tests": 129,
-    "failed": 87,
-    "added": 197,
-    "removed": 87,
+    "failed": 91,
+    "added": 489,
+    "removed": 91,
     "folder": "drift/"
   },
   "integrity": {
     "status": "broken",
-    "headline": "BROKEN RELATIONS FOUND - 98 broken, 74 warnings (12 of 30 tenants broken: Customer, IKUSI-HMFW-SHIELD, KPMG-TENANT, LAB-IAC-VLANREUSE, LAB-IAC-VMM, MUNSUR-AVAYA-APP, SnV, Steve-NetCentric, ULISE, common, infra, oneaciapp)",
-    "broken": 98,
-    "warnings": 74,
+    "headline": "BROKEN RELATIONS FOUND - 20 broken, 71 warnings (11 of 27 tenants broken: LAB-IAC-VLANREUSE, LAB-IAC-VMM, MUNSUR-AVAYA-APP, PROD, SHRD, STAG, SnV, TEST, common, infra, oneaciapp)",
+    "broken": 20,
+    "warnings": 71,
     "robot": {
-      "total": 210,
-      "passed": 167,
-      "failed": 43
+      "total": 388,
+      "passed": 377,
+      "failed": 11
     },
     "scorecard": [
       {
@@ -34,15 +34,15 @@
         "status": "BROKEN"
       },
       {
-        "tenant": "Customer",
+        "tenant": "hacki",
         "in_baseline": false,
-        "broken": 1,
-        "warnings": 1,
-        "score": 87,
-        "status": "BROKEN"
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
+        "status": "WARN"
       },
       {
-        "tenant": "DevNetty_byJaime",
+        "tenant": "hocine",
         "in_baseline": false,
         "broken": 0,
         "warnings": 1,
@@ -50,36 +50,12 @@
         "status": "WARN"
       },
       {
-        "tenant": "Heroes",
-        "in_baseline": true,
+        "tenant": "hocine_Tenant",
+        "in_baseline": false,
         "broken": 0,
         "warnings": 1,
         "score": 97,
         "status": "WARN"
-      },
-      {
-        "tenant": "hubv2-sim-external_Tn",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 7,
-        "score": 79,
-        "status": "WARN"
-      },
-      {
-        "tenant": "hubv2-sim-internal_Tn",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 7,
-        "score": 79,
-        "status": "WARN"
-      },
-      {
-        "tenant": "IKUSI-HMFW-SHIELD",
-        "in_baseline": false,
-        "broken": 1,
-        "warnings": 1,
-        "score": 87,
-        "status": "BROKEN"
       },
       {
         "tenant": "infra",
@@ -90,23 +66,7 @@
         "status": "BROKEN"
       },
       {
-        "tenant": "INFRAHUB-NAC",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 3,
-        "score": 91,
-        "status": "WARN"
-      },
-      {
         "tenant": "KPMG-TENANT",
-        "in_baseline": false,
-        "broken": 24,
-        "warnings": 0,
-        "score": 0,
-        "status": "BROKEN"
-      },
-      {
-        "tenant": "LAB-IAC-APPS",
         "in_baseline": false,
         "broken": 0,
         "warnings": 4,
@@ -114,43 +74,11 @@
         "status": "WARN"
       },
       {
-        "tenant": "LAB-IAC-CHAIN",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 1,
-        "score": 97,
-        "status": "WARN"
-      },
-      {
-        "tenant": "LAB-IAC-ESG",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 1,
-        "score": 97,
-        "status": "WARN"
-      },
-      {
-        "tenant": "LAB-IAC-RTCTL",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 1,
-        "score": 97,
-        "status": "WARN"
-      },
-      {
-        "tenant": "LAB-IAC-SVC",
-        "in_baseline": false,
-        "broken": 0,
-        "warnings": 1,
-        "score": 97,
-        "status": "WARN"
-      },
-      {
         "tenant": "LAB-IAC-USEG",
         "in_baseline": false,
         "broken": 0,
-        "warnings": 1,
-        "score": 97,
+        "warnings": 4,
+        "score": 88,
         "status": "WARN"
       },
       {
@@ -173,17 +101,25 @@
         "tenant": "mgmt",
         "in_baseline": true,
         "broken": 0,
-        "warnings": 2,
-        "score": 94,
+        "warnings": 3,
+        "score": 91,
         "status": "WARN"
       },
       {
         "tenant": "MUNSUR-AVAYA-APP",
         "in_baseline": false,
         "broken": 2,
-        "warnings": 1,
-        "score": 77,
+        "warnings": 2,
+        "score": 74,
         "status": "BROKEN"
+      },
+      {
+        "tenant": "NAC_LAB_TENANT",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 3,
+        "score": 91,
+        "status": "WARN"
       },
       {
         "tenant": "oneaciapp",
@@ -191,6 +127,14 @@
         "broken": 1,
         "warnings": 1,
         "score": 87,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "PROD",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 4,
+        "score": 68,
         "status": "BROKEN"
       },
       {
@@ -210,20 +154,36 @@
         "status": "WARN"
       },
       {
+        "tenant": "SHRD",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 4,
+        "score": 68,
+        "status": "BROKEN"
+      },
+      {
         "tenant": "SnV",
         "in_baseline": true,
         "broken": 4,
-        "warnings": 1,
-        "score": 57,
+        "warnings": 9,
+        "score": 33,
+        "status": "BROKEN"
+      },
+      {
+        "tenant": "STAG",
+        "in_baseline": false,
+        "broken": 2,
+        "warnings": 4,
+        "score": 68,
         "status": "BROKEN"
       },
       {
         "tenant": "Steve-NetCentric",
         "in_baseline": false,
-        "broken": 12,
+        "broken": 0,
         "warnings": 4,
-        "score": 0,
-        "status": "BROKEN"
+        "score": 88,
+        "status": "WARN"
       },
       {
         "tenant": "Tenant_Account",
@@ -234,7 +194,31 @@
         "status": "WARN"
       },
       {
+        "tenant": "TEST",
+        "in_baseline": true,
+        "broken": 2,
+        "warnings": 4,
+        "score": 68,
+        "status": "BROKEN"
+      },
+      {
         "tenant": "test",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 1,
+        "score": 97,
+        "status": "WARN"
+      },
+      {
+        "tenant": "test-b",
+        "in_baseline": false,
+        "broken": 0,
+        "warnings": 2,
+        "score": 94,
+        "status": "WARN"
+      },
+      {
+        "tenant": "test_surya",
         "in_baseline": false,
         "broken": 0,
         "warnings": 1,
@@ -256,14 +240,6 @@
         "warnings": 1,
         "score": 97,
         "status": "WARN"
-      },
-      {
-        "tenant": "ULISE",
-        "in_baseline": false,
-        "broken": 48,
-        "warnings": 17,
-        "score": 0,
-        "status": "BROKEN"
       }
     ],
     "folder": "integrity/"

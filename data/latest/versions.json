@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "stamp": "2026-12-08-0832",
- "read_at": "2026-12-08T08:33:54+11:00",
- "read_at_local": "2026-12-08 08:33:54 AEDT",
+ "stamp": "2026-12-09-0832",
+ "read_at": "2026-12-09T08:35:15+11:00",
+ "read_at_local": "2026-12-09 08:35:15 AEDT",
  "note": "",
  "errors": [],
  "apic": {
@@ -18,13 +18,6 @@
    {
     "name": "leaf-1",
     "node": "101",
-    "role": "leaf",
-    "version": "simsw-6.1(4h)",
-    "source": "topSystem"
-   },
-   {
-    "name": "leaf-2",
-    "node": "102",
     "role": "leaf",
     "version": "simsw-6.1(4h)",
     "source": "topSystem"
